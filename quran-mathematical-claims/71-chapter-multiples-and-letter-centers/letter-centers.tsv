@@ -1,0 +1,726 @@
+source	normalization	letter	frequency	lower_center	upper_center	centers_inside_initials
+Tanzil Uthmani 1.0.2	base	ء	3059	18:56:73	18:56:73	none
+Tanzil Uthmani 1.0.2	base	آ	2945	18:52:17	18:52:17	none
+Tanzil Uthmani 1.0.2	base	أ	8900	18:102:16	18:102:35	none
+Tanzil Uthmani 1.0.2	base	ؤ	706	16:79:63	16:84:26	none
+Tanzil Uthmani 1.0.2	base	إ	5088	18:63:9	18:63:16	none
+Tanzil Uthmani 1.0.2	base	ئ	921	18:29:110	18:29:110	none
+Tanzil Uthmani 1.0.2	base	ا	35722	18:55:59	18:55:74	none
+Tanzil Uthmani 1.0.2	base	ب	11491	18:76:16	18:76:16	none
+Tanzil Uthmani 1.0.2	base	ة	2344	18:110:84	19:10:15	none
+Tanzil Uthmani 1.0.2	base	ت	10520	17:110:54	17:110:62	none
+Tanzil Uthmani 1.0.2	base	ث	1414	18:34:7	18:34:33	none
+Tanzil Uthmani 1.0.2	base	ج	3317	21:30:49	21:30:49	none
+Tanzil Uthmani 1.0.2	base	ح	4140	19:2:5	19:7:24	none
+Tanzil Uthmani 1.0.2	base	خ	2497	18:81:21	18:81:21	none
+Tanzil Uthmani 1.0.2	base	د	5991	18:91:7	18:91:7	none
+Tanzil Uthmani 1.0.2	base	ذ	4932	21:39:9	21:41:28	none
+Tanzil Uthmani 1.0.2	base	ر	12403	20:53:54	20:53:54	none
+Tanzil Uthmani 1.0.2	base	ز	1599	21:89:2	21:89:2	none
+Tanzil Uthmani 1.0.2	base	س	6010	18:102:4	18:103:16	none
+Tanzil Uthmani 1.0.2	base	ش	2124	19:75:82	19:83:17	none
+Tanzil Uthmani 1.0.2	base	ص	2074	19:31:24	19:31:30	none
+Tanzil Uthmani 1.0.2	base	ض	1686	18:100:4	18:100:25	none
+Tanzil Uthmani 1.0.2	base	ط	1273	20:1:1	20:1:1	20:1:1
+Tanzil Uthmani 1.0.2	base	ظ	853	18:20:8	18:20:8	none
+Tanzil Uthmani 1.0.2	base	ع	9405	18:88:12	18:88:12	none
+Tanzil Uthmani 1.0.2	base	غ	1221	18:74:44	18:74:44	none
+Tanzil Uthmani 1.0.2	base	ف	8747	18:82:11	18:82:11	none
+Tanzil Uthmani 1.0.2	base	ق	7034	18:78:1	18:78:10	none
+Tanzil Uthmani 1.0.2	base	ك	10497	17:95:5	17:95:5	none
+Tanzil Uthmani 1.0.2	base	ل	38102	18:15:55	18:15:66	none
+Tanzil Uthmani 1.0.2	base	م	26735	18:26:47	18:26:47	none
+Tanzil Uthmani 1.0.2	base	ن	27268	18:104:45	18:104:47	none
+Tanzil Uthmani 1.0.2	base	ه	14850	18:29:97	18:29:108	none
+Tanzil Uthmani 1.0.2	base	و	24970	18:17:118	18:18:1	none
+Tanzil Uthmani 1.0.2	base	ى	6605	20:55:40	20:55:40	none
+Tanzil Uthmani 1.0.2	base	ي	18222	18:71:59	18:72:19	none
+Tanzil Uthmani 1.0.2	folded	ء	3059	18:56:73	18:56:73	none
+Tanzil Uthmani 1.0.2	folded	ا	52655	18:62:50	18:62:50	none
+Tanzil Uthmani 1.0.2	folded	ب	11491	18:76:16	18:76:16	none
+Tanzil Uthmani 1.0.2	folded	ة	2344	18:110:84	19:10:15	none
+Tanzil Uthmani 1.0.2	folded	ت	10520	17:110:54	17:110:62	none
+Tanzil Uthmani 1.0.2	folded	ث	1414	18:34:7	18:34:33	none
+Tanzil Uthmani 1.0.2	folded	ج	3317	21:30:49	21:30:49	none
+Tanzil Uthmani 1.0.2	folded	ح	4140	19:2:5	19:7:24	none
+Tanzil Uthmani 1.0.2	folded	خ	2497	18:81:21	18:81:21	none
+Tanzil Uthmani 1.0.2	folded	د	5991	18:91:7	18:91:7	none
+Tanzil Uthmani 1.0.2	folded	ذ	4932	21:39:9	21:41:28	none
+Tanzil Uthmani 1.0.2	folded	ر	12403	20:53:54	20:53:54	none
+Tanzil Uthmani 1.0.2	folded	ز	1599	21:89:2	21:89:2	none
+Tanzil Uthmani 1.0.2	folded	س	6010	18:102:4	18:103:16	none
+Tanzil Uthmani 1.0.2	folded	ش	2124	19:75:82	19:83:17	none
+Tanzil Uthmani 1.0.2	folded	ص	2074	19:31:24	19:31:30	none
+Tanzil Uthmani 1.0.2	folded	ض	1686	18:100:4	18:100:25	none
+Tanzil Uthmani 1.0.2	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Tanzil Uthmani 1.0.2	folded	ظ	853	18:20:8	18:20:8	none
+Tanzil Uthmani 1.0.2	folded	ع	9405	18:88:12	18:88:12	none
+Tanzil Uthmani 1.0.2	folded	غ	1221	18:74:44	18:74:44	none
+Tanzil Uthmani 1.0.2	folded	ف	8747	18:82:11	18:82:11	none
+Tanzil Uthmani 1.0.2	folded	ق	7034	18:78:1	18:78:10	none
+Tanzil Uthmani 1.0.2	folded	ك	10497	17:95:5	17:95:5	none
+Tanzil Uthmani 1.0.2	folded	ل	38102	18:15:55	18:15:66	none
+Tanzil Uthmani 1.0.2	folded	م	26735	18:26:47	18:26:47	none
+Tanzil Uthmani 1.0.2	folded	ن	27268	18:104:45	18:104:47	none
+Tanzil Uthmani 1.0.2	folded	ه	14850	18:29:97	18:29:108	none
+Tanzil Uthmani 1.0.2	folded	و	25676	18:14:12	18:14:21	none
+Tanzil Uthmani 1.0.2	folded	ي	25748	19:20:8	19:20:13	none
+Tanzil Simple Plain 1.1	base	ء	1578	18:29:31	18:29:93	none
+Tanzil Simple Plain 1.1	base	آ	1511	18:50:23	18:50:23	none
+Tanzil Simple Plain 1.1	base	أ	9119	19:8:6	19:8:6	none
+Tanzil Simple Plain 1.1	base	ؤ	673	16:35:52	16:35:52	none
+Tanzil Simple Plain 1.1	base	إ	5108	18:71:11	18:71:62	none
+Tanzil Simple Plain 1.1	base	ئ	1182	18:31:87	18:31:102	none
+Tanzil Simple Plain 1.1	base	ا	43539	18:63:56	18:63:56	none
+Tanzil Simple Plain 1.1	base	ب	11491	18:76:16	18:76:16	none
+Tanzil Simple Plain 1.1	base	ة	2344	18:110:85	19:10:14	none
+Tanzil Simple Plain 1.1	base	ت	10520	17:110:54	17:110:62	none
+Tanzil Simple Plain 1.1	base	ث	1414	18:34:7	18:34:34	none
+Tanzil Simple Plain 1.1	base	ج	3317	21:30:52	21:30:52	none
+Tanzil Simple Plain 1.1	base	ح	4140	19:2:5	19:7:26	none
+Tanzil Simple Plain 1.1	base	خ	2497	18:81:21	18:81:21	none
+Tanzil Simple Plain 1.1	base	د	5991	18:91:7	18:91:7	none
+Tanzil Simple Plain 1.1	base	ذ	4932	21:39:9	21:41:28	none
+Tanzil Simple Plain 1.1	base	ر	12403	20:53:54	20:53:54	none
+Tanzil Simple Plain 1.1	base	ز	1599	21:89:2	21:89:2	none
+Tanzil Simple Plain 1.1	base	س	6012	18:101:44	18:102:4	none
+Tanzil Simple Plain 1.1	base	ش	2124	19:75:83	19:83:17	none
+Tanzil Simple Plain 1.1	base	ص	2072	19:31:31	19:36:26	none
+Tanzil Simple Plain 1.1	base	ض	1686	18:100:4	18:100:26	none
+Tanzil Simple Plain 1.1	base	ط	1273	20:1:1	20:1:1	20:1:1
+Tanzil Simple Plain 1.1	base	ظ	853	18:20:8	18:20:8	none
+Tanzil Simple Plain 1.1	base	ع	9405	18:88:11	18:88:11	none
+Tanzil Simple Plain 1.1	base	غ	1221	18:74:45	18:74:45	none
+Tanzil Simple Plain 1.1	base	ف	8747	18:82:11	18:82:11	none
+Tanzil Simple Plain 1.1	base	ق	7034	18:78:1	18:78:10	none
+Tanzil Simple Plain 1.1	base	ك	10497	17:95:5	17:95:5	none
+Tanzil Simple Plain 1.1	base	ل	38191	18:16:66	18:16:66	none
+Tanzil Simple Plain 1.1	base	م	26735	18:26:49	18:26:49	none
+Tanzil Simple Plain 1.1	base	ن	27270	18:104:47	18:105:10	none
+Tanzil Simple Plain 1.1	base	ه	14850	18:29:98	18:29:109	none
+Tanzil Simple Plain 1.1	base	و	24813	18:18:83	18:18:83	none
+Tanzil Simple Plain 1.1	base	ى	2595	20:48:35	20:48:35	none
+Tanzil Simple Plain 1.1	base	ي	21973	19:7:44	19:7:44	none
+Tanzil Simple Plain 1.1	folded	ء	1578	18:29:31	18:29:93	none
+Tanzil Simple Plain 1.1	folded	ا	59277	18:74:11	18:74:11	none
+Tanzil Simple Plain 1.1	folded	ب	11491	18:76:16	18:76:16	none
+Tanzil Simple Plain 1.1	folded	ة	2344	18:110:85	19:10:14	none
+Tanzil Simple Plain 1.1	folded	ت	10520	17:110:54	17:110:62	none
+Tanzil Simple Plain 1.1	folded	ث	1414	18:34:7	18:34:34	none
+Tanzil Simple Plain 1.1	folded	ج	3317	21:30:52	21:30:52	none
+Tanzil Simple Plain 1.1	folded	ح	4140	19:2:5	19:7:26	none
+Tanzil Simple Plain 1.1	folded	خ	2497	18:81:21	18:81:21	none
+Tanzil Simple Plain 1.1	folded	د	5991	18:91:7	18:91:7	none
+Tanzil Simple Plain 1.1	folded	ذ	4932	21:39:9	21:41:28	none
+Tanzil Simple Plain 1.1	folded	ر	12403	20:53:54	20:53:54	none
+Tanzil Simple Plain 1.1	folded	ز	1599	21:89:2	21:89:2	none
+Tanzil Simple Plain 1.1	folded	س	6012	18:101:44	18:102:4	none
+Tanzil Simple Plain 1.1	folded	ش	2124	19:75:83	19:83:17	none
+Tanzil Simple Plain 1.1	folded	ص	2072	19:31:31	19:36:26	none
+Tanzil Simple Plain 1.1	folded	ض	1686	18:100:4	18:100:26	none
+Tanzil Simple Plain 1.1	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Tanzil Simple Plain 1.1	folded	ظ	853	18:20:8	18:20:8	none
+Tanzil Simple Plain 1.1	folded	ع	9405	18:88:11	18:88:11	none
+Tanzil Simple Plain 1.1	folded	غ	1221	18:74:45	18:74:45	none
+Tanzil Simple Plain 1.1	folded	ف	8747	18:82:11	18:82:11	none
+Tanzil Simple Plain 1.1	folded	ق	7034	18:78:1	18:78:10	none
+Tanzil Simple Plain 1.1	folded	ك	10497	17:95:5	17:95:5	none
+Tanzil Simple Plain 1.1	folded	ل	38191	18:16:66	18:16:66	none
+Tanzil Simple Plain 1.1	folded	م	26735	18:26:49	18:26:49	none
+Tanzil Simple Plain 1.1	folded	ن	27270	18:104:47	18:105:10	none
+Tanzil Simple Plain 1.1	folded	ه	14850	18:29:98	18:29:109	none
+Tanzil Simple Plain 1.1	folded	و	25486	18:14:21	18:14:27	none
+Tanzil Simple Plain 1.1	folded	ي	25750	19:18:7	19:18:29	none
+Tanzil Uthmani 1.1	base	ء	2782	18:84:18	18:84:30	none
+Tanzil Uthmani 1.1	base	آ	2945	18:52:17	18:52:17	none
+Tanzil Uthmani 1.1	base	أ	8900	18:102:16	18:102:35	none
+Tanzil Uthmani 1.1	base	ؤ	706	16:79:62	16:84:26	none
+Tanzil Uthmani 1.1	base	إ	5088	18:63:9	18:63:16	none
+Tanzil Uthmani 1.1	base	ئ	921	18:29:110	18:29:110	none
+Tanzil Uthmani 1.1	base	ا	35722	18:55:59	18:55:74	none
+Tanzil Uthmani 1.1	base	ب	11491	18:76:16	18:76:16	none
+Tanzil Uthmani 1.1	base	ة	2344	18:110:84	19:10:15	none
+Tanzil Uthmani 1.1	base	ت	10520	17:110:54	17:110:62	none
+Tanzil Uthmani 1.1	base	ث	1414	18:34:7	18:34:33	none
+Tanzil Uthmani 1.1	base	ج	3317	21:30:49	21:30:49	none
+Tanzil Uthmani 1.1	base	ح	4140	19:2:5	19:7:24	none
+Tanzil Uthmani 1.1	base	خ	2497	18:81:21	18:81:21	none
+Tanzil Uthmani 1.1	base	د	5991	18:91:7	18:91:7	none
+Tanzil Uthmani 1.1	base	ذ	4932	21:39:9	21:41:28	none
+Tanzil Uthmani 1.1	base	ر	12403	20:53:54	20:53:54	none
+Tanzil Uthmani 1.1	base	ز	1599	21:89:2	21:89:2	none
+Tanzil Uthmani 1.1	base	س	6010	18:102:4	18:103:16	none
+Tanzil Uthmani 1.1	base	ش	2124	19:75:82	19:83:17	none
+Tanzil Uthmani 1.1	base	ص	2074	19:31:24	19:31:30	none
+Tanzil Uthmani 1.1	base	ض	1686	18:100:4	18:100:25	none
+Tanzil Uthmani 1.1	base	ط	1273	20:1:1	20:1:1	20:1:1
+Tanzil Uthmani 1.1	base	ظ	853	18:20:8	18:20:8	none
+Tanzil Uthmani 1.1	base	ع	9405	18:88:12	18:88:12	none
+Tanzil Uthmani 1.1	base	غ	1221	18:74:44	18:74:44	none
+Tanzil Uthmani 1.1	base	ف	8747	18:82:11	18:82:11	none
+Tanzil Uthmani 1.1	base	ق	7034	18:78:1	18:78:10	none
+Tanzil Uthmani 1.1	base	ك	10497	17:95:5	17:95:5	none
+Tanzil Uthmani 1.1	base	ل	38102	18:15:55	18:15:66	none
+Tanzil Uthmani 1.1	base	م	26735	18:26:47	18:26:47	none
+Tanzil Uthmani 1.1	base	ن	27268	18:104:45	18:104:47	none
+Tanzil Uthmani 1.1	base	ه	14850	18:29:97	18:29:108	none
+Tanzil Uthmani 1.1	base	و	24970	18:17:118	18:18:1	none
+Tanzil Uthmani 1.1	base	ى	6603	20:56:27	20:56:27	none
+Tanzil Uthmani 1.1	base	ي	18222	18:71:59	18:72:19	none
+Tanzil Uthmani 1.1	folded	ء	2782	18:84:18	18:84:30	none
+Tanzil Uthmani 1.1	folded	ا	52655	18:62:50	18:62:50	none
+Tanzil Uthmani 1.1	folded	ب	11491	18:76:16	18:76:16	none
+Tanzil Uthmani 1.1	folded	ة	2344	18:110:84	19:10:15	none
+Tanzil Uthmani 1.1	folded	ت	10520	17:110:54	17:110:62	none
+Tanzil Uthmani 1.1	folded	ث	1414	18:34:7	18:34:33	none
+Tanzil Uthmani 1.1	folded	ج	3317	21:30:49	21:30:49	none
+Tanzil Uthmani 1.1	folded	ح	4140	19:2:5	19:7:24	none
+Tanzil Uthmani 1.1	folded	خ	2497	18:81:21	18:81:21	none
+Tanzil Uthmani 1.1	folded	د	5991	18:91:7	18:91:7	none
+Tanzil Uthmani 1.1	folded	ذ	4932	21:39:9	21:41:28	none
+Tanzil Uthmani 1.1	folded	ر	12403	20:53:54	20:53:54	none
+Tanzil Uthmani 1.1	folded	ز	1599	21:89:2	21:89:2	none
+Tanzil Uthmani 1.1	folded	س	6010	18:102:4	18:103:16	none
+Tanzil Uthmani 1.1	folded	ش	2124	19:75:82	19:83:17	none
+Tanzil Uthmani 1.1	folded	ص	2074	19:31:24	19:31:30	none
+Tanzil Uthmani 1.1	folded	ض	1686	18:100:4	18:100:25	none
+Tanzil Uthmani 1.1	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Tanzil Uthmani 1.1	folded	ظ	853	18:20:8	18:20:8	none
+Tanzil Uthmani 1.1	folded	ع	9405	18:88:12	18:88:12	none
+Tanzil Uthmani 1.1	folded	غ	1221	18:74:44	18:74:44	none
+Tanzil Uthmani 1.1	folded	ف	8747	18:82:11	18:82:11	none
+Tanzil Uthmani 1.1	folded	ق	7034	18:78:1	18:78:10	none
+Tanzil Uthmani 1.1	folded	ك	10497	17:95:5	17:95:5	none
+Tanzil Uthmani 1.1	folded	ل	38102	18:15:55	18:15:66	none
+Tanzil Uthmani 1.1	folded	م	26735	18:26:47	18:26:47	none
+Tanzil Uthmani 1.1	folded	ن	27268	18:104:45	18:104:47	none
+Tanzil Uthmani 1.1	folded	ه	14850	18:29:97	18:29:108	none
+Tanzil Uthmani 1.1	folded	و	25676	18:14:12	18:14:21	none
+Tanzil Uthmani 1.1	folded	ي	25746	19:20:13	19:20:20	none
+Tanzil Uthmani Minimal 1.1	base	ء	2783	18:84:18	18:84:18	none
+Tanzil Uthmani Minimal 1.1	base	أ	8901	18:102:35	18:102:35	none
+Tanzil Uthmani Minimal 1.1	base	ؤ	706	16:79:62	16:84:26	none
+Tanzil Uthmani Minimal 1.1	base	إ	5088	18:63:9	18:63:16	none
+Tanzil Uthmani Minimal 1.1	base	ئ	921	18:29:110	18:29:110	none
+Tanzil Uthmani Minimal 1.1	base	ا	38666	18:55:27	18:55:40	none
+Tanzil Uthmani Minimal 1.1	base	ب	11491	18:76:16	18:76:16	none
+Tanzil Uthmani Minimal 1.1	base	ة	2344	18:110:84	19:10:15	none
+Tanzil Uthmani Minimal 1.1	base	ت	10520	17:110:54	17:110:62	none
+Tanzil Uthmani Minimal 1.1	base	ث	1414	18:34:7	18:34:33	none
+Tanzil Uthmani Minimal 1.1	base	ج	3317	21:30:49	21:30:49	none
+Tanzil Uthmani Minimal 1.1	base	ح	4140	19:2:5	19:7:24	none
+Tanzil Uthmani Minimal 1.1	base	خ	2497	18:81:21	18:81:21	none
+Tanzil Uthmani Minimal 1.1	base	د	5991	18:91:7	18:91:7	none
+Tanzil Uthmani Minimal 1.1	base	ذ	4932	21:39:9	21:41:28	none
+Tanzil Uthmani Minimal 1.1	base	ر	12403	20:53:54	20:53:54	none
+Tanzil Uthmani Minimal 1.1	base	ز	1599	21:89:2	21:89:2	none
+Tanzil Uthmani Minimal 1.1	base	س	6010	18:102:4	18:103:16	none
+Tanzil Uthmani Minimal 1.1	base	ش	2124	19:75:82	19:83:17	none
+Tanzil Uthmani Minimal 1.1	base	ص	2074	19:31:24	19:31:30	none
+Tanzil Uthmani Minimal 1.1	base	ض	1686	18:100:4	18:100:25	none
+Tanzil Uthmani Minimal 1.1	base	ط	1273	20:1:1	20:1:1	20:1:1
+Tanzil Uthmani Minimal 1.1	base	ظ	853	18:20:8	18:20:8	none
+Tanzil Uthmani Minimal 1.1	base	ع	9405	18:88:12	18:88:12	none
+Tanzil Uthmani Minimal 1.1	base	غ	1221	18:74:44	18:74:44	none
+Tanzil Uthmani Minimal 1.1	base	ف	8747	18:82:11	18:82:11	none
+Tanzil Uthmani Minimal 1.1	base	ق	7034	18:78:1	18:78:10	none
+Tanzil Uthmani Minimal 1.1	base	ك	10497	17:95:5	17:95:5	none
+Tanzil Uthmani Minimal 1.1	base	ل	38102	18:15:55	18:15:66	none
+Tanzil Uthmani Minimal 1.1	base	م	26735	18:26:47	18:26:47	none
+Tanzil Uthmani Minimal 1.1	base	ن	27268	18:104:45	18:104:47	none
+Tanzil Uthmani Minimal 1.1	base	ه	14850	18:29:97	18:29:108	none
+Tanzil Uthmani Minimal 1.1	base	و	24970	18:17:118	18:18:1	none
+Tanzil Uthmani Minimal 1.1	base	ى	6582	20:57:33	20:58:60	none
+Tanzil Uthmani Minimal 1.1	base	ي	18243	18:71:24	18:71:24	none
+Tanzil Uthmani Minimal 1.1	folded	ء	2783	18:84:18	18:84:18	none
+Tanzil Uthmani Minimal 1.1	folded	ا	52655	18:62:50	18:62:50	none
+Tanzil Uthmani Minimal 1.1	folded	ب	11491	18:76:16	18:76:16	none
+Tanzil Uthmani Minimal 1.1	folded	ة	2344	18:110:84	19:10:15	none
+Tanzil Uthmani Minimal 1.1	folded	ت	10520	17:110:54	17:110:62	none
+Tanzil Uthmani Minimal 1.1	folded	ث	1414	18:34:7	18:34:33	none
+Tanzil Uthmani Minimal 1.1	folded	ج	3317	21:30:49	21:30:49	none
+Tanzil Uthmani Minimal 1.1	folded	ح	4140	19:2:5	19:7:24	none
+Tanzil Uthmani Minimal 1.1	folded	خ	2497	18:81:21	18:81:21	none
+Tanzil Uthmani Minimal 1.1	folded	د	5991	18:91:7	18:91:7	none
+Tanzil Uthmani Minimal 1.1	folded	ذ	4932	21:39:9	21:41:28	none
+Tanzil Uthmani Minimal 1.1	folded	ر	12403	20:53:54	20:53:54	none
+Tanzil Uthmani Minimal 1.1	folded	ز	1599	21:89:2	21:89:2	none
+Tanzil Uthmani Minimal 1.1	folded	س	6010	18:102:4	18:103:16	none
+Tanzil Uthmani Minimal 1.1	folded	ش	2124	19:75:82	19:83:17	none
+Tanzil Uthmani Minimal 1.1	folded	ص	2074	19:31:24	19:31:30	none
+Tanzil Uthmani Minimal 1.1	folded	ض	1686	18:100:4	18:100:25	none
+Tanzil Uthmani Minimal 1.1	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Tanzil Uthmani Minimal 1.1	folded	ظ	853	18:20:8	18:20:8	none
+Tanzil Uthmani Minimal 1.1	folded	ع	9405	18:88:12	18:88:12	none
+Tanzil Uthmani Minimal 1.1	folded	غ	1221	18:74:44	18:74:44	none
+Tanzil Uthmani Minimal 1.1	folded	ف	8747	18:82:11	18:82:11	none
+Tanzil Uthmani Minimal 1.1	folded	ق	7034	18:78:1	18:78:10	none
+Tanzil Uthmani Minimal 1.1	folded	ك	10497	17:95:5	17:95:5	none
+Tanzil Uthmani Minimal 1.1	folded	ل	38102	18:15:55	18:15:66	none
+Tanzil Uthmani Minimal 1.1	folded	م	26735	18:26:47	18:26:47	none
+Tanzil Uthmani Minimal 1.1	folded	ن	27268	18:104:45	18:104:47	none
+Tanzil Uthmani Minimal 1.1	folded	ه	14850	18:29:97	18:29:108	none
+Tanzil Uthmani Minimal 1.1	folded	و	25676	18:14:12	18:14:21	none
+Tanzil Uthmani Minimal 1.1	folded	ي	25746	19:20:13	19:20:20	none
+QPC Ḥafṣ	base	ء	2783	18:84:18	18:84:18	none
+QPC Ḥafṣ	base	آ	2945	18:52:17	18:52:17	none
+QPC Ḥafṣ	base	أ	9177	18:92:3	18:92:3	none
+QPC Ḥafṣ	base	ؤ	705	16:79:62	16:79:62	none
+QPC Ḥafṣ	base	إ	5088	18:63:9	18:63:16	none
+QPC Ḥafṣ	base	ئ	908	18:10:48	18:16:64	none
+QPC Ḥafṣ	base	ا	35445	18:56:67	18:56:67	none
+QPC Ḥafṣ	base	ب	11491	18:76:16	18:76:16	none
+QPC Ḥafṣ	base	ة	2344	18:110:84	19:10:15	none
+QPC Ḥafṣ	base	ت	10520	17:110:54	17:110:62	none
+QPC Ḥafṣ	base	ث	1414	18:34:7	18:34:33	none
+QPC Ḥafṣ	base	ج	3317	21:30:49	21:30:49	none
+QPC Ḥafṣ	base	ح	4140	19:2:5	19:7:24	none
+QPC Ḥafṣ	base	خ	2497	18:81:21	18:81:21	none
+QPC Ḥafṣ	base	د	5991	18:91:7	18:91:7	none
+QPC Ḥafṣ	base	ذ	4932	21:39:9	21:41:28	none
+QPC Ḥafṣ	base	ر	12403	20:53:54	20:53:54	none
+QPC Ḥafṣ	base	ز	1599	21:89:2	21:89:2	none
+QPC Ḥafṣ	base	س	6010	18:102:4	18:103:16	none
+QPC Ḥafṣ	base	ش	2124	19:75:82	19:83:17	none
+QPC Ḥafṣ	base	ص	2074	19:31:24	19:31:30	none
+QPC Ḥafṣ	base	ض	1686	18:100:4	18:100:25	none
+QPC Ḥafṣ	base	ط	1273	20:1:1	20:1:1	20:1:1
+QPC Ḥafṣ	base	ظ	853	18:20:8	18:20:8	none
+QPC Ḥafṣ	base	ع	9405	18:88:12	18:88:12	none
+QPC Ḥafṣ	base	غ	1221	18:74:44	18:74:44	none
+QPC Ḥafṣ	base	ف	8747	18:82:11	18:82:11	none
+QPC Ḥafṣ	base	ق	7034	18:78:1	18:78:10	none
+QPC Ḥafṣ	base	ك	10497	17:95:5	17:95:5	none
+QPC Ḥafṣ	base	ل	38102	18:15:55	18:15:66	none
+QPC Ḥafṣ	base	م	26735	18:26:47	18:26:47	none
+QPC Ḥafṣ	base	ن	27268	18:104:45	18:104:47	none
+QPC Ḥafṣ	base	ه	14850	18:29:97	18:29:108	none
+QPC Ḥafṣ	base	و	24971	18:18:1	18:18:1	none
+QPC Ḥafṣ	base	ى	2913	20:40:25	20:40:25	none
+QPC Ḥafṣ	base	ي	21925	19:10:40	19:10:40	none
+QPC Ḥafṣ	folded	ء	2783	18:84:18	18:84:18	none
+QPC Ḥafṣ	folded	ا	52655	18:62:50	18:62:50	none
+QPC Ḥafṣ	folded	ب	11491	18:76:16	18:76:16	none
+QPC Ḥafṣ	folded	ة	2344	18:110:84	19:10:15	none
+QPC Ḥafṣ	folded	ت	10520	17:110:54	17:110:62	none
+QPC Ḥafṣ	folded	ث	1414	18:34:7	18:34:33	none
+QPC Ḥafṣ	folded	ج	3317	21:30:49	21:30:49	none
+QPC Ḥafṣ	folded	ح	4140	19:2:5	19:7:24	none
+QPC Ḥafṣ	folded	خ	2497	18:81:21	18:81:21	none
+QPC Ḥafṣ	folded	د	5991	18:91:7	18:91:7	none
+QPC Ḥafṣ	folded	ذ	4932	21:39:9	21:41:28	none
+QPC Ḥafṣ	folded	ر	12403	20:53:54	20:53:54	none
+QPC Ḥafṣ	folded	ز	1599	21:89:2	21:89:2	none
+QPC Ḥafṣ	folded	س	6010	18:102:4	18:103:16	none
+QPC Ḥafṣ	folded	ش	2124	19:75:82	19:83:17	none
+QPC Ḥafṣ	folded	ص	2074	19:31:24	19:31:30	none
+QPC Ḥafṣ	folded	ض	1686	18:100:4	18:100:25	none
+QPC Ḥafṣ	folded	ط	1273	20:1:1	20:1:1	20:1:1
+QPC Ḥafṣ	folded	ظ	853	18:20:8	18:20:8	none
+QPC Ḥafṣ	folded	ع	9405	18:88:12	18:88:12	none
+QPC Ḥafṣ	folded	غ	1221	18:74:44	18:74:44	none
+QPC Ḥafṣ	folded	ف	8747	18:82:11	18:82:11	none
+QPC Ḥafṣ	folded	ق	7034	18:78:1	18:78:10	none
+QPC Ḥafṣ	folded	ك	10497	17:95:5	17:95:5	none
+QPC Ḥafṣ	folded	ل	38102	18:15:55	18:15:66	none
+QPC Ḥafṣ	folded	م	26735	18:26:47	18:26:47	none
+QPC Ḥafṣ	folded	ن	27268	18:104:45	18:104:47	none
+QPC Ḥafṣ	folded	ه	14850	18:29:97	18:29:108	none
+QPC Ḥafṣ	folded	و	25676	18:14:12	18:14:21	none
+QPC Ḥafṣ	folded	ي	25746	19:20:13	19:20:20	none
+Ḥafṣ Nastaliq transcription	base	ء	1716	18:52:18	18:54:50	none
+Ḥafṣ Nastaliq transcription	base	آ	1634	18:39:22	18:40:47	none
+Ḥafṣ Nastaliq transcription	base	ؤ	704	16:84:26	16:86:35	none
+Ḥafṣ Nastaliq transcription	base	ئ	928	18:19:31	18:25:19	none
+Ḥafṣ Nastaliq transcription	base	ا	52456	18:59:5	18:59:10	none
+Ḥafṣ Nastaliq transcription	base	ب	11491	18:76:16	18:76:16	none
+Ḥafṣ Nastaliq transcription	base	ة	2344	18:110:86	19:10:14	none
+Ḥafṣ Nastaliq transcription	base	ت	10520	17:110:54	17:110:62	none
+Ḥafṣ Nastaliq transcription	base	ث	1414	18:34:7	18:34:34	none
+Ḥafṣ Nastaliq transcription	base	ج	3317	21:30:49	21:30:49	none
+Ḥafṣ Nastaliq transcription	base	ح	4140	19:2:5	19:7:24	none
+Ḥafṣ Nastaliq transcription	base	خ	2497	18:81:21	18:81:21	none
+Ḥafṣ Nastaliq transcription	base	د	5991	18:91:7	18:91:7	none
+Ḥafṣ Nastaliq transcription	base	ذ	4932	21:39:9	21:41:28	none
+Ḥafṣ Nastaliq transcription	base	ر	12403	20:53:54	20:53:54	none
+Ḥafṣ Nastaliq transcription	base	ز	1599	21:89:2	21:89:2	none
+Ḥafṣ Nastaliq transcription	base	س	6010	18:102:4	18:103:16	none
+Ḥafṣ Nastaliq transcription	base	ش	2124	19:75:82	19:83:17	none
+Ḥafṣ Nastaliq transcription	base	ص	2074	19:31:23	19:31:29	none
+Ḥafṣ Nastaliq transcription	base	ض	1686	18:100:4	18:100:25	none
+Ḥafṣ Nastaliq transcription	base	ط	1273	20:1:1	20:1:1	20:1:1
+Ḥafṣ Nastaliq transcription	base	ظ	853	18:20:8	18:20:8	none
+Ḥafṣ Nastaliq transcription	base	ع	9405	18:88:11	18:88:11	none
+Ḥafṣ Nastaliq transcription	base	غ	1221	18:74:44	18:74:44	none
+Ḥafṣ Nastaliq transcription	base	ف	8747	18:82:11	18:82:11	none
+Ḥafṣ Nastaliq transcription	base	ق	7034	18:78:1	18:78:10	none
+Ḥafṣ Nastaliq transcription	base	ك	10497	17:95:5	17:95:5	none
+Ḥafṣ Nastaliq transcription	base	ل	38102	18:15:54	18:15:65	none
+Ḥafṣ Nastaliq transcription	base	م	26735	18:26:47	18:26:47	none
+Ḥafṣ Nastaliq transcription	base	ن	27269	18:104:47	18:104:47	none
+Ḥafṣ Nastaliq transcription	base	ه	14850	18:29:97	18:29:108	none
+Ḥafṣ Nastaliq transcription	base	و	24973	18:18:14	18:18:14	none
+Ḥafṣ Nastaliq transcription	base	ى	341	17:97:89	17:97:89	none
+Ḥafṣ Nastaliq transcription	base	ي	24476	19:27:22	19:27:25	none
+Ḥafṣ Nastaliq transcription	folded	ء	1716	18:52:18	18:54:50	none
+Ḥafṣ Nastaliq transcription	folded	ا	54090	18:58:23	18:58:30	none
+Ḥafṣ Nastaliq transcription	folded	ب	11491	18:76:16	18:76:16	none
+Ḥafṣ Nastaliq transcription	folded	ة	2344	18:110:86	19:10:14	none
+Ḥafṣ Nastaliq transcription	folded	ت	10520	17:110:54	17:110:62	none
+Ḥafṣ Nastaliq transcription	folded	ث	1414	18:34:7	18:34:34	none
+Ḥafṣ Nastaliq transcription	folded	ج	3317	21:30:49	21:30:49	none
+Ḥafṣ Nastaliq transcription	folded	ح	4140	19:2:5	19:7:24	none
+Ḥafṣ Nastaliq transcription	folded	خ	2497	18:81:21	18:81:21	none
+Ḥafṣ Nastaliq transcription	folded	د	5991	18:91:7	18:91:7	none
+Ḥafṣ Nastaliq transcription	folded	ذ	4932	21:39:9	21:41:28	none
+Ḥafṣ Nastaliq transcription	folded	ر	12403	20:53:54	20:53:54	none
+Ḥafṣ Nastaliq transcription	folded	ز	1599	21:89:2	21:89:2	none
+Ḥafṣ Nastaliq transcription	folded	س	6010	18:102:4	18:103:16	none
+Ḥafṣ Nastaliq transcription	folded	ش	2124	19:75:82	19:83:17	none
+Ḥafṣ Nastaliq transcription	folded	ص	2074	19:31:23	19:31:29	none
+Ḥafṣ Nastaliq transcription	folded	ض	1686	18:100:4	18:100:25	none
+Ḥafṣ Nastaliq transcription	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Ḥafṣ Nastaliq transcription	folded	ظ	853	18:20:8	18:20:8	none
+Ḥafṣ Nastaliq transcription	folded	ع	9405	18:88:11	18:88:11	none
+Ḥafṣ Nastaliq transcription	folded	غ	1221	18:74:44	18:74:44	none
+Ḥafṣ Nastaliq transcription	folded	ف	8747	18:82:11	18:82:11	none
+Ḥafṣ Nastaliq transcription	folded	ق	7034	18:78:1	18:78:10	none
+Ḥafṣ Nastaliq transcription	folded	ك	10497	17:95:5	17:95:5	none
+Ḥafṣ Nastaliq transcription	folded	ل	38102	18:15:54	18:15:65	none
+Ḥafṣ Nastaliq transcription	folded	م	26735	18:26:47	18:26:47	none
+Ḥafṣ Nastaliq transcription	folded	ن	27269	18:104:47	18:104:47	none
+Ḥafṣ Nastaliq transcription	folded	ه	14850	18:29:97	18:29:108	none
+Ḥafṣ Nastaliq transcription	folded	و	25677	18:14:39	18:14:39	none
+Ḥafṣ Nastaliq transcription	folded	ي	25745	19:20:20	19:20:20	none
+Warsh	base	ء	2596	18:51:18	18:52:3	none
+Warsh	base	آ	3020	18:44:40	18:48:81	none
+Warsh	base	أ	6179	18:71:4	18:71:4	none
+Warsh	base	ؤ	185	18:101:7	18:101:7	none
+Warsh	base	إ	4241	18:5:43	18:5:43	none
+Warsh	base	ئ	678	19:3:45	19:46:27	none
+Warsh	base	ا	39141	18:69:16	18:69:16	none
+Warsh	base	ب	11485	18:74:27	18:74:27	none
+Warsh	base	ة	2346	18:100:59	18:105:84	none
+Warsh	base	ت	10542	17:107:47	17:109:30	none
+Warsh	base	ث	1415	18:34:33	18:34:33	none
+Warsh	base	ج	3317	21:30:49	21:30:49	none
+Warsh	base	ح	4138	19:6:25	19:10:17	none
+Warsh	base	خ	2497	18:80:21	18:80:21	none
+Warsh	base	د	5992	18:87:55	18:88:7	none
+Warsh	base	ذ	4932	21:39:9	21:41:28	none
+Warsh	base	ر	12402	20:52:54	20:53:7	none
+Warsh	base	ز	1598	21:88:2	21:89:32	none
+Warsh	base	س	6009	18:99:16	18:99:16	none
+Warsh	base	ش	2124	19:76:50	19:84:17	none
+Warsh	base	ص	2074	19:30:23	19:30:29	none
+Warsh	base	ض	1686	18:96:4	18:96:25	none
+Warsh	base	ط	1273	20:1:1	20:1:1	20:1:1
+Warsh	base	ظ	853	18:20:8	18:20:8	none
+Warsh	base	ع	9405	18:86:11	18:86:11	none
+Warsh	base	غ	1221	18:73:44	18:73:44	none
+Warsh	base	ف	8748	18:81:11	18:81:27	none
+Warsh	base	ق	7034	18:77:1	18:77:10	none
+Warsh	base	ك	10497	17:95:5	17:95:5	none
+Warsh	base	ل	38098	18:15:69	18:15:70	none
+Warsh	base	م	26733	18:26:52	18:26:52	none
+Warsh	base	ن	27279	18:101:12	18:101:12	none
+Warsh	base	ه	14847	18:29:108	18:29:108	none
+Warsh	base	و	25486	18:13:32	18:13:39	none
+Warsh	base	ى	2573	20:49:15	20:49:15	none
+Warsh	base	ي	19485	18:76:68	18:76:68	none
+Warsh	base	ے	2996	20:70:36	20:70:82	none
+Warsh	folded	ء	2596	18:51:18	18:52:3	none
+Warsh	folded	ا	52581	18:62:4	18:62:4	none
+Warsh	folded	ب	11485	18:74:27	18:74:27	none
+Warsh	folded	ة	2346	18:100:59	18:105:84	none
+Warsh	folded	ت	10542	17:107:47	17:109:30	none
+Warsh	folded	ث	1415	18:34:33	18:34:33	none
+Warsh	folded	ج	3317	21:30:49	21:30:49	none
+Warsh	folded	ح	4138	19:6:25	19:10:17	none
+Warsh	folded	خ	2497	18:80:21	18:80:21	none
+Warsh	folded	د	5992	18:87:55	18:88:7	none
+Warsh	folded	ذ	4932	21:39:9	21:41:28	none
+Warsh	folded	ر	12402	20:52:54	20:53:7	none
+Warsh	folded	ز	1598	21:88:2	21:89:32	none
+Warsh	folded	س	6009	18:99:16	18:99:16	none
+Warsh	folded	ش	2124	19:76:50	19:84:17	none
+Warsh	folded	ص	2074	19:30:23	19:30:29	none
+Warsh	folded	ض	1686	18:96:4	18:96:25	none
+Warsh	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Warsh	folded	ظ	853	18:20:8	18:20:8	none
+Warsh	folded	ع	9405	18:86:11	18:86:11	none
+Warsh	folded	غ	1221	18:73:44	18:73:44	none
+Warsh	folded	ف	8748	18:81:11	18:81:27	none
+Warsh	folded	ق	7034	18:77:1	18:77:10	none
+Warsh	folded	ك	10497	17:95:5	17:95:5	none
+Warsh	folded	ل	38098	18:15:69	18:15:70	none
+Warsh	folded	م	26733	18:26:52	18:26:52	none
+Warsh	folded	ن	27279	18:101:12	18:101:12	none
+Warsh	folded	ه	14847	18:29:108	18:29:108	none
+Warsh	folded	و	25671	18:14:21	18:14:21	none
+Warsh	folded	ي	25732	19:15:15	19:15:40	none
+Qālūn	base	ء	2733	18:52:3	18:52:3	none
+Qālūn	base	آ	1595	18:51:17	18:51:17	none
+Qālūn	base	أ	9092	18:80:33	18:81:2	none
+Qālūn	base	ؤ	716	16:86:36	16:86:44	none
+Qālūn	base	إ	5069	18:69:5	18:69:5	none
+Qālūn	base	ئ	683	19:60:26	19:60:26	none
+Qālūn	base	ا	36827	18:56:85	18:56:85	none
+Qālūn	base	ب	11485	18:74:27	18:74:27	none
+Qālūn	base	ة	2346	18:100:59	18:105:84	none
+Qālūn	base	ت	10542	17:107:48	17:109:30	none
+Qālūn	base	ث	1415	18:34:33	18:34:33	none
+Qālūn	base	ج	3317	21:30:49	21:30:49	none
+Qālūn	base	ح	4138	19:6:25	19:10:17	none
+Qālūn	base	خ	2497	18:80:21	18:80:21	none
+Qālūn	base	د	5992	18:87:55	18:88:7	none
+Qālūn	base	ذ	4932	21:39:9	21:41:28	none
+Qālūn	base	ر	12402	20:52:54	20:53:7	none
+Qālūn	base	ز	1598	21:88:2	21:89:32	none
+Qālūn	base	س	6009	18:99:16	18:99:16	none
+Qālūn	base	ش	2124	19:76:50	19:84:17	none
+Qālūn	base	ص	2074	19:30:23	19:30:29	none
+Qālūn	base	ض	1686	18:96:4	18:96:25	none
+Qālūn	base	ط	1273	20:1:1	20:1:1	20:1:1
+Qālūn	base	ظ	853	18:20:8	18:20:8	none
+Qālūn	base	ع	9405	18:86:12	18:86:12	none
+Qālūn	base	غ	1221	18:73:44	18:73:44	none
+Qālūn	base	ف	8748	18:81:11	18:81:27	none
+Qālūn	base	ق	7034	18:77:1	18:77:10	none
+Qālūn	base	ك	10497	17:95:5	17:95:5	none
+Qālūn	base	ل	38098	18:15:69	18:15:70	none
+Qālūn	base	م	26733	18:26:52	18:26:52	none
+Qālūn	base	ن	27279	18:101:12	18:101:12	none
+Qālūn	base	ه	14847	18:29:108	18:29:108	none
+Qālūn	base	و	24955	18:17:103	18:17:103	none
+Qālūn	base	ى	2577	20:50:21	20:50:21	none
+Qālūn	base	ي	19472	18:76:66	18:76:68	none
+Qālūn	base	ے	3003	20:68:8	20:68:8	none
+Qālūn	folded	ء	2733	18:52:3	18:52:3	none
+Qālūn	folded	ا	52583	18:62:8	18:62:8	none
+Qālūn	folded	ب	11485	18:74:27	18:74:27	none
+Qālūn	folded	ة	2346	18:100:59	18:105:84	none
+Qālūn	folded	ت	10542	17:107:48	17:109:30	none
+Qālūn	folded	ث	1415	18:34:33	18:34:33	none
+Qālūn	folded	ج	3317	21:30:49	21:30:49	none
+Qālūn	folded	ح	4138	19:6:25	19:10:17	none
+Qālūn	folded	خ	2497	18:80:21	18:80:21	none
+Qālūn	folded	د	5992	18:87:55	18:88:7	none
+Qālūn	folded	ذ	4932	21:39:9	21:41:28	none
+Qālūn	folded	ر	12402	20:52:54	20:53:7	none
+Qālūn	folded	ز	1598	21:88:2	21:89:32	none
+Qālūn	folded	س	6009	18:99:16	18:99:16	none
+Qālūn	folded	ش	2124	19:76:50	19:84:17	none
+Qālūn	folded	ص	2074	19:30:23	19:30:29	none
+Qālūn	folded	ض	1686	18:96:4	18:96:25	none
+Qālūn	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Qālūn	folded	ظ	853	18:20:8	18:20:8	none
+Qālūn	folded	ع	9405	18:86:12	18:86:12	none
+Qālūn	folded	غ	1221	18:73:44	18:73:44	none
+Qālūn	folded	ف	8748	18:81:11	18:81:27	none
+Qālūn	folded	ق	7034	18:77:1	18:77:10	none
+Qālūn	folded	ك	10497	17:95:5	17:95:5	none
+Qālūn	folded	ل	38098	18:15:69	18:15:70	none
+Qālūn	folded	م	26733	18:26:52	18:26:52	none
+Qālūn	folded	ن	27279	18:101:12	18:101:12	none
+Qālūn	folded	ه	14847	18:29:108	18:29:108	none
+Qālūn	folded	و	25671	18:14:21	18:14:21	none
+Qālūn	folded	ي	25735	19:17:7	19:17:7	none
+Shuʿbah	base	ء	2784	18:88:7	18:88:25	none
+Shuʿbah	base	آ	2949	18:51:2	18:51:2	none
+Shuʿbah	base	أ	9169	18:86:77	18:86:77	none
+Shuʿbah	base	ؤ	721	16:61:45	16:61:45	none
+Shuʿbah	base	إ	5098	18:70:5	18:71:11	none
+Shuʿbah	base	ئ	910	18:5:20	18:10:48	none
+Shuʿbah	base	ا	35437	18:56:72	18:56:72	none
+Shuʿbah	base	ب	11491	18:76:16	18:76:16	none
+Shuʿbah	base	ة	2345	19:10:15	19:10:15	none
+Shuʿbah	base	ت	10515	17:107:48	17:107:48	none
+Shuʿbah	base	ث	1414	18:34:7	18:34:33	none
+Shuʿbah	base	ج	3317	21:30:49	21:30:49	none
+Shuʿbah	base	ح	4140	19:2:5	19:7:25	none
+Shuʿbah	base	خ	2497	18:81:21	18:81:21	none
+Shuʿbah	base	د	5991	18:91:7	18:91:7	none
+Shuʿbah	base	ذ	4932	21:39:9	21:41:28	none
+Shuʿbah	base	ر	12403	20:53:54	20:53:54	none
+Shuʿbah	base	ز	1599	21:89:2	21:89:2	none
+Shuʿbah	base	س	6010	18:102:4	18:103:16	none
+Shuʿbah	base	ش	2124	19:75:82	19:83:17	none
+Shuʿbah	base	ص	2074	19:31:24	19:31:30	none
+Shuʿbah	base	ض	1686	18:100:4	18:100:25	none
+Shuʿbah	base	ط	1273	20:1:1	20:1:1	20:1:1
+Shuʿbah	base	ظ	853	18:20:8	18:20:8	none
+Shuʿbah	base	ع	9405	18:88:12	18:88:12	none
+Shuʿbah	base	غ	1221	18:74:44	18:74:44	none
+Shuʿbah	base	ف	8747	18:82:11	18:82:11	none
+Shuʿbah	base	ق	7034	18:78:1	18:78:10	none
+Shuʿbah	base	ك	10497	17:95:5	17:95:5	none
+Shuʿbah	base	ل	38102	18:15:55	18:15:66	none
+Shuʿbah	base	م	26735	18:26:47	18:26:47	none
+Shuʿbah	base	ن	27269	18:104:35	18:104:35	none
+Shuʿbah	base	ه	14847	18:29:70	18:29:70	none
+Shuʿbah	base	و	24955	18:18:21	18:18:21	none
+Shuʿbah	base	ى	2918	20:40:25	20:40:41	none
+Shuʿbah	base	ي	21923	19:12:4	19:12:4	none
+Shuʿbah	folded	ء	2784	18:88:7	18:88:25	none
+Shuʿbah	folded	ا	52653	18:62:50	18:62:50	none
+Shuʿbah	folded	ب	11491	18:76:16	18:76:16	none
+Shuʿbah	folded	ة	2345	19:10:15	19:10:15	none
+Shuʿbah	folded	ت	10515	17:107:48	17:107:48	none
+Shuʿbah	folded	ث	1414	18:34:7	18:34:33	none
+Shuʿbah	folded	ج	3317	21:30:49	21:30:49	none
+Shuʿbah	folded	ح	4140	19:2:5	19:7:25	none
+Shuʿbah	folded	خ	2497	18:81:21	18:81:21	none
+Shuʿbah	folded	د	5991	18:91:7	18:91:7	none
+Shuʿbah	folded	ذ	4932	21:39:9	21:41:28	none
+Shuʿbah	folded	ر	12403	20:53:54	20:53:54	none
+Shuʿbah	folded	ز	1599	21:89:2	21:89:2	none
+Shuʿbah	folded	س	6010	18:102:4	18:103:16	none
+Shuʿbah	folded	ش	2124	19:75:82	19:83:17	none
+Shuʿbah	folded	ص	2074	19:31:24	19:31:30	none
+Shuʿbah	folded	ض	1686	18:100:4	18:100:25	none
+Shuʿbah	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Shuʿbah	folded	ظ	853	18:20:8	18:20:8	none
+Shuʿbah	folded	ع	9405	18:88:12	18:88:12	none
+Shuʿbah	folded	غ	1221	18:74:44	18:74:44	none
+Shuʿbah	folded	ف	8747	18:82:11	18:82:11	none
+Shuʿbah	folded	ق	7034	18:78:1	18:78:10	none
+Shuʿbah	folded	ك	10497	17:95:5	17:95:5	none
+Shuʿbah	folded	ل	38102	18:15:55	18:15:66	none
+Shuʿbah	folded	م	26735	18:26:47	18:26:47	none
+Shuʿbah	folded	ن	27269	18:104:35	18:104:35	none
+Shuʿbah	folded	ه	14847	18:29:70	18:29:70	none
+Shuʿbah	folded	و	25676	18:14:12	18:14:21	none
+Shuʿbah	folded	ي	25751	19:21:57	19:21:57	none
+Al-Dūrī from Abū ʿAmr	base	ء	2706	18:62:6	18:63:24	none
+Al-Dūrī from Abū ʿAmr	base	آ	2954	18:50:2	18:51:17	none
+Al-Dūrī from Abū ʿAmr	base	أ	9098	18:82:22	18:83:14	none
+Al-Dūrī from Abū ʿAmr	base	ؤ	726	16:79:62	16:84:26	none
+Al-Dūrī from Abū ʿAmr	base	إ	5057	18:62:48	18:62:48	none
+Al-Dūrī from Abū ʿAmr	base	ئ	872	17:95:28	17:100:18	none
+Al-Dūrī from Abū ʿAmr	base	ا	35546	18:56:46	18:56:51	none
+Al-Dūrī from Abū ʿAmr	base	ب	11486	18:74:27	18:75:16	none
+Al-Dūrī from Abū ʿAmr	base	ة	2345	18:105:84	18:105:84	none
+Al-Dūrī from Abū ʿAmr	base	ت	10497	17:101:25	17:101:25	none
+Al-Dūrī from Abū ʿAmr	base	ث	1415	18:33:33	18:33:33	none
+Al-Dūrī from Abū ʿAmr	base	ج	3317	21:30:49	21:30:49	none
+Al-Dūrī from Abū ʿAmr	base	ح	4138	19:6:25	19:10:17	none
+Al-Dūrī from Abū ʿAmr	base	خ	2497	18:80:21	18:80:21	none
+Al-Dūrī from Abū ʿAmr	base	د	5991	18:88:7	18:88:7	none
+Al-Dūrī from Abū ʿAmr	base	ذ	4932	21:39:9	21:41:28	none
+Al-Dūrī from Abū ʿAmr	base	ر	12402	20:52:54	20:53:7	none
+Al-Dūrī from Abū ʿAmr	base	ز	1598	21:88:2	21:89:32	none
+Al-Dūrī from Abū ʿAmr	base	س	6009	18:99:16	18:99:16	none
+Al-Dūrī from Abū ʿAmr	base	ش	2124	19:75:50	19:83:17	none
+Al-Dūrī from Abū ʿAmr	base	ص	2073	19:30:30	19:30:30	none
+Al-Dūrī from Abū ʿAmr	base	ض	1687	18:96:4	18:96:4	none
+Al-Dūrī from Abū ʿAmr	base	ط	1273	20:1:1	20:1:1	20:1:1
+Al-Dūrī from Abū ʿAmr	base	ظ	854	18:20:8	18:22:126	none
+Al-Dūrī from Abū ʿAmr	base	ع	9405	18:86:12	18:86:12	none
+Al-Dūrī from Abū ʿAmr	base	غ	1221	18:73:44	18:73:44	none
+Al-Dūrī from Abū ʿAmr	base	ف	8747	18:81:11	18:81:11	none
+Al-Dūrī from Abū ʿAmr	base	ق	7034	18:77:1	18:77:10	none
+Al-Dūrī from Abū ʿAmr	base	ك	10497	17:95:5	17:95:5	none
+Al-Dūrī from Abū ʿAmr	base	ل	38098	18:15:69	18:15:70	none
+Al-Dūrī from Abū ʿAmr	base	م	26732	18:26:51	18:26:52	none
+Al-Dūrī from Abū ʿAmr	base	ن	27276	18:99:69	18:99:71	none
+Al-Dūrī from Abū ʿAmr	base	ه	14847	18:29:108	18:29:108	none
+Al-Dūrī from Abū ʿAmr	base	و	24950	18:17:118	18:18:1	none
+Al-Dūrī from Abū ʿAmr	base	ى	2329	18:56:102	18:56:102	none
+Al-Dūrī from Abū ʿAmr	base	ي	22563	19:36:28	19:36:28	none
+Al-Dūrī from Abū ʿAmr	folded	ء	2706	18:62:6	18:63:24	none
+Al-Dūrī from Abū ʿAmr	folded	ا	52655	18:62:4	18:62:4	none
+Al-Dūrī from Abū ʿAmr	folded	ب	11486	18:74:27	18:75:16	none
+Al-Dūrī from Abū ʿAmr	folded	ة	2345	18:105:84	18:105:84	none
+Al-Dūrī from Abū ʿAmr	folded	ت	10497	17:101:25	17:101:25	none
+Al-Dūrī from Abū ʿAmr	folded	ث	1415	18:33:33	18:33:33	none
+Al-Dūrī from Abū ʿAmr	folded	ج	3317	21:30:49	21:30:49	none
+Al-Dūrī from Abū ʿAmr	folded	ح	4138	19:6:25	19:10:17	none
+Al-Dūrī from Abū ʿAmr	folded	خ	2497	18:80:21	18:80:21	none
+Al-Dūrī from Abū ʿAmr	folded	د	5991	18:88:7	18:88:7	none
+Al-Dūrī from Abū ʿAmr	folded	ذ	4932	21:39:9	21:41:28	none
+Al-Dūrī from Abū ʿAmr	folded	ر	12402	20:52:54	20:53:7	none
+Al-Dūrī from Abū ʿAmr	folded	ز	1598	21:88:2	21:89:32	none
+Al-Dūrī from Abū ʿAmr	folded	س	6009	18:99:16	18:99:16	none
+Al-Dūrī from Abū ʿAmr	folded	ش	2124	19:75:50	19:83:17	none
+Al-Dūrī from Abū ʿAmr	folded	ص	2073	19:30:30	19:30:30	none
+Al-Dūrī from Abū ʿAmr	folded	ض	1687	18:96:4	18:96:4	none
+Al-Dūrī from Abū ʿAmr	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Al-Dūrī from Abū ʿAmr	folded	ظ	854	18:20:8	18:22:126	none
+Al-Dūrī from Abū ʿAmr	folded	ع	9405	18:86:12	18:86:12	none
+Al-Dūrī from Abū ʿAmr	folded	غ	1221	18:73:44	18:73:44	none
+Al-Dūrī from Abū ʿAmr	folded	ف	8747	18:81:11	18:81:11	none
+Al-Dūrī from Abū ʿAmr	folded	ق	7034	18:77:1	18:77:10	none
+Al-Dūrī from Abū ʿAmr	folded	ك	10497	17:95:5	17:95:5	none
+Al-Dūrī from Abū ʿAmr	folded	ل	38098	18:15:69	18:15:70	none
+Al-Dūrī from Abū ʿAmr	folded	م	26732	18:26:51	18:26:52	none
+Al-Dūrī from Abū ʿAmr	folded	ن	27276	18:99:69	18:99:71	none
+Al-Dūrī from Abū ʿAmr	folded	ه	14847	18:29:108	18:29:108	none
+Al-Dūrī from Abū ʿAmr	folded	و	25676	18:14:12	18:14:21	none
+Al-Dūrī from Abū ʿAmr	folded	ي	25764	19:22:50	19:22:55	none
+Al-Sūsī	base	ء	2698	18:64:18	18:68:14	none
+Al-Sūsī	base	آ	1547	18:68:13	18:68:13	none
+Al-Sūsī	base	أ	8630	19:10:22	19:10:31	none
+Al-Sūsī	base	ؤ	216	16:89:50	17:20:8	none
+Al-Sūsī	base	إ	5057	18:62:48	18:62:48	none
+Al-Sūsī	base	ئ	759	18:25:19	18:25:19	none
+Al-Sūsī	base	ا	37421	18:53:25	18:53:25	none
+Al-Sūsī	base	ب	11486	18:74:27	18:75:16	none
+Al-Sūsī	base	ة	2345	18:105:84	18:105:84	none
+Al-Sūsī	base	ت	10497	17:101:25	17:101:25	none
+Al-Sūsī	base	ث	1415	18:33:33	18:33:33	none
+Al-Sūsī	base	ج	3317	21:30:49	21:30:49	none
+Al-Sūsī	base	ح	4138	19:6:25	19:10:17	none
+Al-Sūsī	base	خ	2497	18:80:21	18:80:21	none
+Al-Sūsī	base	د	5991	18:88:7	18:88:7	none
+Al-Sūsī	base	ذ	4932	21:39:9	21:41:28	none
+Al-Sūsī	base	ر	12402	20:52:54	20:53:7	none
+Al-Sūsī	base	ز	1598	21:88:2	21:89:32	none
+Al-Sūsī	base	س	6009	18:99:16	18:99:16	none
+Al-Sūsī	base	ش	2124	19:75:50	19:83:17	none
+Al-Sūsī	base	ص	2073	19:30:30	19:30:30	none
+Al-Sūsī	base	ض	1687	18:96:4	18:96:4	none
+Al-Sūsī	base	ط	1273	20:1:1	20:1:1	20:1:1
+Al-Sūsī	base	ظ	854	18:20:8	18:22:126	none
+Al-Sūsī	base	ع	9405	18:86:12	18:86:12	none
+Al-Sūsī	base	غ	1221	18:73:44	18:73:44	none
+Al-Sūsī	base	ف	8747	18:81:11	18:81:11	none
+Al-Sūsī	base	ق	7034	18:77:1	18:77:10	none
+Al-Sūsī	base	ك	10497	17:95:5	17:95:5	none
+Al-Sūsī	base	ل	38098	18:15:69	18:15:70	none
+Al-Sūsī	base	م	26732	18:26:51	18:26:52	none
+Al-Sūsī	base	ن	27276	18:99:69	18:99:71	none
+Al-Sūsī	base	ه	14847	18:29:108	18:29:108	none
+Al-Sūsī	base	و	25460	18:15:7	18:15:15	none
+Al-Sūsī	base	ى	2334	18:54:31	18:56:54	none
+Al-Sūsī	base	ي	22671	19:33:25	19:33:25	none
+Al-Sūsī	folded	ء	2698	18:64:18	18:68:14	none
+Al-Sūsī	folded	ا	52655	18:62:4	18:62:4	none
+Al-Sūsī	folded	ب	11486	18:74:27	18:75:16	none
+Al-Sūsī	folded	ة	2345	18:105:84	18:105:84	none
+Al-Sūsī	folded	ت	10497	17:101:25	17:101:25	none
+Al-Sūsī	folded	ث	1415	18:33:33	18:33:33	none
+Al-Sūsī	folded	ج	3317	21:30:49	21:30:49	none
+Al-Sūsī	folded	ح	4138	19:6:25	19:10:17	none
+Al-Sūsī	folded	خ	2497	18:80:21	18:80:21	none
+Al-Sūsī	folded	د	5991	18:88:7	18:88:7	none
+Al-Sūsī	folded	ذ	4932	21:39:9	21:41:28	none
+Al-Sūsī	folded	ر	12402	20:52:54	20:53:7	none
+Al-Sūsī	folded	ز	1598	21:88:2	21:89:32	none
+Al-Sūsī	folded	س	6009	18:99:16	18:99:16	none
+Al-Sūsī	folded	ش	2124	19:75:50	19:83:17	none
+Al-Sūsī	folded	ص	2073	19:30:30	19:30:30	none
+Al-Sūsī	folded	ض	1687	18:96:4	18:96:4	none
+Al-Sūsī	folded	ط	1273	20:1:1	20:1:1	20:1:1
+Al-Sūsī	folded	ظ	854	18:20:8	18:22:126	none
+Al-Sūsī	folded	ع	9405	18:86:12	18:86:12	none
+Al-Sūsī	folded	غ	1221	18:73:44	18:73:44	none
+Al-Sūsī	folded	ف	8747	18:81:11	18:81:11	none
+Al-Sūsī	folded	ق	7034	18:77:1	18:77:10	none
+Al-Sūsī	folded	ك	10497	17:95:5	17:95:5	none
+Al-Sūsī	folded	ل	38098	18:15:69	18:15:70	none
+Al-Sūsī	folded	م	26732	18:26:51	18:26:52	none
+Al-Sūsī	folded	ن	27276	18:99:69	18:99:71	none
+Al-Sūsī	folded	ه	14847	18:29:108	18:29:108	none
+Al-Sūsī	folded	و	25676	18:14:12	18:14:21	none
+Al-Sūsī	folded	ي	25764	19:22:50	19:22:55	none

@@ -2,6 +2,7 @@
 
 import hashlib
 import json
+import xml.etree.ElementTree as ET
 from dataclasses import dataclass
 from pathlib import Path
 
@@ -19,6 +20,7 @@ QURANPEDIA = (
     ("Al-Dūrī from Abū ʿAmr", "duri"), ("Al-Sūsī", "susi"),
 )
 QURANPEDIA_METADATA_SHA = "117045528f8ab07e21f702d45437d1b7e8c9ed22ab580574df0b9b7db06c7723"
+TANZIL_METADATA_SHA = "8867c1d88191472adec9db694b3cd9f135b1a2ef580574d32cf888dcb22c5c7a"
 
 
 @dataclass(frozen=True)
@@ -33,6 +35,11 @@ def checked_bytes(path, expected):
     data = path.read_bytes()
     require(hashlib.sha256(data).hexdigest() == expected, f"SHA-256 mismatch for {path.name}")
     return data
+
+
+def tanzil_metadata():
+    path = ROOT / "70-numerical-miracles-site-claims" / "sources" / "tanzil-quran-metadata.xml"
+    return ET.fromstring(checked_bytes(path, TANZIL_METADATA_SHA))
 
 
 def reading_inputs():

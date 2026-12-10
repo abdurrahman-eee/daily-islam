@@ -1,0 +1,1369 @@
+source	chapter	title	native_verses	selected_verses	selected_words	prefix_verses	title_abjad	signed_difference	equal_counts	equal_all_three
+Tanzil Uthmani 1.0.2	1	الفاتحة	7	7	29	7	525	22	False	False
+Tanzil Uthmani 1.0.2	2	البقرة	286	143	2978	146	338	2832	False	False
+Tanzil Uthmani 1.0.2	3	آل عمران	200	66	1136	163	392	973	False	False
+Tanzil Uthmani 1.0.2	4	النساء	176	44	945	166	143	779	False	False
+Tanzil Uthmani 1.0.2	5	المائدة	120	24	509	157	91	352	False	False
+Tanzil Uthmani 1.0.2	6	الأنعام	165	27	470	157	193	313	False	False
+Tanzil Uthmani 1.0.2	7	الأعراف	206	29	377	163	383	214	False	False
+Tanzil Uthmani 1.0.2	8	الأنفال	75	9	177	151	193	26	False	False
+Tanzil Uthmani 1.0.2	9	التوبة	129	14	297	147	444	150	False	False
+Tanzil Uthmani 1.0.2	10	يونس	109	10	153	142	126	11	False	False
+Tanzil Uthmani 1.0.2	11	هود	123	11	153	140	15	13	False	False
+Tanzil Uthmani 1.0.2	12	يوسف	111	9	140	137	156	3	False	False
+Tanzil Uthmani 1.0.2	13	الرعد	43	3	43	128	305	-85	False	False
+Tanzil Uthmani 1.0.2	14	ابراهيم	52	3	35	121	259	-86	False	False
+Tanzil Uthmani 1.0.2	15	الحجر	99	6	32	121	242	-89	False	False
+Tanzil Uthmani 1.0.2	16	النحل	128	8	119	119	119	0	True	True
+Tanzil Uthmani 1.0.2	17	الإسراء	111	6	99	118	294	-19	False	False
+Tanzil Uthmani 1.0.2	18	الكهف	110	6	77	118	136	-41	False	False
+Tanzil Uthmani 1.0.2	19	مريم	98	5	41	113	290	-72	False	False
+Tanzil Uthmani 1.0.2	20	طه	135	6	80	115	14	-35	False	False
+Tanzil Uthmani 1.0.2	21	الأنبياء	112	5	57	114	96	-57	False	False
+Tanzil Uthmani 1.0.2	22	الحج	78	3	33	113	42	-80	False	False
+Tanzil Uthmani 1.0.2	23	المؤمنون	118	5	44	109	223	-65	False	False
+Tanzil Uthmani 1.0.2	24	النور	64	2	20	108	287	-88	False	False
+Tanzil Uthmani 1.0.2	25	الفرقان	77	3	25	107	462	-82	False	False
+Tanzil Uthmani 1.0.2	26	الشعراء	227	8	43	108	603	-65	False	False
+Tanzil Uthmani 1.0.2	27	النمل	93	3	29	108	151	-79	False	False
+Tanzil Uthmani 1.0.2	28	القصص	88	3	46	105	311	-59	False	False
+Tanzil Uthmani 1.0.2	29	العنكبوت	69	2	40	103	579	-63	False	False
+Tanzil Uthmani 1.0.2	30	الروم	60	2	32	101	277	-69	False	False
+Tanzil Uthmani 1.0.2	31	لقمان	34	1	19	99	221	-80	False	False
+Tanzil Uthmani 1.0.2	32	السجدة	30	0	0	97	103	-97	False	False
+Tanzil Uthmani 1.0.2	33	الأحزاب	73	2	36	94	50	-58	False	False
+Tanzil Uthmani 1.0.2	34	سبإ	54	1	14	91	63	-77	False	False
+Tanzil Uthmani 1.0.2	35	فاطر	45	1	14	89	290	-75	False	False
+Tanzil Uthmani 1.0.2	36	يس	83	2	19	89	70	-70	False	False
+Tanzil Uthmani 1.0.2	37	الصافات	182	4	17	90	603	-73	False	False
+Tanzil Uthmani 1.0.2	38	ص	88	2	14	87	90	-73	False	False
+Tanzil Uthmani 1.0.2	39	الزمر	75	1	9	87	278	-78	False	False
+Tanzil Uthmani 1.0.2	40	غافر	85	2	35	87	1281	-52	False	False
+Tanzil Uthmani 1.0.2	41	فصلت	54	1	9	85	600	-76	False	False
+Tanzil Uthmani 1.0.2	42	الشورى	53	1	15	82	547	-67	False	False
+Tanzil Uthmani 1.0.2	43	الزخرف	89	2	21	82	918	-61	False	False
+Tanzil Uthmani 1.0.2	44	الدخان	59	1	2	81	686	-79	False	False
+Tanzil Uthmani 1.0.2	45	الجاثية	37	0	0	77	550	-77	False	False
+Tanzil Uthmani 1.0.2	46	الأحقاف	35	0	0	73	221	-73	False	False
+Tanzil Uthmani 1.0.2	47	محمد	38	0	0	72	92	-72	False	False
+Tanzil Uthmani 1.0.2	48	الفتح	29	0	0	71	519	-71	False	False
+Tanzil Uthmani 1.0.2	49	الحجرات	18	0	0	71	643	-71	False	False
+Tanzil Uthmani 1.0.2	50	ق	45	0	0	69	100	-69	False	False
+Tanzil Uthmani 1.0.2	51	الذاريات	60	1	11	69	1343	-58	False	False
+Tanzil Uthmani 1.0.2	52	الطور	49	0	0	68	246	-68	False	False
+Tanzil Uthmani 1.0.2	53	النجم	62	1	2	68	124	-66	False	False
+Tanzil Uthmani 1.0.2	54	القمر	55	1	5	68	371	-63	False	False
+Tanzil Uthmani 1.0.2	55	الرحمن	78	1	4	66	329	-62	False	False
+Tanzil Uthmani 1.0.2	56	الواقعة	96	1	4	62	213	-58	False	False
+Tanzil Uthmani 1.0.2	57	الحديد	29	0	0	60	57	-60	False	False
+Tanzil Uthmani 1.0.2	58	المجادلة	22	0	0	59	114	-59	False	False
+Tanzil Uthmani 1.0.2	59	الحشر	24	0	0	58	539	-58	False	False
+Tanzil Uthmani 1.0.2	60	الممتحنة	13	0	0	56	574	-56	False	False
+Tanzil Uthmani 1.0.2	61	الصف	14	0	0	52	201	-52	False	False
+Tanzil Uthmani 1.0.2	62	الجمعة	11	0	0	51	149	-51	False	False
+Tanzil Uthmani 1.0.2	63	المنافقون	11	0	0	50	358	-50	False	False
+Tanzil Uthmani 1.0.2	64	التغابن	18	0	0	50	1484	-50	False	False
+Tanzil Uthmani 1.0.2	65	الطلاق	12	0	0	47	171	-47	False	False
+Tanzil Uthmani 1.0.2	66	التحريم	12	0	0	47	689	-47	False	False
+Tanzil Uthmani 1.0.2	67	الملك	30	0	0	46	121	-46	False	False
+Tanzil Uthmani 1.0.2	68	القلم	52	0	0	45	201	-45	False	False
+Tanzil Uthmani 1.0.2	69	الحاقة	52	0	0	44	145	-44	False	False
+Tanzil Uthmani 1.0.2	70	المعارج	44	0	0	43	345	-43	False	False
+Tanzil Uthmani 1.0.2	71	نوح	28	0	0	43	64	-43	False	False
+Tanzil Uthmani 1.0.2	72	الجن	28	0	0	42	84	-42	False	False
+Tanzil Uthmani 1.0.2	73	المزمل	20	0	0	42	148	-42	False	False
+Tanzil Uthmani 1.0.2	74	المدثر	56	0	0	41	775	-41	False	False
+Tanzil Uthmani 1.0.2	75	القيامة	40	0	0	41	187	-41	False	False
+Tanzil Uthmani 1.0.2	76	الانسان	31	0	0	38	193	-38	False	False
+Tanzil Uthmani 1.0.2	77	المرسلات	50	0	0	38	762	-38	False	False
+Tanzil Uthmani 1.0.2	78	النبإ	40	0	0	37	84	-37	False	False
+Tanzil Uthmani 1.0.2	79	النازعات	46	0	0	35	560	-35	False	False
+Tanzil Uthmani 1.0.2	80	عبس	42	0	0	35	132	-35	False	False
+Tanzil Uthmani 1.0.2	81	التكوير	29	0	0	35	667	-35	False	False
+Tanzil Uthmani 1.0.2	82	الإنفطار	19	0	0	35	372	-35	False	False
+Tanzil Uthmani 1.0.2	83	المطففين	36	0	0	34	300	-34	False	False
+Tanzil Uthmani 1.0.2	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Tanzil Uthmani 1.0.2	85	البروج	22	0	0	33	242	-33	False	False
+Tanzil Uthmani 1.0.2	86	الطارق	17	0	0	32	341	-32	False	False
+Tanzil Uthmani 1.0.2	87	الأعلى	19	0	0	32	142	-32	False	False
+Tanzil Uthmani 1.0.2	88	الغاشية	26	0	0	32	1347	-32	False	False
+Tanzil Uthmani 1.0.2	89	الفجر	30	0	0	29	314	-29	False	False
+Tanzil Uthmani 1.0.2	90	البلد	20	0	0	28	67	-28	False	False
+Tanzil Uthmani 1.0.2	91	الشمس	15	0	0	28	431	-28	False	False
+Tanzil Uthmani 1.0.2	92	الليل	21	0	0	27	101	-27	False	False
+Tanzil Uthmani 1.0.2	93	الضحى	11	0	0	27	849	-27	False	False
+Tanzil Uthmani 1.0.2	94	الشرح	8	0	0	26	539	-26	False	False
+Tanzil Uthmani 1.0.2	95	التين	8	0	0	26	491	-26	False	False
+Tanzil Uthmani 1.0.2	96	العلق	19	0	0	25	231	-25	False	False
+Tanzil Uthmani 1.0.2	97	القدر	5	0	0	24	335	-24	False	False
+Tanzil Uthmani 1.0.2	98	البينة	8	0	0	24	98	-24	False	False
+Tanzil Uthmani 1.0.2	99	الزلزلة	8	0	0	23	110	-23	False	False
+Tanzil Uthmani 1.0.2	100	العاديات	11	0	0	22	517	-22	False	False
+Tanzil Uthmani 1.0.2	101	القارعة	11	0	0	21	407	-21	False	False
+Tanzil Uthmani 1.0.2	102	التكاثر	8	0	0	21	1152	-21	False	False
+Tanzil Uthmani 1.0.2	103	العصر	3	0	0	21	391	-21	False	False
+Tanzil Uthmani 1.0.2	104	الهمزة	9	0	0	20	88	-20	False	False
+Tanzil Uthmani 1.0.2	105	الفيل	5	0	0	20	151	-20	False	False
+Tanzil Uthmani 1.0.2	106	قريش	4	0	0	20	610	-20	False	False
+Tanzil Uthmani 1.0.2	107	الماعون	7	0	0	20	198	-20	False	False
+Tanzil Uthmani 1.0.2	108	الكوثر	3	0	0	20	757	-20	False	False
+Tanzil Uthmani 1.0.2	109	الكافرون	6	0	0	20	388	-20	False	False
+Tanzil Uthmani 1.0.2	110	النصر	3	0	0	19	371	-19	False	False
+Tanzil Uthmani 1.0.2	111	المسد	5	0	0	18	135	-18	False	False
+Tanzil Uthmani 1.0.2	112	الإخلاص	4	0	0	16	753	-16	False	False
+Tanzil Uthmani 1.0.2	113	الفلق	5	0	0	15	241	-15	False	False
+Tanzil Uthmani 1.0.2	114	الناس	6	0	0	14	142	-14	False	False
+Tanzil Simple Plain 1.1	1	الفاتحة	7	7	29	7	525	22	False	False
+Tanzil Simple Plain 1.1	2	البقرة	286	143	2991	146	338	2845	False	False
+Tanzil Simple Plain 1.1	3	آل عمران	200	66	1142	163	392	979	False	False
+Tanzil Simple Plain 1.1	4	النساء	176	44	947	166	143	781	False	False
+Tanzil Simple Plain 1.1	5	المائدة	120	24	517	157	91	360	False	False
+Tanzil Simple Plain 1.1	6	الأنعام	165	27	471	157	193	314	False	False
+Tanzil Simple Plain 1.1	7	الأعراف	206	29	379	163	383	216	False	False
+Tanzil Simple Plain 1.1	8	الأنفال	75	9	179	151	193	28	False	False
+Tanzil Simple Plain 1.1	9	التوبة	129	14	297	147	444	150	False	False
+Tanzil Simple Plain 1.1	10	يونس	109	10	153	142	126	11	False	False
+Tanzil Simple Plain 1.1	11	هود	123	11	156	140	15	16	False	False
+Tanzil Simple Plain 1.1	12	يوسف	111	9	141	137	156	4	False	False
+Tanzil Simple Plain 1.1	13	الرعد	43	3	43	128	305	-85	False	False
+Tanzil Simple Plain 1.1	14	ابراهيم	52	3	35	121	259	-86	False	False
+Tanzil Simple Plain 1.1	15	الحجر	99	6	32	121	242	-89	False	False
+Tanzil Simple Plain 1.1	16	النحل	128	8	119	119	119	0	True	True
+Tanzil Simple Plain 1.1	17	الإسراء	111	6	100	118	294	-18	False	False
+Tanzil Simple Plain 1.1	18	الكهف	110	6	77	118	136	-41	False	False
+Tanzil Simple Plain 1.1	19	مريم	98	5	41	113	290	-72	False	False
+Tanzil Simple Plain 1.1	20	طه	135	6	83	115	14	-32	False	False
+Tanzil Simple Plain 1.1	21	الأنبياء	112	5	57	114	96	-57	False	False
+Tanzil Simple Plain 1.1	22	الحج	78	3	33	113	42	-80	False	False
+Tanzil Simple Plain 1.1	23	المؤمنون	118	5	45	109	223	-64	False	False
+Tanzil Simple Plain 1.1	24	النور	64	2	20	108	287	-88	False	False
+Tanzil Simple Plain 1.1	25	الفرقان	77	3	25	107	462	-82	False	False
+Tanzil Simple Plain 1.1	26	الشعراء	227	8	43	108	603	-65	False	False
+Tanzil Simple Plain 1.1	27	النمل	93	3	29	108	151	-79	False	False
+Tanzil Simple Plain 1.1	28	القصص	88	3	46	105	311	-59	False	False
+Tanzil Simple Plain 1.1	29	العنكبوت	69	2	40	103	579	-63	False	False
+Tanzil Simple Plain 1.1	30	الروم	60	2	32	101	277	-69	False	False
+Tanzil Simple Plain 1.1	31	لقمان	34	1	19	99	221	-80	False	False
+Tanzil Simple Plain 1.1	32	السجدة	30	0	0	97	103	-97	False	False
+Tanzil Simple Plain 1.1	33	الأحزاب	73	2	37	94	50	-57	False	False
+Tanzil Simple Plain 1.1	34	سبإ	54	1	14	91	63	-77	False	False
+Tanzil Simple Plain 1.1	35	فاطر	45	1	14	89	290	-75	False	False
+Tanzil Simple Plain 1.1	36	يس	83	2	19	89	70	-70	False	False
+Tanzil Simple Plain 1.1	37	الصافات	182	4	17	90	603	-73	False	False
+Tanzil Simple Plain 1.1	38	ص	88	2	14	87	90	-73	False	False
+Tanzil Simple Plain 1.1	39	الزمر	75	1	10	87	278	-77	False	False
+Tanzil Simple Plain 1.1	40	غافر	85	2	35	87	1281	-52	False	False
+Tanzil Simple Plain 1.1	41	فصلت	54	1	9	85	600	-76	False	False
+Tanzil Simple Plain 1.1	42	الشورى	53	1	15	82	547	-67	False	False
+Tanzil Simple Plain 1.1	43	الزخرف	89	2	21	82	918	-61	False	False
+Tanzil Simple Plain 1.1	44	الدخان	59	1	2	81	686	-79	False	False
+Tanzil Simple Plain 1.1	45	الجاثية	37	0	0	77	550	-77	False	False
+Tanzil Simple Plain 1.1	46	الأحقاف	35	0	0	73	221	-73	False	False
+Tanzil Simple Plain 1.1	47	محمد	38	0	0	72	92	-72	False	False
+Tanzil Simple Plain 1.1	48	الفتح	29	0	0	71	519	-71	False	False
+Tanzil Simple Plain 1.1	49	الحجرات	18	0	0	71	643	-71	False	False
+Tanzil Simple Plain 1.1	50	ق	45	0	0	69	100	-69	False	False
+Tanzil Simple Plain 1.1	51	الذاريات	60	1	11	69	1343	-58	False	False
+Tanzil Simple Plain 1.1	52	الطور	49	0	0	68	246	-68	False	False
+Tanzil Simple Plain 1.1	53	النجم	62	1	2	68	124	-66	False	False
+Tanzil Simple Plain 1.1	54	القمر	55	1	5	68	371	-63	False	False
+Tanzil Simple Plain 1.1	55	الرحمن	78	1	4	66	329	-62	False	False
+Tanzil Simple Plain 1.1	56	الواقعة	96	1	4	62	213	-58	False	False
+Tanzil Simple Plain 1.1	57	الحديد	29	0	0	60	57	-60	False	False
+Tanzil Simple Plain 1.1	58	المجادلة	22	0	0	59	114	-59	False	False
+Tanzil Simple Plain 1.1	59	الحشر	24	0	0	58	539	-58	False	False
+Tanzil Simple Plain 1.1	60	الممتحنة	13	0	0	56	574	-56	False	False
+Tanzil Simple Plain 1.1	61	الصف	14	0	0	52	201	-52	False	False
+Tanzil Simple Plain 1.1	62	الجمعة	11	0	0	51	149	-51	False	False
+Tanzil Simple Plain 1.1	63	المنافقون	11	0	0	50	358	-50	False	False
+Tanzil Simple Plain 1.1	64	التغابن	18	0	0	50	1484	-50	False	False
+Tanzil Simple Plain 1.1	65	الطلاق	12	0	0	47	171	-47	False	False
+Tanzil Simple Plain 1.1	66	التحريم	12	0	0	47	689	-47	False	False
+Tanzil Simple Plain 1.1	67	الملك	30	0	0	46	121	-46	False	False
+Tanzil Simple Plain 1.1	68	القلم	52	0	0	45	201	-45	False	False
+Tanzil Simple Plain 1.1	69	الحاقة	52	0	0	44	145	-44	False	False
+Tanzil Simple Plain 1.1	70	المعارج	44	0	0	43	345	-43	False	False
+Tanzil Simple Plain 1.1	71	نوح	28	0	0	43	64	-43	False	False
+Tanzil Simple Plain 1.1	72	الجن	28	0	0	42	84	-42	False	False
+Tanzil Simple Plain 1.1	73	المزمل	20	0	0	42	148	-42	False	False
+Tanzil Simple Plain 1.1	74	المدثر	56	0	0	41	775	-41	False	False
+Tanzil Simple Plain 1.1	75	القيامة	40	0	0	41	187	-41	False	False
+Tanzil Simple Plain 1.1	76	الانسان	31	0	0	38	193	-38	False	False
+Tanzil Simple Plain 1.1	77	المرسلات	50	0	0	38	762	-38	False	False
+Tanzil Simple Plain 1.1	78	النبإ	40	0	0	37	84	-37	False	False
+Tanzil Simple Plain 1.1	79	النازعات	46	0	0	35	560	-35	False	False
+Tanzil Simple Plain 1.1	80	عبس	42	0	0	35	132	-35	False	False
+Tanzil Simple Plain 1.1	81	التكوير	29	0	0	35	667	-35	False	False
+Tanzil Simple Plain 1.1	82	الإنفطار	19	0	0	35	372	-35	False	False
+Tanzil Simple Plain 1.1	83	المطففين	36	0	0	34	300	-34	False	False
+Tanzil Simple Plain 1.1	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Tanzil Simple Plain 1.1	85	البروج	22	0	0	33	242	-33	False	False
+Tanzil Simple Plain 1.1	86	الطارق	17	0	0	32	341	-32	False	False
+Tanzil Simple Plain 1.1	87	الأعلى	19	0	0	32	142	-32	False	False
+Tanzil Simple Plain 1.1	88	الغاشية	26	0	0	32	1347	-32	False	False
+Tanzil Simple Plain 1.1	89	الفجر	30	0	0	29	314	-29	False	False
+Tanzil Simple Plain 1.1	90	البلد	20	0	0	28	67	-28	False	False
+Tanzil Simple Plain 1.1	91	الشمس	15	0	0	28	431	-28	False	False
+Tanzil Simple Plain 1.1	92	الليل	21	0	0	27	101	-27	False	False
+Tanzil Simple Plain 1.1	93	الضحى	11	0	0	27	849	-27	False	False
+Tanzil Simple Plain 1.1	94	الشرح	8	0	0	26	539	-26	False	False
+Tanzil Simple Plain 1.1	95	التين	8	0	0	26	491	-26	False	False
+Tanzil Simple Plain 1.1	96	العلق	19	0	0	25	231	-25	False	False
+Tanzil Simple Plain 1.1	97	القدر	5	0	0	24	335	-24	False	False
+Tanzil Simple Plain 1.1	98	البينة	8	0	0	24	98	-24	False	False
+Tanzil Simple Plain 1.1	99	الزلزلة	8	0	0	23	110	-23	False	False
+Tanzil Simple Plain 1.1	100	العاديات	11	0	0	22	517	-22	False	False
+Tanzil Simple Plain 1.1	101	القارعة	11	0	0	21	407	-21	False	False
+Tanzil Simple Plain 1.1	102	التكاثر	8	0	0	21	1152	-21	False	False
+Tanzil Simple Plain 1.1	103	العصر	3	0	0	21	391	-21	False	False
+Tanzil Simple Plain 1.1	104	الهمزة	9	0	0	20	88	-20	False	False
+Tanzil Simple Plain 1.1	105	الفيل	5	0	0	20	151	-20	False	False
+Tanzil Simple Plain 1.1	106	قريش	4	0	0	20	610	-20	False	False
+Tanzil Simple Plain 1.1	107	الماعون	7	0	0	20	198	-20	False	False
+Tanzil Simple Plain 1.1	108	الكوثر	3	0	0	20	757	-20	False	False
+Tanzil Simple Plain 1.1	109	الكافرون	6	0	0	20	388	-20	False	False
+Tanzil Simple Plain 1.1	110	النصر	3	0	0	19	371	-19	False	False
+Tanzil Simple Plain 1.1	111	المسد	5	0	0	18	135	-18	False	False
+Tanzil Simple Plain 1.1	112	الإخلاص	4	0	0	16	753	-16	False	False
+Tanzil Simple Plain 1.1	113	الفلق	5	0	0	15	241	-15	False	False
+Tanzil Simple Plain 1.1	114	الناس	6	0	0	14	142	-14	False	False
+Tanzil Uthmani 1.1	1	الفاتحة	7	7	29	7	525	22	False	False
+Tanzil Uthmani 1.1	2	البقرة	286	143	2978	146	338	2832	False	False
+Tanzil Uthmani 1.1	3	آل عمران	200	66	1136	163	392	973	False	False
+Tanzil Uthmani 1.1	4	النساء	176	44	945	166	143	779	False	False
+Tanzil Uthmani 1.1	5	المائدة	120	24	509	157	91	352	False	False
+Tanzil Uthmani 1.1	6	الأنعام	165	27	470	157	193	313	False	False
+Tanzil Uthmani 1.1	7	الأعراف	206	29	377	163	383	214	False	False
+Tanzil Uthmani 1.1	8	الأنفال	75	9	177	151	193	26	False	False
+Tanzil Uthmani 1.1	9	التوبة	129	14	297	147	444	150	False	False
+Tanzil Uthmani 1.1	10	يونس	109	10	153	142	126	11	False	False
+Tanzil Uthmani 1.1	11	هود	123	11	153	140	15	13	False	False
+Tanzil Uthmani 1.1	12	يوسف	111	9	140	137	156	3	False	False
+Tanzil Uthmani 1.1	13	الرعد	43	3	43	128	305	-85	False	False
+Tanzil Uthmani 1.1	14	ابراهيم	52	3	35	121	259	-86	False	False
+Tanzil Uthmani 1.1	15	الحجر	99	6	32	121	242	-89	False	False
+Tanzil Uthmani 1.1	16	النحل	128	8	119	119	119	0	True	True
+Tanzil Uthmani 1.1	17	الإسراء	111	6	99	118	294	-19	False	False
+Tanzil Uthmani 1.1	18	الكهف	110	6	77	118	136	-41	False	False
+Tanzil Uthmani 1.1	19	مريم	98	5	41	113	290	-72	False	False
+Tanzil Uthmani 1.1	20	طه	135	6	80	115	14	-35	False	False
+Tanzil Uthmani 1.1	21	الأنبياء	112	5	57	114	96	-57	False	False
+Tanzil Uthmani 1.1	22	الحج	78	3	33	113	42	-80	False	False
+Tanzil Uthmani 1.1	23	المؤمنون	118	5	44	109	223	-65	False	False
+Tanzil Uthmani 1.1	24	النور	64	2	20	108	287	-88	False	False
+Tanzil Uthmani 1.1	25	الفرقان	77	3	25	107	462	-82	False	False
+Tanzil Uthmani 1.1	26	الشعراء	227	8	43	108	603	-65	False	False
+Tanzil Uthmani 1.1	27	النمل	93	3	29	108	151	-79	False	False
+Tanzil Uthmani 1.1	28	القصص	88	3	46	105	311	-59	False	False
+Tanzil Uthmani 1.1	29	العنكبوت	69	2	40	103	579	-63	False	False
+Tanzil Uthmani 1.1	30	الروم	60	2	32	101	277	-69	False	False
+Tanzil Uthmani 1.1	31	لقمان	34	1	19	99	221	-80	False	False
+Tanzil Uthmani 1.1	32	السجدة	30	0	0	97	103	-97	False	False
+Tanzil Uthmani 1.1	33	الأحزاب	73	2	36	94	50	-58	False	False
+Tanzil Uthmani 1.1	34	سبإ	54	1	14	91	63	-77	False	False
+Tanzil Uthmani 1.1	35	فاطر	45	1	14	89	290	-75	False	False
+Tanzil Uthmani 1.1	36	يس	83	2	19	89	70	-70	False	False
+Tanzil Uthmani 1.1	37	الصافات	182	4	17	90	603	-73	False	False
+Tanzil Uthmani 1.1	38	ص	88	2	14	87	90	-73	False	False
+Tanzil Uthmani 1.1	39	الزمر	75	1	9	87	278	-78	False	False
+Tanzil Uthmani 1.1	40	غافر	85	2	35	87	1281	-52	False	False
+Tanzil Uthmani 1.1	41	فصلت	54	1	9	85	600	-76	False	False
+Tanzil Uthmani 1.1	42	الشورى	53	1	15	82	547	-67	False	False
+Tanzil Uthmani 1.1	43	الزخرف	89	2	21	82	918	-61	False	False
+Tanzil Uthmani 1.1	44	الدخان	59	1	2	81	686	-79	False	False
+Tanzil Uthmani 1.1	45	الجاثية	37	0	0	77	550	-77	False	False
+Tanzil Uthmani 1.1	46	الأحقاف	35	0	0	73	221	-73	False	False
+Tanzil Uthmani 1.1	47	محمد	38	0	0	72	92	-72	False	False
+Tanzil Uthmani 1.1	48	الفتح	29	0	0	71	519	-71	False	False
+Tanzil Uthmani 1.1	49	الحجرات	18	0	0	71	643	-71	False	False
+Tanzil Uthmani 1.1	50	ق	45	0	0	69	100	-69	False	False
+Tanzil Uthmani 1.1	51	الذاريات	60	1	11	69	1343	-58	False	False
+Tanzil Uthmani 1.1	52	الطور	49	0	0	68	246	-68	False	False
+Tanzil Uthmani 1.1	53	النجم	62	1	2	68	124	-66	False	False
+Tanzil Uthmani 1.1	54	القمر	55	1	5	68	371	-63	False	False
+Tanzil Uthmani 1.1	55	الرحمن	78	1	4	66	329	-62	False	False
+Tanzil Uthmani 1.1	56	الواقعة	96	1	4	62	213	-58	False	False
+Tanzil Uthmani 1.1	57	الحديد	29	0	0	60	57	-60	False	False
+Tanzil Uthmani 1.1	58	المجادلة	22	0	0	59	114	-59	False	False
+Tanzil Uthmani 1.1	59	الحشر	24	0	0	58	539	-58	False	False
+Tanzil Uthmani 1.1	60	الممتحنة	13	0	0	56	574	-56	False	False
+Tanzil Uthmani 1.1	61	الصف	14	0	0	52	201	-52	False	False
+Tanzil Uthmani 1.1	62	الجمعة	11	0	0	51	149	-51	False	False
+Tanzil Uthmani 1.1	63	المنافقون	11	0	0	50	358	-50	False	False
+Tanzil Uthmani 1.1	64	التغابن	18	0	0	50	1484	-50	False	False
+Tanzil Uthmani 1.1	65	الطلاق	12	0	0	47	171	-47	False	False
+Tanzil Uthmani 1.1	66	التحريم	12	0	0	47	689	-47	False	False
+Tanzil Uthmani 1.1	67	الملك	30	0	0	46	121	-46	False	False
+Tanzil Uthmani 1.1	68	القلم	52	0	0	45	201	-45	False	False
+Tanzil Uthmani 1.1	69	الحاقة	52	0	0	44	145	-44	False	False
+Tanzil Uthmani 1.1	70	المعارج	44	0	0	43	345	-43	False	False
+Tanzil Uthmani 1.1	71	نوح	28	0	0	43	64	-43	False	False
+Tanzil Uthmani 1.1	72	الجن	28	0	0	42	84	-42	False	False
+Tanzil Uthmani 1.1	73	المزمل	20	0	0	42	148	-42	False	False
+Tanzil Uthmani 1.1	74	المدثر	56	0	0	41	775	-41	False	False
+Tanzil Uthmani 1.1	75	القيامة	40	0	0	41	187	-41	False	False
+Tanzil Uthmani 1.1	76	الانسان	31	0	0	38	193	-38	False	False
+Tanzil Uthmani 1.1	77	المرسلات	50	0	0	38	762	-38	False	False
+Tanzil Uthmani 1.1	78	النبإ	40	0	0	37	84	-37	False	False
+Tanzil Uthmani 1.1	79	النازعات	46	0	0	35	560	-35	False	False
+Tanzil Uthmani 1.1	80	عبس	42	0	0	35	132	-35	False	False
+Tanzil Uthmani 1.1	81	التكوير	29	0	0	35	667	-35	False	False
+Tanzil Uthmani 1.1	82	الإنفطار	19	0	0	35	372	-35	False	False
+Tanzil Uthmani 1.1	83	المطففين	36	0	0	34	300	-34	False	False
+Tanzil Uthmani 1.1	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Tanzil Uthmani 1.1	85	البروج	22	0	0	33	242	-33	False	False
+Tanzil Uthmani 1.1	86	الطارق	17	0	0	32	341	-32	False	False
+Tanzil Uthmani 1.1	87	الأعلى	19	0	0	32	142	-32	False	False
+Tanzil Uthmani 1.1	88	الغاشية	26	0	0	32	1347	-32	False	False
+Tanzil Uthmani 1.1	89	الفجر	30	0	0	29	314	-29	False	False
+Tanzil Uthmani 1.1	90	البلد	20	0	0	28	67	-28	False	False
+Tanzil Uthmani 1.1	91	الشمس	15	0	0	28	431	-28	False	False
+Tanzil Uthmani 1.1	92	الليل	21	0	0	27	101	-27	False	False
+Tanzil Uthmani 1.1	93	الضحى	11	0	0	27	849	-27	False	False
+Tanzil Uthmani 1.1	94	الشرح	8	0	0	26	539	-26	False	False
+Tanzil Uthmani 1.1	95	التين	8	0	0	26	491	-26	False	False
+Tanzil Uthmani 1.1	96	العلق	19	0	0	25	231	-25	False	False
+Tanzil Uthmani 1.1	97	القدر	5	0	0	24	335	-24	False	False
+Tanzil Uthmani 1.1	98	البينة	8	0	0	24	98	-24	False	False
+Tanzil Uthmani 1.1	99	الزلزلة	8	0	0	23	110	-23	False	False
+Tanzil Uthmani 1.1	100	العاديات	11	0	0	22	517	-22	False	False
+Tanzil Uthmani 1.1	101	القارعة	11	0	0	21	407	-21	False	False
+Tanzil Uthmani 1.1	102	التكاثر	8	0	0	21	1152	-21	False	False
+Tanzil Uthmani 1.1	103	العصر	3	0	0	21	391	-21	False	False
+Tanzil Uthmani 1.1	104	الهمزة	9	0	0	20	88	-20	False	False
+Tanzil Uthmani 1.1	105	الفيل	5	0	0	20	151	-20	False	False
+Tanzil Uthmani 1.1	106	قريش	4	0	0	20	610	-20	False	False
+Tanzil Uthmani 1.1	107	الماعون	7	0	0	20	198	-20	False	False
+Tanzil Uthmani 1.1	108	الكوثر	3	0	0	20	757	-20	False	False
+Tanzil Uthmani 1.1	109	الكافرون	6	0	0	20	388	-20	False	False
+Tanzil Uthmani 1.1	110	النصر	3	0	0	19	371	-19	False	False
+Tanzil Uthmani 1.1	111	المسد	5	0	0	18	135	-18	False	False
+Tanzil Uthmani 1.1	112	الإخلاص	4	0	0	16	753	-16	False	False
+Tanzil Uthmani 1.1	113	الفلق	5	0	0	15	241	-15	False	False
+Tanzil Uthmani 1.1	114	الناس	6	0	0	14	142	-14	False	False
+Tanzil Uthmani Minimal 1.1	1	الفاتحة	7	7	29	7	525	22	False	False
+Tanzil Uthmani Minimal 1.1	2	البقرة	286	143	2978	146	338	2832	False	False
+Tanzil Uthmani Minimal 1.1	3	آل عمران	200	66	1136	163	392	973	False	False
+Tanzil Uthmani Minimal 1.1	4	النساء	176	44	945	166	143	779	False	False
+Tanzil Uthmani Minimal 1.1	5	المائدة	120	24	509	157	91	352	False	False
+Tanzil Uthmani Minimal 1.1	6	الأنعام	165	27	470	157	193	313	False	False
+Tanzil Uthmani Minimal 1.1	7	الأعراف	206	29	377	163	383	214	False	False
+Tanzil Uthmani Minimal 1.1	8	الأنفال	75	9	177	151	193	26	False	False
+Tanzil Uthmani Minimal 1.1	9	التوبة	129	14	297	147	444	150	False	False
+Tanzil Uthmani Minimal 1.1	10	يونس	109	10	153	142	126	11	False	False
+Tanzil Uthmani Minimal 1.1	11	هود	123	11	153	140	15	13	False	False
+Tanzil Uthmani Minimal 1.1	12	يوسف	111	9	140	137	156	3	False	False
+Tanzil Uthmani Minimal 1.1	13	الرعد	43	3	43	128	305	-85	False	False
+Tanzil Uthmani Minimal 1.1	14	ابراهيم	52	3	35	121	259	-86	False	False
+Tanzil Uthmani Minimal 1.1	15	الحجر	99	6	32	121	242	-89	False	False
+Tanzil Uthmani Minimal 1.1	16	النحل	128	8	119	119	119	0	True	True
+Tanzil Uthmani Minimal 1.1	17	الإسراء	111	6	99	118	294	-19	False	False
+Tanzil Uthmani Minimal 1.1	18	الكهف	110	6	77	118	136	-41	False	False
+Tanzil Uthmani Minimal 1.1	19	مريم	98	5	41	113	290	-72	False	False
+Tanzil Uthmani Minimal 1.1	20	طه	135	6	80	115	14	-35	False	False
+Tanzil Uthmani Minimal 1.1	21	الأنبياء	112	5	57	114	96	-57	False	False
+Tanzil Uthmani Minimal 1.1	22	الحج	78	3	33	113	42	-80	False	False
+Tanzil Uthmani Minimal 1.1	23	المؤمنون	118	5	44	109	223	-65	False	False
+Tanzil Uthmani Minimal 1.1	24	النور	64	2	20	108	287	-88	False	False
+Tanzil Uthmani Minimal 1.1	25	الفرقان	77	3	25	107	462	-82	False	False
+Tanzil Uthmani Minimal 1.1	26	الشعراء	227	8	43	108	603	-65	False	False
+Tanzil Uthmani Minimal 1.1	27	النمل	93	3	29	108	151	-79	False	False
+Tanzil Uthmani Minimal 1.1	28	القصص	88	3	46	105	311	-59	False	False
+Tanzil Uthmani Minimal 1.1	29	العنكبوت	69	2	40	103	579	-63	False	False
+Tanzil Uthmani Minimal 1.1	30	الروم	60	2	32	101	277	-69	False	False
+Tanzil Uthmani Minimal 1.1	31	لقمان	34	1	19	99	221	-80	False	False
+Tanzil Uthmani Minimal 1.1	32	السجدة	30	0	0	97	103	-97	False	False
+Tanzil Uthmani Minimal 1.1	33	الأحزاب	73	2	36	94	50	-58	False	False
+Tanzil Uthmani Minimal 1.1	34	سبإ	54	1	14	91	63	-77	False	False
+Tanzil Uthmani Minimal 1.1	35	فاطر	45	1	14	89	290	-75	False	False
+Tanzil Uthmani Minimal 1.1	36	يس	83	2	19	89	70	-70	False	False
+Tanzil Uthmani Minimal 1.1	37	الصافات	182	4	17	90	603	-73	False	False
+Tanzil Uthmani Minimal 1.1	38	ص	88	2	14	87	90	-73	False	False
+Tanzil Uthmani Minimal 1.1	39	الزمر	75	1	9	87	278	-78	False	False
+Tanzil Uthmani Minimal 1.1	40	غافر	85	2	35	87	1281	-52	False	False
+Tanzil Uthmani Minimal 1.1	41	فصلت	54	1	9	85	600	-76	False	False
+Tanzil Uthmani Minimal 1.1	42	الشورى	53	1	15	82	547	-67	False	False
+Tanzil Uthmani Minimal 1.1	43	الزخرف	89	2	21	82	918	-61	False	False
+Tanzil Uthmani Minimal 1.1	44	الدخان	59	1	2	81	686	-79	False	False
+Tanzil Uthmani Minimal 1.1	45	الجاثية	37	0	0	77	550	-77	False	False
+Tanzil Uthmani Minimal 1.1	46	الأحقاف	35	0	0	73	221	-73	False	False
+Tanzil Uthmani Minimal 1.1	47	محمد	38	0	0	72	92	-72	False	False
+Tanzil Uthmani Minimal 1.1	48	الفتح	29	0	0	71	519	-71	False	False
+Tanzil Uthmani Minimal 1.1	49	الحجرات	18	0	0	71	643	-71	False	False
+Tanzil Uthmani Minimal 1.1	50	ق	45	0	0	69	100	-69	False	False
+Tanzil Uthmani Minimal 1.1	51	الذاريات	60	1	11	69	1343	-58	False	False
+Tanzil Uthmani Minimal 1.1	52	الطور	49	0	0	68	246	-68	False	False
+Tanzil Uthmani Minimal 1.1	53	النجم	62	1	2	68	124	-66	False	False
+Tanzil Uthmani Minimal 1.1	54	القمر	55	1	5	68	371	-63	False	False
+Tanzil Uthmani Minimal 1.1	55	الرحمن	78	1	4	66	329	-62	False	False
+Tanzil Uthmani Minimal 1.1	56	الواقعة	96	1	4	62	213	-58	False	False
+Tanzil Uthmani Minimal 1.1	57	الحديد	29	0	0	60	57	-60	False	False
+Tanzil Uthmani Minimal 1.1	58	المجادلة	22	0	0	59	114	-59	False	False
+Tanzil Uthmani Minimal 1.1	59	الحشر	24	0	0	58	539	-58	False	False
+Tanzil Uthmani Minimal 1.1	60	الممتحنة	13	0	0	56	574	-56	False	False
+Tanzil Uthmani Minimal 1.1	61	الصف	14	0	0	52	201	-52	False	False
+Tanzil Uthmani Minimal 1.1	62	الجمعة	11	0	0	51	149	-51	False	False
+Tanzil Uthmani Minimal 1.1	63	المنافقون	11	0	0	50	358	-50	False	False
+Tanzil Uthmani Minimal 1.1	64	التغابن	18	0	0	50	1484	-50	False	False
+Tanzil Uthmani Minimal 1.1	65	الطلاق	12	0	0	47	171	-47	False	False
+Tanzil Uthmani Minimal 1.1	66	التحريم	12	0	0	47	689	-47	False	False
+Tanzil Uthmani Minimal 1.1	67	الملك	30	0	0	46	121	-46	False	False
+Tanzil Uthmani Minimal 1.1	68	القلم	52	0	0	45	201	-45	False	False
+Tanzil Uthmani Minimal 1.1	69	الحاقة	52	0	0	44	145	-44	False	False
+Tanzil Uthmani Minimal 1.1	70	المعارج	44	0	0	43	345	-43	False	False
+Tanzil Uthmani Minimal 1.1	71	نوح	28	0	0	43	64	-43	False	False
+Tanzil Uthmani Minimal 1.1	72	الجن	28	0	0	42	84	-42	False	False
+Tanzil Uthmani Minimal 1.1	73	المزمل	20	0	0	42	148	-42	False	False
+Tanzil Uthmani Minimal 1.1	74	المدثر	56	0	0	41	775	-41	False	False
+Tanzil Uthmani Minimal 1.1	75	القيامة	40	0	0	41	187	-41	False	False
+Tanzil Uthmani Minimal 1.1	76	الانسان	31	0	0	38	193	-38	False	False
+Tanzil Uthmani Minimal 1.1	77	المرسلات	50	0	0	38	762	-38	False	False
+Tanzil Uthmani Minimal 1.1	78	النبإ	40	0	0	37	84	-37	False	False
+Tanzil Uthmani Minimal 1.1	79	النازعات	46	0	0	35	560	-35	False	False
+Tanzil Uthmani Minimal 1.1	80	عبس	42	0	0	35	132	-35	False	False
+Tanzil Uthmani Minimal 1.1	81	التكوير	29	0	0	35	667	-35	False	False
+Tanzil Uthmani Minimal 1.1	82	الإنفطار	19	0	0	35	372	-35	False	False
+Tanzil Uthmani Minimal 1.1	83	المطففين	36	0	0	34	300	-34	False	False
+Tanzil Uthmani Minimal 1.1	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Tanzil Uthmani Minimal 1.1	85	البروج	22	0	0	33	242	-33	False	False
+Tanzil Uthmani Minimal 1.1	86	الطارق	17	0	0	32	341	-32	False	False
+Tanzil Uthmani Minimal 1.1	87	الأعلى	19	0	0	32	142	-32	False	False
+Tanzil Uthmani Minimal 1.1	88	الغاشية	26	0	0	32	1347	-32	False	False
+Tanzil Uthmani Minimal 1.1	89	الفجر	30	0	0	29	314	-29	False	False
+Tanzil Uthmani Minimal 1.1	90	البلد	20	0	0	28	67	-28	False	False
+Tanzil Uthmani Minimal 1.1	91	الشمس	15	0	0	28	431	-28	False	False
+Tanzil Uthmani Minimal 1.1	92	الليل	21	0	0	27	101	-27	False	False
+Tanzil Uthmani Minimal 1.1	93	الضحى	11	0	0	27	849	-27	False	False
+Tanzil Uthmani Minimal 1.1	94	الشرح	8	0	0	26	539	-26	False	False
+Tanzil Uthmani Minimal 1.1	95	التين	8	0	0	26	491	-26	False	False
+Tanzil Uthmani Minimal 1.1	96	العلق	19	0	0	25	231	-25	False	False
+Tanzil Uthmani Minimal 1.1	97	القدر	5	0	0	24	335	-24	False	False
+Tanzil Uthmani Minimal 1.1	98	البينة	8	0	0	24	98	-24	False	False
+Tanzil Uthmani Minimal 1.1	99	الزلزلة	8	0	0	23	110	-23	False	False
+Tanzil Uthmani Minimal 1.1	100	العاديات	11	0	0	22	517	-22	False	False
+Tanzil Uthmani Minimal 1.1	101	القارعة	11	0	0	21	407	-21	False	False
+Tanzil Uthmani Minimal 1.1	102	التكاثر	8	0	0	21	1152	-21	False	False
+Tanzil Uthmani Minimal 1.1	103	العصر	3	0	0	21	391	-21	False	False
+Tanzil Uthmani Minimal 1.1	104	الهمزة	9	0	0	20	88	-20	False	False
+Tanzil Uthmani Minimal 1.1	105	الفيل	5	0	0	20	151	-20	False	False
+Tanzil Uthmani Minimal 1.1	106	قريش	4	0	0	20	610	-20	False	False
+Tanzil Uthmani Minimal 1.1	107	الماعون	7	0	0	20	198	-20	False	False
+Tanzil Uthmani Minimal 1.1	108	الكوثر	3	0	0	20	757	-20	False	False
+Tanzil Uthmani Minimal 1.1	109	الكافرون	6	0	0	20	388	-20	False	False
+Tanzil Uthmani Minimal 1.1	110	النصر	3	0	0	19	371	-19	False	False
+Tanzil Uthmani Minimal 1.1	111	المسد	5	0	0	18	135	-18	False	False
+Tanzil Uthmani Minimal 1.1	112	الإخلاص	4	0	0	16	753	-16	False	False
+Tanzil Uthmani Minimal 1.1	113	الفلق	5	0	0	15	241	-15	False	False
+Tanzil Uthmani Minimal 1.1	114	الناس	6	0	0	14	142	-14	False	False
+QPC Ḥafṣ	1	الفاتحة	7	7	29	7	525	22	False	False
+QPC Ḥafṣ	2	البقرة	286	143	2978	146	338	2832	False	False
+QPC Ḥafṣ	3	آل عمران	200	66	1136	163	392	973	False	False
+QPC Ḥafṣ	4	النساء	176	44	945	166	143	779	False	False
+QPC Ḥafṣ	5	المائدة	120	24	509	157	91	352	False	False
+QPC Ḥafṣ	6	الأنعام	165	27	470	157	193	313	False	False
+QPC Ḥafṣ	7	الأعراف	206	29	377	163	383	214	False	False
+QPC Ḥafṣ	8	الأنفال	75	9	177	151	193	26	False	False
+QPC Ḥafṣ	9	التوبة	129	14	297	147	444	150	False	False
+QPC Ḥafṣ	10	يونس	109	10	153	142	126	11	False	False
+QPC Ḥafṣ	11	هود	123	11	153	140	15	13	False	False
+QPC Ḥafṣ	12	يوسف	111	9	140	137	156	3	False	False
+QPC Ḥafṣ	13	الرعد	43	3	43	128	305	-85	False	False
+QPC Ḥafṣ	14	ابراهيم	52	3	35	121	259	-86	False	False
+QPC Ḥafṣ	15	الحجر	99	6	32	121	242	-89	False	False
+QPC Ḥafṣ	16	النحل	128	8	119	119	119	0	True	True
+QPC Ḥafṣ	17	الإسراء	111	6	99	118	294	-19	False	False
+QPC Ḥafṣ	18	الكهف	110	6	77	118	136	-41	False	False
+QPC Ḥafṣ	19	مريم	98	5	41	113	290	-72	False	False
+QPC Ḥafṣ	20	طه	135	6	80	115	14	-35	False	False
+QPC Ḥafṣ	21	الأنبياء	112	5	57	114	96	-57	False	False
+QPC Ḥafṣ	22	الحج	78	3	33	113	42	-80	False	False
+QPC Ḥafṣ	23	المؤمنون	118	5	44	109	223	-65	False	False
+QPC Ḥafṣ	24	النور	64	2	20	108	287	-88	False	False
+QPC Ḥafṣ	25	الفرقان	77	3	25	107	462	-82	False	False
+QPC Ḥafṣ	26	الشعراء	227	8	43	108	603	-65	False	False
+QPC Ḥafṣ	27	النمل	93	3	29	108	151	-79	False	False
+QPC Ḥafṣ	28	القصص	88	3	46	105	311	-59	False	False
+QPC Ḥafṣ	29	العنكبوت	69	2	40	103	579	-63	False	False
+QPC Ḥafṣ	30	الروم	60	2	32	101	277	-69	False	False
+QPC Ḥafṣ	31	لقمان	34	1	19	99	221	-80	False	False
+QPC Ḥafṣ	32	السجدة	30	0	0	97	103	-97	False	False
+QPC Ḥafṣ	33	الأحزاب	73	2	36	94	50	-58	False	False
+QPC Ḥafṣ	34	سبإ	54	1	14	91	63	-77	False	False
+QPC Ḥafṣ	35	فاطر	45	1	14	89	290	-75	False	False
+QPC Ḥafṣ	36	يس	83	2	19	89	70	-70	False	False
+QPC Ḥafṣ	37	الصافات	182	4	17	90	603	-73	False	False
+QPC Ḥafṣ	38	ص	88	2	14	87	90	-73	False	False
+QPC Ḥafṣ	39	الزمر	75	1	9	87	278	-78	False	False
+QPC Ḥafṣ	40	غافر	85	2	35	87	1281	-52	False	False
+QPC Ḥafṣ	41	فصلت	54	1	9	85	600	-76	False	False
+QPC Ḥafṣ	42	الشورى	53	1	15	82	547	-67	False	False
+QPC Ḥafṣ	43	الزخرف	89	2	21	82	918	-61	False	False
+QPC Ḥafṣ	44	الدخان	59	1	2	81	686	-79	False	False
+QPC Ḥafṣ	45	الجاثية	37	0	0	77	550	-77	False	False
+QPC Ḥafṣ	46	الأحقاف	35	0	0	73	221	-73	False	False
+QPC Ḥafṣ	47	محمد	38	0	0	72	92	-72	False	False
+QPC Ḥafṣ	48	الفتح	29	0	0	71	519	-71	False	False
+QPC Ḥafṣ	49	الحجرات	18	0	0	71	643	-71	False	False
+QPC Ḥafṣ	50	ق	45	0	0	69	100	-69	False	False
+QPC Ḥafṣ	51	الذاريات	60	1	11	69	1343	-58	False	False
+QPC Ḥafṣ	52	الطور	49	0	0	68	246	-68	False	False
+QPC Ḥafṣ	53	النجم	62	1	2	68	124	-66	False	False
+QPC Ḥafṣ	54	القمر	55	1	5	68	371	-63	False	False
+QPC Ḥafṣ	55	الرحمن	78	1	4	66	329	-62	False	False
+QPC Ḥafṣ	56	الواقعة	96	1	4	62	213	-58	False	False
+QPC Ḥafṣ	57	الحديد	29	0	0	60	57	-60	False	False
+QPC Ḥafṣ	58	المجادلة	22	0	0	59	114	-59	False	False
+QPC Ḥafṣ	59	الحشر	24	0	0	58	539	-58	False	False
+QPC Ḥafṣ	60	الممتحنة	13	0	0	56	574	-56	False	False
+QPC Ḥafṣ	61	الصف	14	0	0	52	201	-52	False	False
+QPC Ḥafṣ	62	الجمعة	11	0	0	51	149	-51	False	False
+QPC Ḥafṣ	63	المنافقون	11	0	0	50	358	-50	False	False
+QPC Ḥafṣ	64	التغابن	18	0	0	50	1484	-50	False	False
+QPC Ḥafṣ	65	الطلاق	12	0	0	47	171	-47	False	False
+QPC Ḥafṣ	66	التحريم	12	0	0	47	689	-47	False	False
+QPC Ḥafṣ	67	الملك	30	0	0	46	121	-46	False	False
+QPC Ḥafṣ	68	القلم	52	0	0	45	201	-45	False	False
+QPC Ḥafṣ	69	الحاقة	52	0	0	44	145	-44	False	False
+QPC Ḥafṣ	70	المعارج	44	0	0	43	345	-43	False	False
+QPC Ḥafṣ	71	نوح	28	0	0	43	64	-43	False	False
+QPC Ḥafṣ	72	الجن	28	0	0	42	84	-42	False	False
+QPC Ḥafṣ	73	المزمل	20	0	0	42	148	-42	False	False
+QPC Ḥafṣ	74	المدثر	56	0	0	41	775	-41	False	False
+QPC Ḥafṣ	75	القيامة	40	0	0	41	187	-41	False	False
+QPC Ḥafṣ	76	الانسان	31	0	0	38	193	-38	False	False
+QPC Ḥafṣ	77	المرسلات	50	0	0	38	762	-38	False	False
+QPC Ḥafṣ	78	النبإ	40	0	0	37	84	-37	False	False
+QPC Ḥafṣ	79	النازعات	46	0	0	35	560	-35	False	False
+QPC Ḥafṣ	80	عبس	42	0	0	35	132	-35	False	False
+QPC Ḥafṣ	81	التكوير	29	0	0	35	667	-35	False	False
+QPC Ḥafṣ	82	الإنفطار	19	0	0	35	372	-35	False	False
+QPC Ḥafṣ	83	المطففين	36	0	0	34	300	-34	False	False
+QPC Ḥafṣ	84	الإنشقاق	25	0	0	33	583	-33	False	False
+QPC Ḥafṣ	85	البروج	22	0	0	33	242	-33	False	False
+QPC Ḥafṣ	86	الطارق	17	0	0	32	341	-32	False	False
+QPC Ḥafṣ	87	الأعلى	19	0	0	32	142	-32	False	False
+QPC Ḥafṣ	88	الغاشية	26	0	0	32	1347	-32	False	False
+QPC Ḥafṣ	89	الفجر	30	0	0	29	314	-29	False	False
+QPC Ḥafṣ	90	البلد	20	0	0	28	67	-28	False	False
+QPC Ḥafṣ	91	الشمس	15	0	0	28	431	-28	False	False
+QPC Ḥafṣ	92	الليل	21	0	0	27	101	-27	False	False
+QPC Ḥafṣ	93	الضحى	11	0	0	27	849	-27	False	False
+QPC Ḥafṣ	94	الشرح	8	0	0	26	539	-26	False	False
+QPC Ḥafṣ	95	التين	8	0	0	26	491	-26	False	False
+QPC Ḥafṣ	96	العلق	19	0	0	25	231	-25	False	False
+QPC Ḥafṣ	97	القدر	5	0	0	24	335	-24	False	False
+QPC Ḥafṣ	98	البينة	8	0	0	24	98	-24	False	False
+QPC Ḥafṣ	99	الزلزلة	8	0	0	23	110	-23	False	False
+QPC Ḥafṣ	100	العاديات	11	0	0	22	517	-22	False	False
+QPC Ḥafṣ	101	القارعة	11	0	0	21	407	-21	False	False
+QPC Ḥafṣ	102	التكاثر	8	0	0	21	1152	-21	False	False
+QPC Ḥafṣ	103	العصر	3	0	0	21	391	-21	False	False
+QPC Ḥafṣ	104	الهمزة	9	0	0	20	88	-20	False	False
+QPC Ḥafṣ	105	الفيل	5	0	0	20	151	-20	False	False
+QPC Ḥafṣ	106	قريش	4	0	0	20	610	-20	False	False
+QPC Ḥafṣ	107	الماعون	7	0	0	20	198	-20	False	False
+QPC Ḥafṣ	108	الكوثر	3	0	0	20	757	-20	False	False
+QPC Ḥafṣ	109	الكافرون	6	0	0	20	388	-20	False	False
+QPC Ḥafṣ	110	النصر	3	0	0	19	371	-19	False	False
+QPC Ḥafṣ	111	المسد	5	0	0	18	135	-18	False	False
+QPC Ḥafṣ	112	الإخلاص	4	0	0	16	753	-16	False	False
+QPC Ḥafṣ	113	الفلق	5	0	0	15	241	-15	False	False
+QPC Ḥafṣ	114	الناس	6	0	0	14	142	-14	False	False
+Ḥafṣ Nastaliq transcription	1	الفاتحة	7	7	29	7	525	22	False	False
+Ḥafṣ Nastaliq transcription	2	البقرة	286	143	2978	146	338	2832	False	False
+Ḥafṣ Nastaliq transcription	3	آل عمران	200	66	1137	163	392	974	False	False
+Ḥafṣ Nastaliq transcription	4	النساء	176	44	945	166	143	779	False	False
+Ḥafṣ Nastaliq transcription	5	المائدة	120	24	509	157	91	352	False	False
+Ḥafṣ Nastaliq transcription	6	الأنعام	165	27	470	157	193	313	False	False
+Ḥafṣ Nastaliq transcription	7	الأعراف	206	29	377	163	383	214	False	False
+Ḥafṣ Nastaliq transcription	8	الأنفال	75	9	177	151	193	26	False	False
+Ḥafṣ Nastaliq transcription	9	التوبة	129	14	297	147	444	150	False	False
+Ḥafṣ Nastaliq transcription	10	يونس	109	10	153	142	126	11	False	False
+Ḥafṣ Nastaliq transcription	11	هود	123	11	153	140	15	13	False	False
+Ḥafṣ Nastaliq transcription	12	يوسف	111	9	140	137	156	3	False	False
+Ḥafṣ Nastaliq transcription	13	الرعد	43	3	43	128	305	-85	False	False
+Ḥafṣ Nastaliq transcription	14	ابراهيم	52	3	35	121	259	-86	False	False
+Ḥafṣ Nastaliq transcription	15	الحجر	99	6	32	121	242	-89	False	False
+Ḥafṣ Nastaliq transcription	16	النحل	128	8	119	119	119	0	True	True
+Ḥafṣ Nastaliq transcription	17	الإسراء	111	6	99	118	294	-19	False	False
+Ḥafṣ Nastaliq transcription	18	الكهف	110	6	77	118	136	-41	False	False
+Ḥafṣ Nastaliq transcription	19	مريم	98	5	41	113	290	-72	False	False
+Ḥafṣ Nastaliq transcription	20	طه	135	6	80	115	14	-35	False	False
+Ḥafṣ Nastaliq transcription	21	الأنبياء	112	5	57	114	96	-57	False	False
+Ḥafṣ Nastaliq transcription	22	الحج	78	3	33	113	42	-80	False	False
+Ḥafṣ Nastaliq transcription	23	المؤمنون	118	5	44	109	223	-65	False	False
+Ḥafṣ Nastaliq transcription	24	النور	64	2	20	108	287	-88	False	False
+Ḥafṣ Nastaliq transcription	25	الفرقان	77	3	25	107	462	-82	False	False
+Ḥafṣ Nastaliq transcription	26	الشعراء	227	8	43	108	603	-65	False	False
+Ḥafṣ Nastaliq transcription	27	النمل	93	3	29	108	151	-79	False	False
+Ḥafṣ Nastaliq transcription	28	القصص	88	3	46	105	311	-59	False	False
+Ḥafṣ Nastaliq transcription	29	العنكبوت	69	2	40	103	579	-63	False	False
+Ḥafṣ Nastaliq transcription	30	الروم	60	2	32	101	277	-69	False	False
+Ḥafṣ Nastaliq transcription	31	لقمان	34	1	19	99	221	-80	False	False
+Ḥafṣ Nastaliq transcription	32	السجدة	30	0	0	97	103	-97	False	False
+Ḥafṣ Nastaliq transcription	33	الأحزاب	73	2	36	94	50	-58	False	False
+Ḥafṣ Nastaliq transcription	34	سبإ	54	1	14	91	63	-77	False	False
+Ḥafṣ Nastaliq transcription	35	فاطر	45	1	14	89	290	-75	False	False
+Ḥafṣ Nastaliq transcription	36	يس	83	2	19	89	70	-70	False	False
+Ḥafṣ Nastaliq transcription	37	الصافات	182	4	17	90	603	-73	False	False
+Ḥafṣ Nastaliq transcription	38	ص	88	2	14	87	90	-73	False	False
+Ḥafṣ Nastaliq transcription	39	الزمر	75	1	9	87	278	-78	False	False
+Ḥafṣ Nastaliq transcription	40	غافر	85	2	35	87	1281	-52	False	False
+Ḥafṣ Nastaliq transcription	41	فصلت	54	1	9	85	600	-76	False	False
+Ḥafṣ Nastaliq transcription	42	الشورى	53	1	15	82	547	-67	False	False
+Ḥafṣ Nastaliq transcription	43	الزخرف	89	2	21	82	918	-61	False	False
+Ḥafṣ Nastaliq transcription	44	الدخان	59	1	2	81	686	-79	False	False
+Ḥafṣ Nastaliq transcription	45	الجاثية	37	0	0	77	550	-77	False	False
+Ḥafṣ Nastaliq transcription	46	الأحقاف	35	0	0	73	221	-73	False	False
+Ḥafṣ Nastaliq transcription	47	محمد	38	0	0	72	92	-72	False	False
+Ḥafṣ Nastaliq transcription	48	الفتح	29	0	0	71	519	-71	False	False
+Ḥafṣ Nastaliq transcription	49	الحجرات	18	0	0	71	643	-71	False	False
+Ḥafṣ Nastaliq transcription	50	ق	45	0	0	69	100	-69	False	False
+Ḥafṣ Nastaliq transcription	51	الذاريات	60	1	11	69	1343	-58	False	False
+Ḥafṣ Nastaliq transcription	52	الطور	49	0	0	68	246	-68	False	False
+Ḥafṣ Nastaliq transcription	53	النجم	62	1	2	68	124	-66	False	False
+Ḥafṣ Nastaliq transcription	54	القمر	55	1	5	68	371	-63	False	False
+Ḥafṣ Nastaliq transcription	55	الرحمن	78	1	4	66	329	-62	False	False
+Ḥafṣ Nastaliq transcription	56	الواقعة	96	1	4	62	213	-58	False	False
+Ḥafṣ Nastaliq transcription	57	الحديد	29	0	0	60	57	-60	False	False
+Ḥafṣ Nastaliq transcription	58	المجادلة	22	0	0	59	114	-59	False	False
+Ḥafṣ Nastaliq transcription	59	الحشر	24	0	0	58	539	-58	False	False
+Ḥafṣ Nastaliq transcription	60	الممتحنة	13	0	0	56	574	-56	False	False
+Ḥafṣ Nastaliq transcription	61	الصف	14	0	0	52	201	-52	False	False
+Ḥafṣ Nastaliq transcription	62	الجمعة	11	0	0	51	149	-51	False	False
+Ḥafṣ Nastaliq transcription	63	المنافقون	11	0	0	50	358	-50	False	False
+Ḥafṣ Nastaliq transcription	64	التغابن	18	0	0	50	1484	-50	False	False
+Ḥafṣ Nastaliq transcription	65	الطلاق	12	0	0	47	171	-47	False	False
+Ḥafṣ Nastaliq transcription	66	التحريم	12	0	0	47	689	-47	False	False
+Ḥafṣ Nastaliq transcription	67	الملك	30	0	0	46	121	-46	False	False
+Ḥafṣ Nastaliq transcription	68	القلم	52	0	0	45	201	-45	False	False
+Ḥafṣ Nastaliq transcription	69	الحاقة	52	0	0	44	145	-44	False	False
+Ḥafṣ Nastaliq transcription	70	المعارج	44	0	0	43	345	-43	False	False
+Ḥafṣ Nastaliq transcription	71	نوح	28	0	0	43	64	-43	False	False
+Ḥafṣ Nastaliq transcription	72	الجن	28	0	0	42	84	-42	False	False
+Ḥafṣ Nastaliq transcription	73	المزمل	20	0	0	42	148	-42	False	False
+Ḥafṣ Nastaliq transcription	74	المدثر	56	0	0	41	775	-41	False	False
+Ḥafṣ Nastaliq transcription	75	القيامة	40	0	0	41	187	-41	False	False
+Ḥafṣ Nastaliq transcription	76	الانسان	31	0	0	38	193	-38	False	False
+Ḥafṣ Nastaliq transcription	77	المرسلات	50	0	0	38	762	-38	False	False
+Ḥafṣ Nastaliq transcription	78	النبإ	40	0	0	37	84	-37	False	False
+Ḥafṣ Nastaliq transcription	79	النازعات	46	0	0	35	560	-35	False	False
+Ḥafṣ Nastaliq transcription	80	عبس	42	0	0	35	132	-35	False	False
+Ḥafṣ Nastaliq transcription	81	التكوير	29	0	0	35	667	-35	False	False
+Ḥafṣ Nastaliq transcription	82	الإنفطار	19	0	0	35	372	-35	False	False
+Ḥafṣ Nastaliq transcription	83	المطففين	36	0	0	34	300	-34	False	False
+Ḥafṣ Nastaliq transcription	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Ḥafṣ Nastaliq transcription	85	البروج	22	0	0	33	242	-33	False	False
+Ḥafṣ Nastaliq transcription	86	الطارق	17	0	0	32	341	-32	False	False
+Ḥafṣ Nastaliq transcription	87	الأعلى	19	0	0	32	142	-32	False	False
+Ḥafṣ Nastaliq transcription	88	الغاشية	26	0	0	32	1347	-32	False	False
+Ḥafṣ Nastaliq transcription	89	الفجر	30	0	0	29	314	-29	False	False
+Ḥafṣ Nastaliq transcription	90	البلد	20	0	0	28	67	-28	False	False
+Ḥafṣ Nastaliq transcription	91	الشمس	15	0	0	28	431	-28	False	False
+Ḥafṣ Nastaliq transcription	92	الليل	21	0	0	27	101	-27	False	False
+Ḥafṣ Nastaliq transcription	93	الضحى	11	0	0	27	849	-27	False	False
+Ḥafṣ Nastaliq transcription	94	الشرح	8	0	0	26	539	-26	False	False
+Ḥafṣ Nastaliq transcription	95	التين	8	0	0	26	491	-26	False	False
+Ḥafṣ Nastaliq transcription	96	العلق	19	0	0	25	231	-25	False	False
+Ḥafṣ Nastaliq transcription	97	القدر	5	0	0	24	335	-24	False	False
+Ḥafṣ Nastaliq transcription	98	البينة	8	0	0	24	98	-24	False	False
+Ḥafṣ Nastaliq transcription	99	الزلزلة	8	0	0	23	110	-23	False	False
+Ḥafṣ Nastaliq transcription	100	العاديات	11	0	0	22	517	-22	False	False
+Ḥafṣ Nastaliq transcription	101	القارعة	11	0	0	21	407	-21	False	False
+Ḥafṣ Nastaliq transcription	102	التكاثر	8	0	0	21	1152	-21	False	False
+Ḥafṣ Nastaliq transcription	103	العصر	3	0	0	21	391	-21	False	False
+Ḥafṣ Nastaliq transcription	104	الهمزة	9	0	0	20	88	-20	False	False
+Ḥafṣ Nastaliq transcription	105	الفيل	5	0	0	20	151	-20	False	False
+Ḥafṣ Nastaliq transcription	106	قريش	4	0	0	20	610	-20	False	False
+Ḥafṣ Nastaliq transcription	107	الماعون	7	0	0	20	198	-20	False	False
+Ḥafṣ Nastaliq transcription	108	الكوثر	3	0	0	20	757	-20	False	False
+Ḥafṣ Nastaliq transcription	109	الكافرون	6	0	0	20	388	-20	False	False
+Ḥafṣ Nastaliq transcription	110	النصر	3	0	0	19	371	-19	False	False
+Ḥafṣ Nastaliq transcription	111	المسد	5	0	0	18	135	-18	False	False
+Ḥafṣ Nastaliq transcription	112	الإخلاص	4	0	0	16	753	-16	False	False
+Ḥafṣ Nastaliq transcription	113	الفلق	5	0	0	15	241	-15	False	False
+Ḥafṣ Nastaliq transcription	114	الناس	6	0	0	14	142	-14	False	False
+Warsh	1	الفاتحة	7	7	25	7	525	18	False	False
+Warsh	2	البقرة	285	142	2894	145	338	2749	False	False
+Warsh	3	آل عمران	200	66	1196	163	392	1033	False	False
+Warsh	4	النساء	175	43	948	165	143	783	False	False
+Warsh	5	المائدة	122	24	493	157	91	336	False	False
+Warsh	6	الأنعام	167	27	438	157	193	281	False	False
+Warsh	7	الأعراف	206	29	521	163	383	358	False	False
+Warsh	8	الأنفال	76	9	136	150	193	-14	False	False
+Warsh	9	التوبة	130	14	267	147	444	120	False	False
+Warsh	10	يونس	109	10	153	143	126	10	False	False
+Warsh	11	هود	121	11	174	139	15	35	False	False
+Warsh	12	يوسف	111	9	140	137	156	3	False	False
+Warsh	13	الرعد	44	3	53	128	305	-75	False	False
+Warsh	14	ابراهيم	54	3	51	121	259	-70	False	False
+Warsh	15	الحجر	99	6	32	121	242	-89	False	False
+Warsh	16	النحل	128	8	119	118	119	1	False	False
+Warsh	17	الإسراء	110	6	99	118	294	-19	False	False
+Warsh	18	الكهف	105	5	86	118	136	-32	False	False
+Warsh	19	مريم	99	5	46	114	290	-68	False	False
+Warsh	20	طه	134	6	84	115	14	-31	False	False
+Warsh	21	الأنبياء	111	5	42	114	96	-72	False	False
+Warsh	22	الحج	76	3	39	111	42	-72	False	False
+Warsh	23	المؤمنون	119	5	62	109	223	-47	False	False
+Warsh	24	النور	62	2	25	108	287	-83	False	False
+Warsh	25	الفرقان	77	3	25	107	462	-82	False	False
+Warsh	26	الشعراء	226	8	45	107	603	-62	False	False
+Warsh	27	النمل	95	3	25	107	151	-82	False	False
+Warsh	28	القصص	88	3	46	104	311	-58	False	False
+Warsh	29	العنكبوت	69	2	35	103	579	-68	False	False
+Warsh	30	الروم	59	1	9	100	277	-91	False	False
+Warsh	31	لقمان	33	1	22	99	221	-77	False	False
+Warsh	32	السجدة	30	0	0	96	103	-96	False	False
+Warsh	33	الأحزاب	73	2	36	95	50	-59	False	False
+Warsh	34	سبإ	54	1	14	90	63	-76	False	False
+Warsh	35	فاطر	46	1	14	89	290	-75	False	False
+Warsh	36	يس	82	2	15	88	70	-73	False	False
+Warsh	37	الصافات	182	4	17	89	603	-72	False	False
+Warsh	38	ص	86	2	12	88	90	-76	False	False
+Warsh	39	الزمر	72	1	26	86	278	-60	False	False
+Warsh	40	غافر	84	2	29	87	1281	-58	False	False
+Warsh	41	فصلت	53	1	13	84	600	-71	False	False
+Warsh	42	الشورى	50	1	27	82	547	-55	False	False
+Warsh	43	الزخرف	89	2	19	82	918	-63	False	False
+Warsh	44	الدخان	56	1	5	80	686	-75	False	False
+Warsh	45	الجاثية	36	0	0	76	550	-76	False	False
+Warsh	46	الأحقاف	34	0	0	74	221	-74	False	False
+Warsh	47	محمد	39	0	0	73	92	-73	False	False
+Warsh	48	الفتح	29	0	0	71	519	-71	False	False
+Warsh	49	الحجرات	18	0	0	71	643	-71	False	False
+Warsh	50	ق	45	0	0	69	100	-69	False	False
+Warsh	51	الذاريات	60	1	11	68	1343	-57	False	False
+Warsh	52	الطور	47	0	0	67	246	-67	False	False
+Warsh	53	النجم	61	1	3	67	124	-64	False	False
+Warsh	54	القمر	55	1	5	67	371	-62	False	False
+Warsh	55	الرحمن	77	1	9	65	329	-56	False	False
+Warsh	56	الواقعة	99	1	3	61	213	-58	False	False
+Warsh	57	الحديد	28	0	0	59	57	-59	False	False
+Warsh	58	المجادلة	21	0	0	58	114	-58	False	False
+Warsh	59	الحشر	24	0	0	57	539	-57	False	False
+Warsh	60	الممتحنة	13	0	0	55	574	-55	False	False
+Warsh	61	الصف	14	0	0	52	201	-52	False	False
+Warsh	62	الجمعة	11	0	0	50	149	-50	False	False
+Warsh	63	المنافقون	11	0	0	49	358	-49	False	False
+Warsh	64	التغابن	18	0	0	49	1484	-49	False	False
+Warsh	65	الطلاق	12	0	0	48	171	-48	False	False
+Warsh	66	التحريم	12	0	0	47	689	-47	False	False
+Warsh	67	الملك	31	0	0	46	121	-46	False	False
+Warsh	68	القلم	52	0	0	45	201	-45	False	False
+Warsh	69	الحاقة	52	0	0	44	145	-44	False	False
+Warsh	70	المعارج	44	0	0	43	345	-43	False	False
+Warsh	71	نوح	30	0	0	43	64	-43	False	False
+Warsh	72	الجن	28	0	0	42	84	-42	False	False
+Warsh	73	المزمل	18	0	0	41	148	-41	False	False
+Warsh	74	المدثر	55	0	0	40	775	-40	False	False
+Warsh	75	القيامة	39	0	0	40	187	-40	False	False
+Warsh	76	الانسان	31	0	0	39	193	-39	False	False
+Warsh	77	المرسلات	50	0	0	37	762	-37	False	False
+Warsh	78	النبإ	40	0	0	35	84	-35	False	False
+Warsh	79	النازعات	45	0	0	35	560	-35	False	False
+Warsh	80	عبس	42	0	0	35	132	-35	False	False
+Warsh	81	التكوير	29	0	0	35	667	-35	False	False
+Warsh	82	الإنفطار	19	0	0	35	372	-35	False	False
+Warsh	83	المطففين	36	0	0	34	300	-34	False	False
+Warsh	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Warsh	85	البروج	22	0	0	32	242	-32	False	False
+Warsh	86	الطارق	17	0	0	32	341	-32	False	False
+Warsh	87	الأعلى	19	0	0	31	142	-31	False	False
+Warsh	88	الغاشية	26	0	0	30	1347	-30	False	False
+Warsh	89	الفجر	32	0	0	29	314	-29	False	False
+Warsh	90	البلد	20	0	0	28	67	-28	False	False
+Warsh	91	الشمس	15	0	0	28	431	-28	False	False
+Warsh	92	الليل	21	0	0	27	101	-27	False	False
+Warsh	93	الضحى	11	0	0	27	849	-27	False	False
+Warsh	94	الشرح	8	0	0	27	539	-27	False	False
+Warsh	95	التين	8	0	0	27	491	-27	False	False
+Warsh	96	العلق	20	0	0	25	231	-25	False	False
+Warsh	97	القدر	5	0	0	25	335	-25	False	False
+Warsh	98	البينة	8	0	0	25	98	-25	False	False
+Warsh	99	الزلزلة	9	0	0	25	110	-25	False	False
+Warsh	100	العاديات	11	0	0	22	517	-22	False	False
+Warsh	101	القارعة	10	0	0	21	407	-21	False	False
+Warsh	102	التكاثر	8	0	0	21	1152	-21	False	False
+Warsh	103	العصر	3	0	0	21	391	-21	False	False
+Warsh	104	الهمزة	9	0	0	20	88	-20	False	False
+Warsh	105	الفيل	5	0	0	20	151	-20	False	False
+Warsh	106	قريش	5	0	0	19	610	-19	False	False
+Warsh	107	الماعون	6	0	0	19	198	-19	False	False
+Warsh	108	الكوثر	3	0	0	19	757	-19	False	False
+Warsh	109	الكافرون	6	0	0	19	388	-19	False	False
+Warsh	110	النصر	3	0	0	18	371	-18	False	False
+Warsh	111	المسد	5	0	0	17	135	-17	False	False
+Warsh	112	الإخلاص	4	0	0	15	753	-15	False	False
+Warsh	113	الفلق	5	0	0	15	241	-15	False	False
+Warsh	114	الناس	6	0	0	14	142	-14	False	False
+Qālūn	1	الفاتحة	7	7	25	7	525	18	False	False
+Qālūn	2	البقرة	285	142	2894	145	338	2749	False	False
+Qālūn	3	آل عمران	200	66	1196	163	392	1033	False	False
+Qālūn	4	النساء	175	43	948	165	143	783	False	False
+Qālūn	5	المائدة	122	24	493	157	91	336	False	False
+Qālūn	6	الأنعام	167	27	438	157	193	281	False	False
+Qālūn	7	الأعراف	206	29	521	163	383	358	False	False
+Qālūn	8	الأنفال	76	9	136	150	193	-14	False	False
+Qālūn	9	التوبة	130	14	267	147	444	120	False	False
+Qālūn	10	يونس	109	10	153	143	126	10	False	False
+Qālūn	11	هود	121	11	174	139	15	35	False	False
+Qālūn	12	يوسف	111	9	140	137	156	3	False	False
+Qālūn	13	الرعد	44	3	53	128	305	-75	False	False
+Qālūn	14	ابراهيم	54	3	51	121	259	-70	False	False
+Qālūn	15	الحجر	99	6	32	121	242	-89	False	False
+Qālūn	16	النحل	128	8	119	118	119	1	False	False
+Qālūn	17	الإسراء	110	6	99	118	294	-19	False	False
+Qālūn	18	الكهف	105	5	86	118	136	-32	False	False
+Qālūn	19	مريم	99	5	46	114	290	-68	False	False
+Qālūn	20	طه	134	6	84	115	14	-31	False	False
+Qālūn	21	الأنبياء	111	5	42	114	96	-72	False	False
+Qālūn	22	الحج	76	3	39	111	42	-72	False	False
+Qālūn	23	المؤمنون	119	5	62	109	223	-47	False	False
+Qālūn	24	النور	62	2	25	108	287	-83	False	False
+Qālūn	25	الفرقان	77	3	25	107	462	-82	False	False
+Qālūn	26	الشعراء	226	8	45	107	603	-62	False	False
+Qālūn	27	النمل	95	3	25	107	151	-82	False	False
+Qālūn	28	القصص	88	3	46	104	311	-58	False	False
+Qālūn	29	العنكبوت	69	2	35	103	579	-68	False	False
+Qālūn	30	الروم	59	1	9	100	277	-91	False	False
+Qālūn	31	لقمان	33	1	22	99	221	-77	False	False
+Qālūn	32	السجدة	30	0	0	96	103	-96	False	False
+Qālūn	33	الأحزاب	73	2	36	95	50	-59	False	False
+Qālūn	34	سبإ	54	1	14	90	63	-76	False	False
+Qālūn	35	فاطر	46	1	14	89	290	-75	False	False
+Qālūn	36	يس	82	2	15	88	70	-73	False	False
+Qālūn	37	الصافات	182	4	17	89	603	-72	False	False
+Qālūn	38	ص	86	2	12	88	90	-76	False	False
+Qālūn	39	الزمر	72	1	26	86	278	-60	False	False
+Qālūn	40	غافر	84	2	29	87	1281	-58	False	False
+Qālūn	41	فصلت	53	1	13	84	600	-71	False	False
+Qālūn	42	الشورى	50	1	27	82	547	-55	False	False
+Qālūn	43	الزخرف	89	2	19	82	918	-63	False	False
+Qālūn	44	الدخان	56	1	5	80	686	-75	False	False
+Qālūn	45	الجاثية	36	0	0	76	550	-76	False	False
+Qālūn	46	الأحقاف	34	0	0	74	221	-74	False	False
+Qālūn	47	محمد	39	0	0	73	92	-73	False	False
+Qālūn	48	الفتح	29	0	0	71	519	-71	False	False
+Qālūn	49	الحجرات	18	0	0	71	643	-71	False	False
+Qālūn	50	ق	45	0	0	69	100	-69	False	False
+Qālūn	51	الذاريات	60	1	11	68	1343	-57	False	False
+Qālūn	52	الطور	47	0	0	67	246	-67	False	False
+Qālūn	53	النجم	61	1	3	67	124	-64	False	False
+Qālūn	54	القمر	55	1	5	67	371	-62	False	False
+Qālūn	55	الرحمن	77	1	9	65	329	-56	False	False
+Qālūn	56	الواقعة	99	1	3	61	213	-58	False	False
+Qālūn	57	الحديد	28	0	0	59	57	-59	False	False
+Qālūn	58	المجادلة	21	0	0	58	114	-58	False	False
+Qālūn	59	الحشر	24	0	0	57	539	-57	False	False
+Qālūn	60	الممتحنة	13	0	0	55	574	-55	False	False
+Qālūn	61	الصف	14	0	0	52	201	-52	False	False
+Qālūn	62	الجمعة	11	0	0	50	149	-50	False	False
+Qālūn	63	المنافقون	11	0	0	49	358	-49	False	False
+Qālūn	64	التغابن	18	0	0	49	1484	-49	False	False
+Qālūn	65	الطلاق	12	0	0	48	171	-48	False	False
+Qālūn	66	التحريم	12	0	0	47	689	-47	False	False
+Qālūn	67	الملك	31	0	0	46	121	-46	False	False
+Qālūn	68	القلم	52	0	0	45	201	-45	False	False
+Qālūn	69	الحاقة	52	0	0	44	145	-44	False	False
+Qālūn	70	المعارج	44	0	0	43	345	-43	False	False
+Qālūn	71	نوح	30	0	0	43	64	-43	False	False
+Qālūn	72	الجن	28	0	0	42	84	-42	False	False
+Qālūn	73	المزمل	18	0	0	41	148	-41	False	False
+Qālūn	74	المدثر	55	0	0	40	775	-40	False	False
+Qālūn	75	القيامة	39	0	0	40	187	-40	False	False
+Qālūn	76	الانسان	31	0	0	39	193	-39	False	False
+Qālūn	77	المرسلات	50	0	0	37	762	-37	False	False
+Qālūn	78	النبإ	40	0	0	35	84	-35	False	False
+Qālūn	79	النازعات	45	0	0	35	560	-35	False	False
+Qālūn	80	عبس	42	0	0	35	132	-35	False	False
+Qālūn	81	التكوير	29	0	0	35	667	-35	False	False
+Qālūn	82	الإنفطار	19	0	0	35	372	-35	False	False
+Qālūn	83	المطففين	36	0	0	34	300	-34	False	False
+Qālūn	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Qālūn	85	البروج	22	0	0	32	242	-32	False	False
+Qālūn	86	الطارق	17	0	0	32	341	-32	False	False
+Qālūn	87	الأعلى	19	0	0	31	142	-31	False	False
+Qālūn	88	الغاشية	26	0	0	30	1347	-30	False	False
+Qālūn	89	الفجر	32	0	0	29	314	-29	False	False
+Qālūn	90	البلد	20	0	0	28	67	-28	False	False
+Qālūn	91	الشمس	15	0	0	28	431	-28	False	False
+Qālūn	92	الليل	21	0	0	27	101	-27	False	False
+Qālūn	93	الضحى	11	0	0	27	849	-27	False	False
+Qālūn	94	الشرح	8	0	0	27	539	-27	False	False
+Qālūn	95	التين	8	0	0	27	491	-27	False	False
+Qālūn	96	العلق	20	0	0	25	231	-25	False	False
+Qālūn	97	القدر	5	0	0	25	335	-25	False	False
+Qālūn	98	البينة	8	0	0	25	98	-25	False	False
+Qālūn	99	الزلزلة	9	0	0	25	110	-25	False	False
+Qālūn	100	العاديات	11	0	0	22	517	-22	False	False
+Qālūn	101	القارعة	10	0	0	21	407	-21	False	False
+Qālūn	102	التكاثر	8	0	0	21	1152	-21	False	False
+Qālūn	103	العصر	3	0	0	21	391	-21	False	False
+Qālūn	104	الهمزة	9	0	0	20	88	-20	False	False
+Qālūn	105	الفيل	5	0	0	20	151	-20	False	False
+Qālūn	106	قريش	5	0	0	19	610	-19	False	False
+Qālūn	107	الماعون	6	0	0	19	198	-19	False	False
+Qālūn	108	الكوثر	3	0	0	19	757	-19	False	False
+Qālūn	109	الكافرون	6	0	0	19	388	-19	False	False
+Qālūn	110	النصر	3	0	0	18	371	-18	False	False
+Qālūn	111	المسد	5	0	0	17	135	-17	False	False
+Qālūn	112	الإخلاص	4	0	0	15	753	-15	False	False
+Qālūn	113	الفلق	5	0	0	15	241	-15	False	False
+Qālūn	114	الناس	6	0	0	14	142	-14	False	False
+Shuʿbah	1	الفاتحة	7	7	29	7	525	22	False	False
+Shuʿbah	2	البقرة	286	143	2978	146	338	2832	False	False
+Shuʿbah	3	آل عمران	200	66	1136	163	392	973	False	False
+Shuʿbah	4	النساء	176	44	945	166	143	779	False	False
+Shuʿbah	5	المائدة	120	24	509	157	91	352	False	False
+Shuʿbah	6	الأنعام	165	27	470	157	193	313	False	False
+Shuʿbah	7	الأعراف	206	29	377	163	383	214	False	False
+Shuʿbah	8	الأنفال	75	9	177	151	193	26	False	False
+Shuʿbah	9	التوبة	129	14	297	147	444	150	False	False
+Shuʿbah	10	يونس	109	10	153	142	126	11	False	False
+Shuʿbah	11	هود	123	11	153	140	15	13	False	False
+Shuʿbah	12	يوسف	111	9	140	137	156	3	False	False
+Shuʿbah	13	الرعد	43	3	43	128	305	-85	False	False
+Shuʿbah	14	ابراهيم	52	3	35	121	259	-86	False	False
+Shuʿbah	15	الحجر	99	6	32	121	242	-89	False	False
+Shuʿbah	16	النحل	128	8	119	119	119	0	True	True
+Shuʿbah	17	الإسراء	111	6	99	118	294	-19	False	False
+Shuʿbah	18	الكهف	110	6	77	118	136	-41	False	False
+Shuʿbah	19	مريم	98	5	41	113	290	-72	False	False
+Shuʿbah	20	طه	135	6	80	115	14	-35	False	False
+Shuʿbah	21	الأنبياء	112	5	57	114	96	-57	False	False
+Shuʿbah	22	الحج	78	3	33	113	42	-80	False	False
+Shuʿbah	23	المؤمنون	118	5	44	109	223	-65	False	False
+Shuʿbah	24	النور	64	2	20	108	287	-88	False	False
+Shuʿbah	25	الفرقان	77	3	25	107	462	-82	False	False
+Shuʿbah	26	الشعراء	227	8	43	108	603	-65	False	False
+Shuʿbah	27	النمل	93	3	29	108	151	-79	False	False
+Shuʿbah	28	القصص	88	3	46	105	311	-59	False	False
+Shuʿbah	29	العنكبوت	69	2	40	103	579	-63	False	False
+Shuʿbah	30	الروم	60	2	32	101	277	-69	False	False
+Shuʿbah	31	لقمان	34	1	19	99	221	-80	False	False
+Shuʿbah	32	السجدة	30	0	0	97	103	-97	False	False
+Shuʿbah	33	الأحزاب	73	2	36	94	50	-58	False	False
+Shuʿbah	34	سبإ	54	1	14	91	63	-77	False	False
+Shuʿbah	35	فاطر	45	1	14	89	290	-75	False	False
+Shuʿbah	36	يس	83	2	19	89	70	-70	False	False
+Shuʿbah	37	الصافات	182	4	17	90	603	-73	False	False
+Shuʿbah	38	ص	88	2	14	87	90	-73	False	False
+Shuʿbah	39	الزمر	75	1	9	87	278	-78	False	False
+Shuʿbah	40	غافر	85	2	35	87	1281	-52	False	False
+Shuʿbah	41	فصلت	54	1	9	85	600	-76	False	False
+Shuʿbah	42	الشورى	53	1	15	82	547	-67	False	False
+Shuʿbah	43	الزخرف	89	2	21	82	918	-61	False	False
+Shuʿbah	44	الدخان	59	1	2	81	686	-79	False	False
+Shuʿbah	45	الجاثية	37	0	0	77	550	-77	False	False
+Shuʿbah	46	الأحقاف	35	0	0	73	221	-73	False	False
+Shuʿbah	47	محمد	38	0	0	72	92	-72	False	False
+Shuʿbah	48	الفتح	29	0	0	71	519	-71	False	False
+Shuʿbah	49	الحجرات	18	0	0	71	643	-71	False	False
+Shuʿbah	50	ق	45	0	0	69	100	-69	False	False
+Shuʿbah	51	الذاريات	60	1	11	69	1343	-58	False	False
+Shuʿbah	52	الطور	49	0	0	68	246	-68	False	False
+Shuʿbah	53	النجم	62	1	2	68	124	-66	False	False
+Shuʿbah	54	القمر	55	1	5	68	371	-63	False	False
+Shuʿbah	55	الرحمن	78	1	4	66	329	-62	False	False
+Shuʿbah	56	الواقعة	96	1	4	62	213	-58	False	False
+Shuʿbah	57	الحديد	29	0	0	60	57	-60	False	False
+Shuʿbah	58	المجادلة	22	0	0	59	114	-59	False	False
+Shuʿbah	59	الحشر	24	0	0	58	539	-58	False	False
+Shuʿbah	60	الممتحنة	13	0	0	56	574	-56	False	False
+Shuʿbah	61	الصف	14	0	0	52	201	-52	False	False
+Shuʿbah	62	الجمعة	11	0	0	51	149	-51	False	False
+Shuʿbah	63	المنافقون	11	0	0	50	358	-50	False	False
+Shuʿbah	64	التغابن	18	0	0	50	1484	-50	False	False
+Shuʿbah	65	الطلاق	12	0	0	47	171	-47	False	False
+Shuʿbah	66	التحريم	12	0	0	47	689	-47	False	False
+Shuʿbah	67	الملك	30	0	0	46	121	-46	False	False
+Shuʿbah	68	القلم	52	0	0	45	201	-45	False	False
+Shuʿbah	69	الحاقة	52	0	0	44	145	-44	False	False
+Shuʿbah	70	المعارج	44	0	0	43	345	-43	False	False
+Shuʿbah	71	نوح	28	0	0	43	64	-43	False	False
+Shuʿbah	72	الجن	28	0	0	42	84	-42	False	False
+Shuʿbah	73	المزمل	20	0	0	42	148	-42	False	False
+Shuʿbah	74	المدثر	56	0	0	41	775	-41	False	False
+Shuʿbah	75	القيامة	40	0	0	41	187	-41	False	False
+Shuʿbah	76	الانسان	31	0	0	38	193	-38	False	False
+Shuʿbah	77	المرسلات	50	0	0	38	762	-38	False	False
+Shuʿbah	78	النبإ	40	0	0	37	84	-37	False	False
+Shuʿbah	79	النازعات	46	0	0	35	560	-35	False	False
+Shuʿbah	80	عبس	42	0	0	35	132	-35	False	False
+Shuʿbah	81	التكوير	29	0	0	35	667	-35	False	False
+Shuʿbah	82	الإنفطار	19	0	0	35	372	-35	False	False
+Shuʿbah	83	المطففين	36	0	0	34	300	-34	False	False
+Shuʿbah	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Shuʿbah	85	البروج	22	0	0	33	242	-33	False	False
+Shuʿbah	86	الطارق	17	0	0	32	341	-32	False	False
+Shuʿbah	87	الأعلى	19	0	0	32	142	-32	False	False
+Shuʿbah	88	الغاشية	26	0	0	32	1347	-32	False	False
+Shuʿbah	89	الفجر	30	0	0	29	314	-29	False	False
+Shuʿbah	90	البلد	20	0	0	28	67	-28	False	False
+Shuʿbah	91	الشمس	15	0	0	28	431	-28	False	False
+Shuʿbah	92	الليل	21	0	0	27	101	-27	False	False
+Shuʿbah	93	الضحى	11	0	0	27	849	-27	False	False
+Shuʿbah	94	الشرح	8	0	0	26	539	-26	False	False
+Shuʿbah	95	التين	8	0	0	26	491	-26	False	False
+Shuʿbah	96	العلق	19	0	0	25	231	-25	False	False
+Shuʿbah	97	القدر	5	0	0	24	335	-24	False	False
+Shuʿbah	98	البينة	8	0	0	24	98	-24	False	False
+Shuʿbah	99	الزلزلة	8	0	0	23	110	-23	False	False
+Shuʿbah	100	العاديات	11	0	0	22	517	-22	False	False
+Shuʿbah	101	القارعة	11	0	0	21	407	-21	False	False
+Shuʿbah	102	التكاثر	8	0	0	21	1152	-21	False	False
+Shuʿbah	103	العصر	3	0	0	21	391	-21	False	False
+Shuʿbah	104	الهمزة	9	0	0	20	88	-20	False	False
+Shuʿbah	105	الفيل	5	0	0	20	151	-20	False	False
+Shuʿbah	106	قريش	4	0	0	20	610	-20	False	False
+Shuʿbah	107	الماعون	7	0	0	20	198	-20	False	False
+Shuʿbah	108	الكوثر	3	0	0	20	757	-20	False	False
+Shuʿbah	109	الكافرون	6	0	0	20	388	-20	False	False
+Shuʿbah	110	النصر	3	0	0	19	371	-19	False	False
+Shuʿbah	111	المسد	5	0	0	18	135	-18	False	False
+Shuʿbah	112	الإخلاص	4	0	0	16	753	-16	False	False
+Shuʿbah	113	الفلق	5	0	0	15	241	-15	False	False
+Shuʿbah	114	الناس	6	0	0	14	142	-14	False	False
+Al-Dūrī from Abū ʿAmr	1	الفاتحة	7	7	25	7	525	18	False	False
+Al-Dūrī from Abū ʿAmr	2	البقرة	285	142	2913	145	338	2768	False	False
+Al-Dūrī from Abū ʿAmr	3	آل عمران	200	66	1196	163	392	1033	False	False
+Al-Dūrī from Abū ʿAmr	4	النساء	175	43	948	165	143	783	False	False
+Al-Dūrī from Abū ʿAmr	5	المائدة	122	24	493	157	91	336	False	False
+Al-Dūrī from Abū ʿAmr	6	الأنعام	167	27	438	157	193	281	False	False
+Al-Dūrī from Abū ʿAmr	7	الأعراف	206	29	521	163	383	358	False	False
+Al-Dūrī from Abū ʿAmr	8	الأنفال	76	9	136	150	193	-14	False	False
+Al-Dūrī from Abū ʿAmr	9	التوبة	130	14	267	147	444	120	False	False
+Al-Dūrī from Abū ʿAmr	10	يونس	109	10	153	143	126	10	False	False
+Al-Dūrī from Abū ʿAmr	11	هود	122	11	161	139	15	22	False	False
+Al-Dūrī from Abū ʿAmr	12	يوسف	111	9	140	137	156	3	False	False
+Al-Dūrī from Abū ʿAmr	13	الرعد	44	3	53	128	305	-75	False	False
+Al-Dūrī from Abū ʿAmr	14	ابراهيم	54	3	51	121	259	-70	False	False
+Al-Dūrī from Abū ʿAmr	15	الحجر	99	6	32	121	242	-89	False	False
+Al-Dūrī from Abū ʿAmr	16	النحل	128	8	119	118	119	1	False	False
+Al-Dūrī from Abū ʿAmr	17	الإسراء	110	6	99	118	294	-19	False	False
+Al-Dūrī from Abū ʿAmr	18	الكهف	105	5	86	118	136	-32	False	False
+Al-Dūrī from Abū ʿAmr	19	مريم	98	5	70	114	290	-44	False	False
+Al-Dūrī from Abū ʿAmr	20	طه	134	6	84	115	14	-31	False	False
+Al-Dūrī from Abū ʿAmr	21	الأنبياء	111	5	42	114	96	-72	False	False
+Al-Dūrī from Abū ʿAmr	22	الحج	76	3	39	111	42	-72	False	False
+Al-Dūrī from Abū ʿAmr	23	المؤمنون	119	5	62	109	223	-47	False	False
+Al-Dūrī from Abū ʿAmr	24	النور	62	2	25	108	287	-83	False	False
+Al-Dūrī from Abū ʿAmr	25	الفرقان	77	3	25	107	462	-82	False	False
+Al-Dūrī from Abū ʿAmr	26	الشعراء	227	8	45	107	603	-62	False	False
+Al-Dūrī from Abū ʿAmr	27	النمل	95	3	25	107	151	-82	False	False
+Al-Dūrī from Abū ʿAmr	28	القصص	88	3	46	104	311	-58	False	False
+Al-Dūrī from Abū ʿAmr	29	العنكبوت	69	2	35	103	579	-68	False	False
+Al-Dūrī from Abū ʿAmr	30	الروم	60	2	19	101	277	-82	False	False
+Al-Dūrī from Abū ʿAmr	31	لقمان	33	1	22	99	221	-77	False	False
+Al-Dūrī from Abū ʿAmr	32	السجدة	30	0	0	96	103	-96	False	False
+Al-Dūrī from Abū ʿAmr	33	الأحزاب	73	2	36	94	50	-58	False	False
+Al-Dūrī from Abū ʿAmr	34	سبإ	54	1	14	90	63	-76	False	False
+Al-Dūrī from Abū ʿAmr	35	فاطر	45	1	14	89	290	-75	False	False
+Al-Dūrī from Abū ʿAmr	36	يس	82	2	15	88	70	-73	False	False
+Al-Dūrī from Abū ʿAmr	37	الصافات	182	4	17	89	603	-72	False	False
+Al-Dūrī from Abū ʿAmr	38	ص	86	2	12	88	90	-76	False	False
+Al-Dūrī from Abū ʿAmr	39	الزمر	72	1	26	86	278	-60	False	False
+Al-Dūrī from Abū ʿAmr	40	غافر	84	2	29	87	1281	-58	False	False
+Al-Dūrī from Abū ʿAmr	41	فصلت	53	1	13	84	600	-71	False	False
+Al-Dūrī from Abū ʿAmr	42	الشورى	50	1	27	82	547	-55	False	False
+Al-Dūrī from Abū ʿAmr	43	الزخرف	89	2	19	82	918	-63	False	False
+Al-Dūrī from Abū ʿAmr	44	الدخان	56	1	5	80	686	-75	False	False
+Al-Dūrī from Abū ʿAmr	45	الجاثية	36	0	0	76	550	-76	False	False
+Al-Dūrī from Abū ʿAmr	46	الأحقاف	34	0	0	73	221	-73	False	False
+Al-Dūrī from Abū ʿAmr	47	محمد	39	0	0	73	92	-73	False	False
+Al-Dūrī from Abū ʿAmr	48	الفتح	29	0	0	71	519	-71	False	False
+Al-Dūrī from Abū ʿAmr	49	الحجرات	18	0	0	71	643	-71	False	False
+Al-Dūrī from Abū ʿAmr	50	ق	45	0	0	69	100	-69	False	False
+Al-Dūrī from Abū ʿAmr	51	الذاريات	60	1	11	68	1343	-57	False	False
+Al-Dūrī from Abū ʿAmr	52	الطور	47	0	0	67	246	-67	False	False
+Al-Dūrī from Abū ʿAmr	53	النجم	61	1	3	67	124	-64	False	False
+Al-Dūrī from Abū ʿAmr	54	القمر	55	1	5	67	371	-62	False	False
+Al-Dūrī from Abū ʿAmr	55	الرحمن	77	1	9	65	329	-56	False	False
+Al-Dūrī from Abū ʿAmr	56	الواقعة	99	1	3	61	213	-58	False	False
+Al-Dūrī from Abū ʿAmr	57	الحديد	28	0	0	59	57	-59	False	False
+Al-Dūrī from Abū ʿAmr	58	المجادلة	22	0	0	58	114	-58	False	False
+Al-Dūrī from Abū ʿAmr	59	الحشر	24	0	0	57	539	-57	False	False
+Al-Dūrī from Abū ʿAmr	60	الممتحنة	13	0	0	56	574	-56	False	False
+Al-Dūrī from Abū ʿAmr	61	الصف	14	0	0	53	201	-53	False	False
+Al-Dūrī from Abū ʿAmr	62	الجمعة	11	0	0	50	149	-50	False	False
+Al-Dūrī from Abū ʿAmr	63	المنافقون	11	0	0	49	358	-49	False	False
+Al-Dūrī from Abū ʿAmr	64	التغابن	18	0	0	49	1484	-49	False	False
+Al-Dūrī from Abū ʿAmr	65	الطلاق	12	0	0	48	171	-48	False	False
+Al-Dūrī from Abū ʿAmr	66	التحريم	12	0	0	47	689	-47	False	False
+Al-Dūrī from Abū ʿAmr	67	الملك	31	0	0	46	121	-46	False	False
+Al-Dūrī from Abū ʿAmr	68	القلم	52	0	0	45	201	-45	False	False
+Al-Dūrī from Abū ʿAmr	69	الحاقة	52	0	0	44	145	-44	False	False
+Al-Dūrī from Abū ʿAmr	70	المعارج	44	0	0	43	345	-43	False	False
+Al-Dūrī from Abū ʿAmr	71	نوح	30	0	0	43	64	-43	False	False
+Al-Dūrī from Abū ʿAmr	72	الجن	28	0	0	42	84	-42	False	False
+Al-Dūrī from Abū ʿAmr	73	المزمل	20	0	0	41	148	-41	False	False
+Al-Dūrī from Abū ʿAmr	74	المدثر	56	0	0	40	775	-40	False	False
+Al-Dūrī from Abū ʿAmr	75	القيامة	39	0	0	40	187	-40	False	False
+Al-Dūrī from Abū ʿAmr	76	الانسان	31	0	0	39	193	-39	False	False
+Al-Dūrī from Abū ʿAmr	77	المرسلات	50	0	0	37	762	-37	False	False
+Al-Dūrī from Abū ʿAmr	78	النبإ	40	0	0	35	84	-35	False	False
+Al-Dūrī from Abū ʿAmr	79	النازعات	45	0	0	35	560	-35	False	False
+Al-Dūrī from Abū ʿAmr	80	عبس	42	0	0	35	132	-35	False	False
+Al-Dūrī from Abū ʿAmr	81	التكوير	29	0	0	35	667	-35	False	False
+Al-Dūrī from Abū ʿAmr	82	الإنفطار	19	0	0	35	372	-35	False	False
+Al-Dūrī from Abū ʿAmr	83	المطففين	36	0	0	34	300	-34	False	False
+Al-Dūrī from Abū ʿAmr	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Al-Dūrī from Abū ʿAmr	85	البروج	22	0	0	32	242	-32	False	False
+Al-Dūrī from Abū ʿAmr	86	الطارق	16	0	0	32	341	-32	False	False
+Al-Dūrī from Abū ʿAmr	87	الأعلى	19	0	0	31	142	-31	False	False
+Al-Dūrī from Abū ʿAmr	88	الغاشية	26	0	0	30	1347	-30	False	False
+Al-Dūrī from Abū ʿAmr	89	الفجر	32	0	0	29	314	-29	False	False
+Al-Dūrī from Abū ʿAmr	90	البلد	20	0	0	28	67	-28	False	False
+Al-Dūrī from Abū ʿAmr	91	الشمس	16	0	0	28	431	-28	False	False
+Al-Dūrī from Abū ʿAmr	92	الليل	21	0	0	27	101	-27	False	False
+Al-Dūrī from Abū ʿAmr	93	الضحى	11	0	0	27	849	-27	False	False
+Al-Dūrī from Abū ʿAmr	94	الشرح	8	0	0	27	539	-27	False	False
+Al-Dūrī from Abū ʿAmr	95	التين	8	0	0	27	491	-27	False	False
+Al-Dūrī from Abū ʿAmr	96	العلق	20	0	0	25	231	-25	False	False
+Al-Dūrī from Abū ʿAmr	97	القدر	5	0	0	25	335	-25	False	False
+Al-Dūrī from Abū ʿAmr	98	البينة	8	0	0	25	98	-25	False	False
+Al-Dūrī from Abū ʿAmr	99	الزلزلة	8	0	0	24	110	-24	False	False
+Al-Dūrī from Abū ʿAmr	100	العاديات	11	0	0	22	517	-22	False	False
+Al-Dūrī from Abū ʿAmr	101	القارعة	10	0	0	21	407	-21	False	False
+Al-Dūrī from Abū ʿAmr	102	التكاثر	8	0	0	21	1152	-21	False	False
+Al-Dūrī from Abū ʿAmr	103	العصر	3	0	0	21	391	-21	False	False
+Al-Dūrī from Abū ʿAmr	104	الهمزة	9	0	0	20	88	-20	False	False
+Al-Dūrī from Abū ʿAmr	105	الفيل	5	0	0	20	151	-20	False	False
+Al-Dūrī from Abū ʿAmr	106	قريش	5	0	0	19	610	-19	False	False
+Al-Dūrī from Abū ʿAmr	107	الماعون	6	0	0	19	198	-19	False	False
+Al-Dūrī from Abū ʿAmr	108	الكوثر	3	0	0	19	757	-19	False	False
+Al-Dūrī from Abū ʿAmr	109	الكافرون	6	0	0	19	388	-19	False	False
+Al-Dūrī from Abū ʿAmr	110	النصر	3	0	0	18	371	-18	False	False
+Al-Dūrī from Abū ʿAmr	111	المسد	5	0	0	17	135	-17	False	False
+Al-Dūrī from Abū ʿAmr	112	الإخلاص	4	0	0	15	753	-15	False	False
+Al-Dūrī from Abū ʿAmr	113	الفلق	5	0	0	15	241	-15	False	False
+Al-Dūrī from Abū ʿAmr	114	الناس	6	0	0	14	142	-14	False	False
+Al-Sūsī	1	الفاتحة	7	7	25	7	525	18	False	False
+Al-Sūsī	2	البقرة	285	142	2913	145	338	2768	False	False
+Al-Sūsī	3	آل عمران	200	66	1196	163	392	1033	False	False
+Al-Sūsī	4	النساء	175	43	948	165	143	783	False	False
+Al-Sūsī	5	المائدة	122	24	493	157	91	336	False	False
+Al-Sūsī	6	الأنعام	167	27	438	157	193	281	False	False
+Al-Sūsī	7	الأعراف	206	29	521	163	383	358	False	False
+Al-Sūsī	8	الأنفال	76	9	136	150	193	-14	False	False
+Al-Sūsī	9	التوبة	130	14	267	147	444	120	False	False
+Al-Sūsī	10	يونس	109	10	153	143	126	10	False	False
+Al-Sūsī	11	هود	122	11	161	139	15	22	False	False
+Al-Sūsī	12	يوسف	111	9	140	137	156	3	False	False
+Al-Sūsī	13	الرعد	44	3	53	128	305	-75	False	False
+Al-Sūsī	14	ابراهيم	54	3	51	121	259	-70	False	False
+Al-Sūsī	15	الحجر	99	6	32	121	242	-89	False	False
+Al-Sūsī	16	النحل	128	8	119	118	119	1	False	False
+Al-Sūsī	17	الإسراء	110	6	99	118	294	-19	False	False
+Al-Sūsī	18	الكهف	105	5	86	118	136	-32	False	False
+Al-Sūsī	19	مريم	98	5	70	114	290	-44	False	False
+Al-Sūsī	20	طه	134	6	84	115	14	-31	False	False
+Al-Sūsī	21	الأنبياء	111	5	42	114	96	-72	False	False
+Al-Sūsī	22	الحج	76	3	39	111	42	-72	False	False
+Al-Sūsī	23	المؤمنون	119	5	62	109	223	-47	False	False
+Al-Sūsī	24	النور	62	2	25	108	287	-83	False	False
+Al-Sūsī	25	الفرقان	77	3	25	107	462	-82	False	False
+Al-Sūsī	26	الشعراء	227	8	45	107	603	-62	False	False
+Al-Sūsī	27	النمل	95	3	25	107	151	-82	False	False
+Al-Sūsī	28	القصص	88	3	46	104	311	-58	False	False
+Al-Sūsī	29	العنكبوت	69	2	35	103	579	-68	False	False
+Al-Sūsī	30	الروم	60	2	19	101	277	-82	False	False
+Al-Sūsī	31	لقمان	33	1	22	99	221	-77	False	False
+Al-Sūsī	32	السجدة	30	0	0	96	103	-96	False	False
+Al-Sūsī	33	الأحزاب	73	2	36	94	50	-58	False	False
+Al-Sūsī	34	سبإ	54	1	14	90	63	-76	False	False
+Al-Sūsī	35	فاطر	45	1	14	89	290	-75	False	False
+Al-Sūsī	36	يس	82	2	15	88	70	-73	False	False
+Al-Sūsī	37	الصافات	182	4	17	89	603	-72	False	False
+Al-Sūsī	38	ص	86	2	12	88	90	-76	False	False
+Al-Sūsī	39	الزمر	72	1	26	86	278	-60	False	False
+Al-Sūsī	40	غافر	84	2	29	87	1281	-58	False	False
+Al-Sūsī	41	فصلت	53	1	13	84	600	-71	False	False
+Al-Sūsī	42	الشورى	50	1	27	82	547	-55	False	False
+Al-Sūsī	43	الزخرف	89	2	19	82	918	-63	False	False
+Al-Sūsī	44	الدخان	56	1	5	80	686	-75	False	False
+Al-Sūsī	45	الجاثية	36	0	0	76	550	-76	False	False
+Al-Sūsī	46	الأحقاف	34	0	0	73	221	-73	False	False
+Al-Sūsī	47	محمد	39	0	0	73	92	-73	False	False
+Al-Sūsī	48	الفتح	29	0	0	71	519	-71	False	False
+Al-Sūsī	49	الحجرات	18	0	0	71	643	-71	False	False
+Al-Sūsī	50	ق	45	0	0	69	100	-69	False	False
+Al-Sūsī	51	الذاريات	60	1	11	68	1343	-57	False	False
+Al-Sūsī	52	الطور	47	0	0	67	246	-67	False	False
+Al-Sūsī	53	النجم	61	1	3	67	124	-64	False	False
+Al-Sūsī	54	القمر	55	1	5	67	371	-62	False	False
+Al-Sūsī	55	الرحمن	77	1	9	65	329	-56	False	False
+Al-Sūsī	56	الواقعة	99	1	3	61	213	-58	False	False
+Al-Sūsī	57	الحديد	28	0	0	59	57	-59	False	False
+Al-Sūsī	58	المجادلة	22	0	0	58	114	-58	False	False
+Al-Sūsī	59	الحشر	24	0	0	57	539	-57	False	False
+Al-Sūsī	60	الممتحنة	13	0	0	56	574	-56	False	False
+Al-Sūsī	61	الصف	14	0	0	53	201	-53	False	False
+Al-Sūsī	62	الجمعة	11	0	0	50	149	-50	False	False
+Al-Sūsī	63	المنافقون	11	0	0	49	358	-49	False	False
+Al-Sūsī	64	التغابن	18	0	0	49	1484	-49	False	False
+Al-Sūsī	65	الطلاق	12	0	0	48	171	-48	False	False
+Al-Sūsī	66	التحريم	12	0	0	47	689	-47	False	False
+Al-Sūsī	67	الملك	30	0	0	46	121	-46	False	False
+Al-Sūsī	68	القلم	52	0	0	45	201	-45	False	False
+Al-Sūsī	69	الحاقة	52	0	0	44	145	-44	False	False
+Al-Sūsī	70	المعارج	44	0	0	43	345	-43	False	False
+Al-Sūsī	71	نوح	30	0	0	43	64	-43	False	False
+Al-Sūsī	72	الجن	28	0	0	42	84	-42	False	False
+Al-Sūsī	73	المزمل	20	0	0	41	148	-41	False	False
+Al-Sūsī	74	المدثر	56	0	0	40	775	-40	False	False
+Al-Sūsī	75	القيامة	39	0	0	40	187	-40	False	False
+Al-Sūsī	76	الانسان	31	0	0	39	193	-39	False	False
+Al-Sūsī	77	المرسلات	50	0	0	37	762	-37	False	False
+Al-Sūsī	78	النبإ	40	0	0	35	84	-35	False	False
+Al-Sūsī	79	النازعات	45	0	0	35	560	-35	False	False
+Al-Sūsī	80	عبس	42	0	0	35	132	-35	False	False
+Al-Sūsī	81	التكوير	29	0	0	35	667	-35	False	False
+Al-Sūsī	82	الإنفطار	19	0	0	35	372	-35	False	False
+Al-Sūsī	83	المطففين	36	0	0	34	300	-34	False	False
+Al-Sūsī	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Al-Sūsī	85	البروج	22	0	0	32	242	-32	False	False
+Al-Sūsī	86	الطارق	16	0	0	32	341	-32	False	False
+Al-Sūsī	87	الأعلى	19	0	0	31	142	-31	False	False
+Al-Sūsī	88	الغاشية	26	0	0	30	1347	-30	False	False
+Al-Sūsī	89	الفجر	32	0	0	29	314	-29	False	False
+Al-Sūsī	90	البلد	20	0	0	28	67	-28	False	False
+Al-Sūsī	91	الشمس	16	0	0	28	431	-28	False	False
+Al-Sūsī	92	الليل	21	0	0	27	101	-27	False	False
+Al-Sūsī	93	الضحى	11	0	0	27	849	-27	False	False
+Al-Sūsī	94	الشرح	8	0	0	27	539	-27	False	False
+Al-Sūsī	95	التين	8	0	0	27	491	-27	False	False
+Al-Sūsī	96	العلق	20	0	0	25	231	-25	False	False
+Al-Sūsī	97	القدر	5	0	0	25	335	-25	False	False
+Al-Sūsī	98	البينة	8	0	0	25	98	-25	False	False
+Al-Sūsī	99	الزلزلة	8	0	0	24	110	-24	False	False
+Al-Sūsī	100	العاديات	11	0	0	22	517	-22	False	False
+Al-Sūsī	101	القارعة	10	0	0	21	407	-21	False	False
+Al-Sūsī	102	التكاثر	8	0	0	21	1152	-21	False	False
+Al-Sūsī	103	العصر	3	0	0	21	391	-21	False	False
+Al-Sūsī	104	الهمزة	9	0	0	20	88	-20	False	False
+Al-Sūsī	105	الفيل	5	0	0	20	151	-20	False	False
+Al-Sūsī	106	قريش	5	0	0	19	610	-19	False	False
+Al-Sūsī	107	الماعون	6	0	0	19	198	-19	False	False
+Al-Sūsī	108	الكوثر	3	0	0	19	757	-19	False	False
+Al-Sūsī	109	الكافرون	6	0	0	19	388	-19	False	False
+Al-Sūsī	110	النصر	3	0	0	18	371	-18	False	False
+Al-Sūsī	111	المسد	5	0	0	17	135	-17	False	False
+Al-Sūsī	112	الإخلاص	4	0	0	15	753	-15	False	False
+Al-Sūsī	113	الفلق	5	0	0	15	241	-15	False	False
+Al-Sūsī	114	الناس	6	0	0	14	142	-14	False	False
+Quranic Arabic Corpus v0.4	1	الفاتحة	7	7	29	7	525	22	False	False
+Quranic Arabic Corpus v0.4	2	البقرة	286	143	2978	146	338	2832	False	False
+Quranic Arabic Corpus v0.4	3	آل عمران	200	66	1136	163	392	973	False	False
+Quranic Arabic Corpus v0.4	4	النساء	176	44	945	166	143	779	False	False
+Quranic Arabic Corpus v0.4	5	المائدة	120	24	509	157	91	352	False	False
+Quranic Arabic Corpus v0.4	6	الأنعام	165	27	470	157	193	313	False	False
+Quranic Arabic Corpus v0.4	7	الأعراف	206	29	377	163	383	214	False	False
+Quranic Arabic Corpus v0.4	8	الأنفال	75	9	177	151	193	26	False	False
+Quranic Arabic Corpus v0.4	9	التوبة	129	14	297	147	444	150	False	False
+Quranic Arabic Corpus v0.4	10	يونس	109	10	153	142	126	11	False	False
+Quranic Arabic Corpus v0.4	11	هود	123	11	153	140	15	13	False	False
+Quranic Arabic Corpus v0.4	12	يوسف	111	9	140	137	156	3	False	False
+Quranic Arabic Corpus v0.4	13	الرعد	43	3	43	128	305	-85	False	False
+Quranic Arabic Corpus v0.4	14	ابراهيم	52	3	35	121	259	-86	False	False
+Quranic Arabic Corpus v0.4	15	الحجر	99	6	32	121	242	-89	False	False
+Quranic Arabic Corpus v0.4	16	النحل	128	8	119	119	119	0	True	True
+Quranic Arabic Corpus v0.4	17	الإسراء	111	6	99	118	294	-19	False	False
+Quranic Arabic Corpus v0.4	18	الكهف	110	6	77	118	136	-41	False	False
+Quranic Arabic Corpus v0.4	19	مريم	98	5	41	113	290	-72	False	False
+Quranic Arabic Corpus v0.4	20	طه	135	6	80	115	14	-35	False	False
+Quranic Arabic Corpus v0.4	21	الأنبياء	112	5	57	114	96	-57	False	False
+Quranic Arabic Corpus v0.4	22	الحج	78	3	33	113	42	-80	False	False
+Quranic Arabic Corpus v0.4	23	المؤمنون	118	5	44	109	223	-65	False	False
+Quranic Arabic Corpus v0.4	24	النور	64	2	20	108	287	-88	False	False
+Quranic Arabic Corpus v0.4	25	الفرقان	77	3	25	107	462	-82	False	False
+Quranic Arabic Corpus v0.4	26	الشعراء	227	8	43	108	603	-65	False	False
+Quranic Arabic Corpus v0.4	27	النمل	93	3	29	108	151	-79	False	False
+Quranic Arabic Corpus v0.4	28	القصص	88	3	46	105	311	-59	False	False
+Quranic Arabic Corpus v0.4	29	العنكبوت	69	2	40	103	579	-63	False	False
+Quranic Arabic Corpus v0.4	30	الروم	60	2	32	101	277	-69	False	False
+Quranic Arabic Corpus v0.4	31	لقمان	34	1	19	99	221	-80	False	False
+Quranic Arabic Corpus v0.4	32	السجدة	30	0	0	97	103	-97	False	False
+Quranic Arabic Corpus v0.4	33	الأحزاب	73	2	36	94	50	-58	False	False
+Quranic Arabic Corpus v0.4	34	سبإ	54	1	14	91	63	-77	False	False
+Quranic Arabic Corpus v0.4	35	فاطر	45	1	14	89	290	-75	False	False
+Quranic Arabic Corpus v0.4	36	يس	83	2	19	89	70	-70	False	False
+Quranic Arabic Corpus v0.4	37	الصافات	182	4	17	90	603	-73	False	False
+Quranic Arabic Corpus v0.4	38	ص	88	2	14	87	90	-73	False	False
+Quranic Arabic Corpus v0.4	39	الزمر	75	1	9	87	278	-78	False	False
+Quranic Arabic Corpus v0.4	40	غافر	85	2	35	87	1281	-52	False	False
+Quranic Arabic Corpus v0.4	41	فصلت	54	1	9	85	600	-76	False	False
+Quranic Arabic Corpus v0.4	42	الشورى	53	1	15	82	547	-67	False	False
+Quranic Arabic Corpus v0.4	43	الزخرف	89	2	21	82	918	-61	False	False
+Quranic Arabic Corpus v0.4	44	الدخان	59	1	2	81	686	-79	False	False
+Quranic Arabic Corpus v0.4	45	الجاثية	37	0	0	77	550	-77	False	False
+Quranic Arabic Corpus v0.4	46	الأحقاف	35	0	0	73	221	-73	False	False
+Quranic Arabic Corpus v0.4	47	محمد	38	0	0	72	92	-72	False	False
+Quranic Arabic Corpus v0.4	48	الفتح	29	0	0	71	519	-71	False	False
+Quranic Arabic Corpus v0.4	49	الحجرات	18	0	0	71	643	-71	False	False
+Quranic Arabic Corpus v0.4	50	ق	45	0	0	69	100	-69	False	False
+Quranic Arabic Corpus v0.4	51	الذاريات	60	1	11	69	1343	-58	False	False
+Quranic Arabic Corpus v0.4	52	الطور	49	0	0	68	246	-68	False	False
+Quranic Arabic Corpus v0.4	53	النجم	62	1	2	68	124	-66	False	False
+Quranic Arabic Corpus v0.4	54	القمر	55	1	5	68	371	-63	False	False
+Quranic Arabic Corpus v0.4	55	الرحمن	78	1	4	66	329	-62	False	False
+Quranic Arabic Corpus v0.4	56	الواقعة	96	1	4	62	213	-58	False	False
+Quranic Arabic Corpus v0.4	57	الحديد	29	0	0	60	57	-60	False	False
+Quranic Arabic Corpus v0.4	58	المجادلة	22	0	0	59	114	-59	False	False
+Quranic Arabic Corpus v0.4	59	الحشر	24	0	0	58	539	-58	False	False
+Quranic Arabic Corpus v0.4	60	الممتحنة	13	0	0	56	574	-56	False	False
+Quranic Arabic Corpus v0.4	61	الصف	14	0	0	52	201	-52	False	False
+Quranic Arabic Corpus v0.4	62	الجمعة	11	0	0	51	149	-51	False	False
+Quranic Arabic Corpus v0.4	63	المنافقون	11	0	0	50	358	-50	False	False
+Quranic Arabic Corpus v0.4	64	التغابن	18	0	0	50	1484	-50	False	False
+Quranic Arabic Corpus v0.4	65	الطلاق	12	0	0	47	171	-47	False	False
+Quranic Arabic Corpus v0.4	66	التحريم	12	0	0	47	689	-47	False	False
+Quranic Arabic Corpus v0.4	67	الملك	30	0	0	46	121	-46	False	False
+Quranic Arabic Corpus v0.4	68	القلم	52	0	0	45	201	-45	False	False
+Quranic Arabic Corpus v0.4	69	الحاقة	52	0	0	44	145	-44	False	False
+Quranic Arabic Corpus v0.4	70	المعارج	44	0	0	43	345	-43	False	False
+Quranic Arabic Corpus v0.4	71	نوح	28	0	0	43	64	-43	False	False
+Quranic Arabic Corpus v0.4	72	الجن	28	0	0	42	84	-42	False	False
+Quranic Arabic Corpus v0.4	73	المزمل	20	0	0	42	148	-42	False	False
+Quranic Arabic Corpus v0.4	74	المدثر	56	0	0	41	775	-41	False	False
+Quranic Arabic Corpus v0.4	75	القيامة	40	0	0	41	187	-41	False	False
+Quranic Arabic Corpus v0.4	76	الانسان	31	0	0	38	193	-38	False	False
+Quranic Arabic Corpus v0.4	77	المرسلات	50	0	0	38	762	-38	False	False
+Quranic Arabic Corpus v0.4	78	النبإ	40	0	0	37	84	-37	False	False
+Quranic Arabic Corpus v0.4	79	النازعات	46	0	0	35	560	-35	False	False
+Quranic Arabic Corpus v0.4	80	عبس	42	0	0	35	132	-35	False	False
+Quranic Arabic Corpus v0.4	81	التكوير	29	0	0	35	667	-35	False	False
+Quranic Arabic Corpus v0.4	82	الإنفطار	19	0	0	35	372	-35	False	False
+Quranic Arabic Corpus v0.4	83	المطففين	36	0	0	34	300	-34	False	False
+Quranic Arabic Corpus v0.4	84	الإنشقاق	25	0	0	33	583	-33	False	False
+Quranic Arabic Corpus v0.4	85	البروج	22	0	0	33	242	-33	False	False
+Quranic Arabic Corpus v0.4	86	الطارق	17	0	0	32	341	-32	False	False
+Quranic Arabic Corpus v0.4	87	الأعلى	19	0	0	32	142	-32	False	False
+Quranic Arabic Corpus v0.4	88	الغاشية	26	0	0	32	1347	-32	False	False
+Quranic Arabic Corpus v0.4	89	الفجر	30	0	0	29	314	-29	False	False
+Quranic Arabic Corpus v0.4	90	البلد	20	0	0	28	67	-28	False	False
+Quranic Arabic Corpus v0.4	91	الشمس	15	0	0	28	431	-28	False	False
+Quranic Arabic Corpus v0.4	92	الليل	21	0	0	27	101	-27	False	False
+Quranic Arabic Corpus v0.4	93	الضحى	11	0	0	27	849	-27	False	False
+Quranic Arabic Corpus v0.4	94	الشرح	8	0	0	26	539	-26	False	False
+Quranic Arabic Corpus v0.4	95	التين	8	0	0	26	491	-26	False	False
+Quranic Arabic Corpus v0.4	96	العلق	19	0	0	25	231	-25	False	False
+Quranic Arabic Corpus v0.4	97	القدر	5	0	0	24	335	-24	False	False
+Quranic Arabic Corpus v0.4	98	البينة	8	0	0	24	98	-24	False	False
+Quranic Arabic Corpus v0.4	99	الزلزلة	8	0	0	23	110	-23	False	False
+Quranic Arabic Corpus v0.4	100	العاديات	11	0	0	22	517	-22	False	False
+Quranic Arabic Corpus v0.4	101	القارعة	11	0	0	21	407	-21	False	False
+Quranic Arabic Corpus v0.4	102	التكاثر	8	0	0	21	1152	-21	False	False
+Quranic Arabic Corpus v0.4	103	العصر	3	0	0	21	391	-21	False	False
+Quranic Arabic Corpus v0.4	104	الهمزة	9	0	0	20	88	-20	False	False
+Quranic Arabic Corpus v0.4	105	الفيل	5	0	0	20	151	-20	False	False
+Quranic Arabic Corpus v0.4	106	قريش	4	0	0	20	610	-20	False	False
+Quranic Arabic Corpus v0.4	107	الماعون	7	0	0	20	198	-20	False	False
+Quranic Arabic Corpus v0.4	108	الكوثر	3	0	0	20	757	-20	False	False
+Quranic Arabic Corpus v0.4	109	الكافرون	6	0	0	20	388	-20	False	False
+Quranic Arabic Corpus v0.4	110	النصر	3	0	0	19	371	-19	False	False
+Quranic Arabic Corpus v0.4	111	المسد	5	0	0	18	135	-18	False	False
+Quranic Arabic Corpus v0.4	112	الإخلاص	4	0	0	16	753	-16	False	False
+Quranic Arabic Corpus v0.4	113	الفلق	5	0	0	15	241	-15	False	False
+Quranic Arabic Corpus v0.4	114	الناس	6	0	0	14	142	-14	False	False

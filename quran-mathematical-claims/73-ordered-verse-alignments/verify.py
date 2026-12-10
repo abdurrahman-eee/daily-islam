@@ -12,9 +12,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00-tools"))
 
 from quran import Audit, annotations, require, scripture, tokens
 from readings import ReadingVerse, reading_inputs
+from verse_pairs import matching_edges, reading_keys
 
 FOLDER = Path(__file__).resolve().parent
-BASMALA = ("بسم", "الله", "الرحمن", "الرحيم")
 SURAS = tuple(range(1, 115))
 EXACT = ((29, 72), (30, 73), (34, 77), (36, 79), (37, 80), (38, 81), (40, 83))
 LEMMA_EXTRA = (35, 78)
@@ -51,29 +51,6 @@ def lcs_length(left, right):
             row[column] = corner + 1 if a == b else max(above, row[column - 1])
             corner = above
     return row[-1]
-
-
-def matching_edges(keys):
-    occurrences = defaultdict(list)
-    for (c, v), key in sorted(keys.items()):
-        occurrences[key].append((c, v))
-    edges = defaultdict(list)
-    for refs in occurrences.values():
-        for (a, v), (b, w) in combinations(refs, 2):
-            if a != b:
-                edges[a, b].append((v, w))
-    return {pair: sorted(matches) for pair, matches in edges.items()}
-
-
-def reading_keys(rows, mode):
-    keys = {}
-    for row in rows:
-        words = tuple(tokens(row.text, mode=mode))
-        if row.chapter != 1 and row.native_verse == 1 and tuple(tokens(row.text)[:4]) == BASMALA:
-            words = words[4:]
-        require(words, f"Empty numbered verse {row.chapter}:{row.native_verse}")
-        keys[row.chapter, row.native_verse] = words
-    return keys
 
 
 def grammar_inputs():

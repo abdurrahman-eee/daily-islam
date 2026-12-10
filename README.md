@@ -6,14 +6,15 @@ This repository contains Python audits of numerical and grammatical claims about
 
 | Start here | What it contains |
 |---|---|
-| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 71 numbered audits, with a summary and links to each folder |
-| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 1,783 checks with expected values, observed values, outcomes, and report paths |
+| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 72 numbered audits, with a summary and links to each folder |
+| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 2,362 checks with expected values, observed values, outcomes, and report paths |
 | [Grammar and counting guide](quran-mathematical-claims/GRAMMAR.md) | How morphology, spelling, syntax, recitation, and counting conventions affect the results |
 | [বাংলা সারসংক্ষেপ](quran-mathematical-claims/README.bn.md) | A Bengali summary of selected findings |
 | [Original land-and-sea audit](quran-land-sea/README.md) | The original claim, counted occurrences, and source references |
 | [Reciprocal clause audit](quran-mathematical-claims/68-reciprocal-clause-pairs/README.md) | The whole-text search for the double grammatical reversal in Quran 3:27 |
 | [Longest repeated passage audit](quran-mathematical-claims/69-longest-repeated-passage/README.md) | The unique four-verse and 28-word repeat in Quran 23 and 70 |
 | [Numerical Miracles of Quran source inventory](quran-mathematical-claims/70-numerical-miracles-site-claims/README.md) | Three articles and two public website pages, with claim-by-claim results and links |
+| [Publisher claim recheck](quran-mathematical-claims/72-publisher-claim-recheck/README.md) | Step-by-step reproduction of the Al-Baqarah word count and An-Naḥl letter and Abjad totals |
 
 ## Reproduce the results
 

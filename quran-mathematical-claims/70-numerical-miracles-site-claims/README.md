@@ -12,6 +12,8 @@ This inventory covers the publisher’s three article files and the two detailed
 
 ## Additional website checks
 
+The table below records the baseline mapping. A later recheck retained hamza printed on a connecting stroke and assigned seated hamza the value 1. On Tanzil Uthmani 1.0.2 it reproduced the website’s six exact Abjad values and verse locations, the 87 words, and the 28,432 sum. [Recheck and per-verse scores](../72-publisher-claim-recheck/README.md#an-naḥl-and-the-six-abjad-verses)
+
 | Claim family | Observed |
 |---|---|
 | Ṭāʾ titles, openings and verse maximum | Seven Tanzil chapter names contain ط and four Corpus-tagged openings start with it. The first chapter in both lists is 20. Their product is 28, also the chapter 20 count. In conventional Arabic alphabet order, ط is 16th. Four is the per-verse maximum at 5:5, 5:6, 24:21 and 24:26 in both Tanzil editions. |

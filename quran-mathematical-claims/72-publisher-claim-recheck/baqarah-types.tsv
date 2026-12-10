@@ -1,0 +1,329 @@
+source	base_word	left_with_heading	left_numbered_body	right	matches_with_heading	matches_in_body
+Tanzil Uthmani 1.0.2	ءامن	4	4	4	True	True
+Tanzil Uthmani 1.0.2	أراد	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ألم	3	3	3	True	True
+Tanzil Uthmani 1.0.2	أليم	2	2	2	True	True
+Tanzil Uthmani 1.0.2	أندادا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	أنه	1	1	1	True	True
+Tanzil Uthmani 1.0.2	أهوآءهم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	أياما	1	1	1	True	True
+Tanzil Uthmani 1.0.2	إنا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	إنما	3	3	3	True	True
+Tanzil Uthmani 1.0.2	ابن	1	1	1	True	True
+Tanzil Uthmani 1.0.2	اتبعت	1	1	1	True	True
+Tanzil Uthmani 1.0.2	اجعل	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ادخلوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	البحر	1	1	1	True	True
+Tanzil Uthmani 1.0.2	الحرث	1	1	1	True	True
+Tanzil Uthmani 1.0.2	الحق	6	6	6	True	True
+Tanzil Uthmani 1.0.2	الحيوة	2	2	2	True	True
+Tanzil Uthmani 1.0.2	الرحمن	1	0	1	True	False
+Tanzil Uthmani 1.0.2	الرحيم	4	3	2	False	False
+Tanzil Uthmani 1.0.2	السموت	4	4	4	True	True
+Tanzil Uthmani 1.0.2	الضللة	1	1	1	True	True
+Tanzil Uthmani 1.0.2	العذاب	4	4	4	True	True
+Tanzil Uthmani 1.0.2	العظيم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	الغمام	1	1	1	True	True
+Tanzil Uthmani 1.0.2	الفضل	1	1	1	True	True
+Tanzil Uthmani 1.0.2	القدس	1	1	1	True	True
+Tanzil Uthmani 1.0.2	القربى	1	1	1	True	True
+Tanzil Uthmani 1.0.2	القيمة	2	2	2	True	True
+Tanzil Uthmani 1.0.2	الله	68	67	146	False	False
+Tanzil Uthmani 1.0.2	المشرق	2	2	2	True	True
+Tanzil Uthmani 1.0.2	المصير	1	1	1	True	True
+Tanzil Uthmani 1.0.2	الملئكة	1	1	1	True	True
+Tanzil Uthmani 1.0.2	الموتى	1	1	1	True	True
+Tanzil Uthmani 1.0.2	النبين	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بأنهم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بإذن	2	2	2	True	True
+Tanzil Uthmani 1.0.2	بالبطل	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بالصبر	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بالظلمين	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بالله	6	6	6	True	True
+Tanzil Uthmani 1.0.2	بالهدى	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بروح	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بسم	1	0	0	False	False
+Tanzil Uthmani 1.0.2	بعضكم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بغيا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بغير	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بمثل	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بهم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	بين	5	5	5	True	True
+Tanzil Uthmani 1.0.2	تتقون	2	2	2	True	True
+Tanzil Uthmani 1.0.2	تجعلوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	تحتها	1	1	1	True	True
+Tanzil Uthmani 1.0.2	تكفرون	1	1	1	True	True
+Tanzil Uthmani 1.0.2	تهتدون	1	1	1	True	True
+Tanzil Uthmani 1.0.2	تولوا	2	2	2	True	True
+Tanzil Uthmani 1.0.2	جآءك	1	1	1	True	True
+Tanzil Uthmani 1.0.2	جزآء	1	1	1	True	True
+Tanzil Uthmani 1.0.2	جميعا	2	2	2	True	True
+Tanzil Uthmani 1.0.2	حذر	1	1	1	True	True
+Tanzil Uthmani 1.0.2	حسنا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	حضر	1	1	1	True	True
+Tanzil Uthmani 1.0.2	حيوة	1	1	1	True	True
+Tanzil Uthmani 1.0.2	خلوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	خوف	3	3	3	True	True
+Tanzil Uthmani 1.0.2	ديرهم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ذلكم	2	2	2	True	True
+Tanzil Uthmani 1.0.2	رب	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ربنا	4	4	4	True	True
+Tanzil Uthmani 1.0.2	ربهم	5	5	5	True	True
+Tanzil Uthmani 1.0.2	رجعون	1	1	1	True	True
+Tanzil Uthmani 1.0.2	رسولا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	سبع	1	1	1	True	True
+Tanzil Uthmani 1.0.2	سمعنا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	سنة	1	1	1	True	True
+Tanzil Uthmani 1.0.2	شئتم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	شقاق	1	1	1	True	True
+Tanzil Uthmani 1.0.2	صرط	1	1	1	True	True
+Tanzil Uthmani 1.0.2	صم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	طعام	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ظلموا	2	2	2	True	True
+Tanzil Uthmani 1.0.2	عدو	2	2	2	True	True
+Tanzil Uthmani 1.0.2	عشرة	1	1	1	True	True
+Tanzil Uthmani 1.0.2	علم	2	2	2	True	True
+Tanzil Uthmani 1.0.2	علينآ	1	1	1	True	True
+Tanzil Uthmani 1.0.2	علينا	2	2	2	True	True
+Tanzil Uthmani 1.0.2	عليهم	8	8	8	True	True
+Tanzil Uthmani 1.0.2	عمى	1	1	1	True	True
+Tanzil Uthmani 1.0.2	عنده	1	1	1	True	True
+Tanzil Uthmani 1.0.2	عنهم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	عهدوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	عيسى	1	1	1	True	True
+Tanzil Uthmani 1.0.2	فأتوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	فتنة	1	1	1	True	True
+Tanzil Uthmani 1.0.2	فقال	1	1	1	True	True
+Tanzil Uthmani 1.0.2	فلهم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	فهم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	قبلتهم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	قدير	3	3	3	True	True
+Tanzil Uthmani 1.0.2	قلوبكم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	قولا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	كافر	1	1	1	True	True
+Tanzil Uthmani 1.0.2	كفر	2	2	2	True	True
+Tanzil Uthmani 1.0.2	كلم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	كلوا	2	2	2	True	True
+Tanzil Uthmani 1.0.2	كن	1	1	1	True	True
+Tanzil Uthmani 1.0.2	كنتم	10	10	10	True	True
+Tanzil Uthmani 1.0.2	لأنفسكم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	لعلكم	6	6	6	True	True
+Tanzil Uthmani 1.0.2	لنآ	1	1	1	True	True
+Tanzil Uthmani 1.0.2	لها	2	2	2	True	True
+Tanzil Uthmani 1.0.2	ليلة	1	1	1	True	True
+Tanzil Uthmani 1.0.2	مآء	1	1	1	True	True
+Tanzil Uthmani 1.0.2	مؤمنين	2	2	2	True	True
+Tanzil Uthmani 1.0.2	مريم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	مستقيم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ملقوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	منهما	1	1	1	True	True
+Tanzil Uthmani 1.0.2	نرى	1	1	1	True	True
+Tanzil Uthmani 1.0.2	نفرق	1	1	1	True	True
+Tanzil Uthmani 1.0.2	نفسا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	هزوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	هى	2	2	2	True	True
+Tanzil Uthmani 1.0.2	وءاتينا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	وأتوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	وأنزل	1	1	1	True	True
+Tanzil Uthmani 1.0.2	وأيدنه	1	1	1	True	True
+Tanzil Uthmani 1.0.2	وإنآ	1	1	1	True	True
+Tanzil Uthmani 1.0.2	وإنه	1	1	1	True	True
+Tanzil Uthmani 1.0.2	واشربوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	والفرقان	1	1	1	True	True
+Tanzil Uthmani 1.0.2	وجه	1	1	1	True	True
+Tanzil Uthmani 1.0.2	وحد	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ورسله	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ولبئس	1	1	1	True	True
+Tanzil Uthmani 1.0.2	ولما	2	2	2	True	True
+Tanzil Uthmani 1.0.2	وملئكته	1	1	1	True	True
+Tanzil Uthmani 1.0.2	وهو	6	6	6	True	True
+Tanzil Uthmani 1.0.2	يؤمنوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	يتلوا	1	1	1	True	True
+Tanzil Uthmani 1.0.2	يحزنون	3	3	3	True	True
+Tanzil Uthmani 1.0.2	يخفف	1	1	1	True	True
+Tanzil Uthmani 1.0.2	يذكر	1	1	1	True	True
+Tanzil Uthmani 1.0.2	يظلمون	1	1	1	True	True
+Tanzil Uthmani 1.0.2	يقوم	1	1	1	True	True
+Tanzil Uthmani 1.0.2	يوما	2	2	2	True	True
+Tanzil Simple Plain 1.1	آمن	4	4	4	True	True
+Tanzil Simple Plain 1.1	أراد	1	1	1	True	True
+Tanzil Simple Plain 1.1	ألم	3	3	3	True	True
+Tanzil Simple Plain 1.1	أليم	2	2	2	True	True
+Tanzil Simple Plain 1.1	أندادا	1	1	1	True	True
+Tanzil Simple Plain 1.1	أنزلنا	1	1	1	True	True
+Tanzil Simple Plain 1.1	أنه	1	1	1	True	True
+Tanzil Simple Plain 1.1	أهواءهم	1	1	1	True	True
+Tanzil Simple Plain 1.1	أياما	1	1	1	True	True
+Tanzil Simple Plain 1.1	إنما	3	3	3	True	True
+Tanzil Simple Plain 1.1	ابن	1	1	1	True	True
+Tanzil Simple Plain 1.1	اتبعت	1	1	1	True	True
+Tanzil Simple Plain 1.1	اجعل	1	1	1	True	True
+Tanzil Simple Plain 1.1	ادخلوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	البحر	1	1	1	True	True
+Tanzil Simple Plain 1.1	الحرث	1	1	1	True	True
+Tanzil Simple Plain 1.1	الحق	6	6	6	True	True
+Tanzil Simple Plain 1.1	الحياة	2	2	2	True	True
+Tanzil Simple Plain 1.1	الرحمن	1	0	1	True	False
+Tanzil Simple Plain 1.1	الرحيم	4	3	2	False	False
+Tanzil Simple Plain 1.1	السماوات	4	4	4	True	True
+Tanzil Simple Plain 1.1	الضلالة	1	1	1	True	True
+Tanzil Simple Plain 1.1	العذاب	4	4	4	True	True
+Tanzil Simple Plain 1.1	العظيم	1	1	1	True	True
+Tanzil Simple Plain 1.1	الغمام	1	1	1	True	True
+Tanzil Simple Plain 1.1	الفضل	1	1	1	True	True
+Tanzil Simple Plain 1.1	القدس	1	1	1	True	True
+Tanzil Simple Plain 1.1	القربى	1	1	1	True	True
+Tanzil Simple Plain 1.1	القيامة	2	2	2	True	True
+Tanzil Simple Plain 1.1	الله	68	67	146	False	False
+Tanzil Simple Plain 1.1	المشرق	2	2	2	True	True
+Tanzil Simple Plain 1.1	المصير	1	1	1	True	True
+Tanzil Simple Plain 1.1	الملائكة	1	1	1	True	True
+Tanzil Simple Plain 1.1	الموتى	1	1	1	True	True
+Tanzil Simple Plain 1.1	النبيين	1	1	1	True	True
+Tanzil Simple Plain 1.1	الهدى	1	1	1	True	True
+Tanzil Simple Plain 1.1	بأنهم	1	1	1	True	True
+Tanzil Simple Plain 1.1	بإذن	2	2	2	True	True
+Tanzil Simple Plain 1.1	بالباطل	1	1	1	True	True
+Tanzil Simple Plain 1.1	بالصبر	1	1	1	True	True
+Tanzil Simple Plain 1.1	بالظالمين	1	1	1	True	True
+Tanzil Simple Plain 1.1	بالله	6	6	6	True	True
+Tanzil Simple Plain 1.1	بالهدى	1	1	1	True	True
+Tanzil Simple Plain 1.1	بروح	1	1	1	True	True
+Tanzil Simple Plain 1.1	بسم	1	0	0	False	False
+Tanzil Simple Plain 1.1	بعضكم	1	1	1	True	True
+Tanzil Simple Plain 1.1	بغيا	1	1	1	True	True
+Tanzil Simple Plain 1.1	بغير	1	1	1	True	True
+Tanzil Simple Plain 1.1	بمثل	1	1	1	True	True
+Tanzil Simple Plain 1.1	بها	2	2	2	True	True
+Tanzil Simple Plain 1.1	بهم	1	1	1	True	True
+Tanzil Simple Plain 1.1	بين	5	5	5	True	True
+Tanzil Simple Plain 1.1	تتقون	2	2	2	True	True
+Tanzil Simple Plain 1.1	تجعلوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	تحتها	1	1	1	True	True
+Tanzil Simple Plain 1.1	تكفرون	1	1	1	True	True
+Tanzil Simple Plain 1.1	تهتدون	1	1	1	True	True
+Tanzil Simple Plain 1.1	تولوا	2	2	2	True	True
+Tanzil Simple Plain 1.1	جاءك	1	1	1	True	True
+Tanzil Simple Plain 1.1	جزاء	1	1	1	True	True
+Tanzil Simple Plain 1.1	جميعا	2	2	2	True	True
+Tanzil Simple Plain 1.1	حذر	1	1	1	True	True
+Tanzil Simple Plain 1.1	حسنا	1	1	1	True	True
+Tanzil Simple Plain 1.1	حضر	1	1	1	True	True
+Tanzil Simple Plain 1.1	حياة	1	1	1	True	True
+Tanzil Simple Plain 1.1	خلاق	1	1	1	True	True
+Tanzil Simple Plain 1.1	خلوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	خوف	3	3	3	True	True
+Tanzil Simple Plain 1.1	ديارهم	1	1	1	True	True
+Tanzil Simple Plain 1.1	ذلكم	2	2	2	True	True
+Tanzil Simple Plain 1.1	راجعون	1	1	1	True	True
+Tanzil Simple Plain 1.1	رب	1	1	1	True	True
+Tanzil Simple Plain 1.1	ربهم	5	5	5	True	True
+Tanzil Simple Plain 1.1	رسولا	1	1	1	True	True
+Tanzil Simple Plain 1.1	سبع	1	1	1	True	True
+Tanzil Simple Plain 1.1	سمعنا	1	1	1	True	True
+Tanzil Simple Plain 1.1	سنة	1	1	1	True	True
+Tanzil Simple Plain 1.1	شئتم	1	1	1	True	True
+Tanzil Simple Plain 1.1	شقاق	1	1	1	True	True
+Tanzil Simple Plain 1.1	صراط	1	1	1	True	True
+Tanzil Simple Plain 1.1	صم	1	1	1	True	True
+Tanzil Simple Plain 1.1	طعام	1	1	1	True	True
+Tanzil Simple Plain 1.1	ظلموا	2	2	2	True	True
+Tanzil Simple Plain 1.1	عاهدوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	عدو	2	2	2	True	True
+Tanzil Simple Plain 1.1	عشرة	1	1	1	True	True
+Tanzil Simple Plain 1.1	علم	2	2	2	True	True
+Tanzil Simple Plain 1.1	علينا	3	3	3	True	True
+Tanzil Simple Plain 1.1	عليهم	8	8	8	True	True
+Tanzil Simple Plain 1.1	عمي	1	1	1	True	True
+Tanzil Simple Plain 1.1	عنده	1	1	1	True	True
+Tanzil Simple Plain 1.1	عنهم	1	1	1	True	True
+Tanzil Simple Plain 1.1	عيسى	1	1	1	True	True
+Tanzil Simple Plain 1.1	فأتوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	فتنة	1	1	1	True	True
+Tanzil Simple Plain 1.1	فقال	1	1	1	True	True
+Tanzil Simple Plain 1.1	فلهم	1	1	1	True	True
+Tanzil Simple Plain 1.1	فما	3	3	3	True	True
+Tanzil Simple Plain 1.1	فهم	1	1	1	True	True
+Tanzil Simple Plain 1.1	قبلتهم	1	1	1	True	True
+Tanzil Simple Plain 1.1	قدير	3	3	3	True	True
+Tanzil Simple Plain 1.1	قلوبكم	1	1	1	True	True
+Tanzil Simple Plain 1.1	قولا	1	1	1	True	True
+Tanzil Simple Plain 1.1	كافر	1	1	1	True	True
+Tanzil Simple Plain 1.1	كفر	2	2	2	True	True
+Tanzil Simple Plain 1.1	كلوا	2	2	2	True	True
+Tanzil Simple Plain 1.1	كن	1	1	1	True	True
+Tanzil Simple Plain 1.1	كنتم	10	10	10	True	True
+Tanzil Simple Plain 1.1	لأنفسكم	1	1	1	True	True
+Tanzil Simple Plain 1.1	لعلكم	6	6	6	True	True
+Tanzil Simple Plain 1.1	لها	2	2	2	True	True
+Tanzil Simple Plain 1.1	ليلة	1	1	1	True	True
+Tanzil Simple Plain 1.1	مؤمنين	2	2	2	True	True
+Tanzil Simple Plain 1.1	ماء	1	1	1	True	True
+Tanzil Simple Plain 1.1	مريم	1	1	1	True	True
+Tanzil Simple Plain 1.1	مستقيم	1	1	1	True	True
+Tanzil Simple Plain 1.1	ملاقو	1	1	1	True	True
+Tanzil Simple Plain 1.1	منهما	1	1	1	True	True
+Tanzil Simple Plain 1.1	نرى	1	1	1	True	True
+Tanzil Simple Plain 1.1	نفرق	1	1	1	True	True
+Tanzil Simple Plain 1.1	نفسا	1	1	1	True	True
+Tanzil Simple Plain 1.1	هزوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	هي	2	2	2	True	True
+Tanzil Simple Plain 1.1	وآتينا	1	1	1	True	True
+Tanzil Simple Plain 1.1	وأتوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	وأنزل	1	1	1	True	True
+Tanzil Simple Plain 1.1	وأيدناه	1	1	1	True	True
+Tanzil Simple Plain 1.1	وإنا	1	1	1	True	True
+Tanzil Simple Plain 1.1	وإنه	1	1	1	True	True
+Tanzil Simple Plain 1.1	واحد	1	1	1	True	True
+Tanzil Simple Plain 1.1	واشربوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	والفرقان	1	1	1	True	True
+Tanzil Simple Plain 1.1	وجه	1	1	1	True	True
+Tanzil Simple Plain 1.1	ورسله	1	1	1	True	True
+Tanzil Simple Plain 1.1	ولبئس	1	1	1	True	True
+Tanzil Simple Plain 1.1	ولما	2	2	2	True	True
+Tanzil Simple Plain 1.1	وملائكته	1	1	1	True	True
+Tanzil Simple Plain 1.1	ومما	1	1	1	True	True
+Tanzil Simple Plain 1.1	وهو	6	6	6	True	True
+Tanzil Simple Plain 1.1	يؤمنوا	1	1	1	True	True
+Tanzil Simple Plain 1.1	يتلو	1	1	1	True	True
+Tanzil Simple Plain 1.1	يحزنون	3	3	3	True	True
+Tanzil Simple Plain 1.1	يخفف	1	1	1	True	True
+Tanzil Simple Plain 1.1	يذكر	1	1	1	True	True
+Tanzil Simple Plain 1.1	يظلمون	1	1	1	True	True
+Tanzil Simple Plain 1.1	يوما	2	2	2	True	True
+Tanzil Uthmani 1.1	الرحمن	1	0	1	True	False
+Tanzil Uthmani 1.1	الرحيم	4	3	2	False	False
+Tanzil Uthmani 1.1	الله	68	67	146	False	False
+Tanzil Uthmani 1.1	بسم	1	0	0	False	False
+Tanzil Uthmani Minimal 1.1	الرحمن	1	0	1	True	False
+Tanzil Uthmani Minimal 1.1	الرحيم	4	3	2	False	False
+Tanzil Uthmani Minimal 1.1	الله	68	67	146	False	False
+Tanzil Uthmani Minimal 1.1	بسم	1	0	0	False	False
+QPC Ḥafṣ	الرحمن	0	0	1	False	False
+QPC Ḥafṣ	الرحيم	3	3	2	False	False
+QPC Ḥafṣ	الله	67	67	146	False	False
+QPC Ḥafṣ	بسم	0	0	0	False	False
+Ḥafṣ Nastaliq transcription	الرحمن	0	0	1	False	False
+Ḥafṣ Nastaliq transcription	الرحيم	3	3	2	False	False
+Ḥafṣ Nastaliq transcription	الله	67	67	146	False	False
+Ḥafṣ Nastaliq transcription	بسم	0	0	0	False	False
+Warsh	الرحمن	0	0	1	False	False
+Warsh	الرحيم	3	3	2	False	False
+Warsh	الله	70	70	145	False	False
+Warsh	بسم	0	0	0	False	False
+Qālūn	الرحمن	0	0	1	False	False
+Qālūn	الرحيم	3	3	2	False	False
+Qālūn	الله	70	70	145	False	False
+Qālūn	بسم	0	0	0	False	False
+Shuʿbah	الرحمن	0	0	1	False	False
+Shuʿbah	الرحيم	3	3	2	False	False
+Shuʿbah	الله	67	67	146	False	False
+Shuʿbah	بسم	0	0	0	False	False
+Al-Dūrī from Abū ʿAmr	الرحمن	0	0	1	False	False
+Al-Dūrī from Abū ʿAmr	الرحيم	3	3	2	False	False
+Al-Dūrī from Abū ʿAmr	الله	70	70	145	False	False
+Al-Dūrī from Abū ʿAmr	بسم	0	0	0	False	False
+Al-Sūsī	الرحمن	0	0	1	False	False
+Al-Sūsī	الرحيم	3	3	2	False	False
+Al-Sūsī	الله	70	70	145	False	False
+Al-Sūsī	بسم	0	0	0	False	False

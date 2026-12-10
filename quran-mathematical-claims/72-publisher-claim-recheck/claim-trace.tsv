@@ -1,0 +1,580 @@
+document	claim	input_snapshot	stage	expected	observed	outcome	intermediate_inputs
+Ta-site	chapter names containing ṭāʾ	Tanzil metadata and Quranic Arabic Corpus	metadata or arithmetic	20, 35, 52, 65, 82, 83, 86	20, 35, 52, 65, 82, 83, 86	Matches	Tanzil chapter titles
+Ta-site	disjoint openings starting with ṭāʾ	Tanzil metadata and Quranic Arabic Corpus	metadata or arithmetic	20, 26, 27, 28	20, 26, 27, 28	Matches	Corpus INL tags
+Ta-site	first member of both groups	Tanzil metadata and Quranic Arabic Corpus	metadata or arithmetic	20	20	Matches	group intersection
+Ta-site	title count times opening count	Tanzil metadata and Quranic Arabic Corpus	metadata or arithmetic	28	28	Matches	7 × 4
+Ta-site	alphabet position compared with squared opening count	Tanzil metadata and Quranic Arabic Corpus	metadata or arithmetic	16	16	Matches	4²
+Nahl-site	rukūʿ starts	Tanzil metadata	section metadata	16	16	Matches	1, 10, 22, 26, 35, 41, 51, 61, 66, 71, 77, 84, 90, 101, 111, 120
+Nahl-site	ranks of 11 and 103	Arabic alphabet and integer arithmetic	arithmetic	5, 27	5, 27	Matches	prime order
+Nahl-site	sum of prime ranks	Arabic alphabet and integer arithmetic	arithmetic	32	32	Matches	5, 27
+Nahl-site	11 and 103 sum to the chapter count	Arabic alphabet and integer arithmetic	arithmetic	114	114	Matches	11, 103
+Nahl-site	alphabet positions in عسل	Arabic alphabet and integer arithmetic	arithmetic	18, 12, 23	18, 12, 23	Matches	ابتثجحخدذرزسشصضطظعغفقكلمنهوي
+Nahl-site	sum of positions in عسل	Arabic alphabet and integer arithmetic	arithmetic	53	53	Matches	18, 12, 23
+Nahl-site	prime rank of that sum	Arabic alphabet and integer arithmetic	arithmetic	16	16	Matches	primes up to 103
+Nahl	bee lemma coordinates	Quranic Arabic Corpus	morphology	16:68:4	16:68:4	Matches	{ln~aHoli
+Baq	verse total	Tanzil Uthmani 1.0.2	verse numbering	286	286	Matches	native chapter 2
+Baq	chapter with the most verses	Tanzil Uthmani 1.0.2	chapter ranking	2	2	Matches	largest native chapter has 286 verses
+Baq	middle verse coordinates	Tanzil Uthmani 1.0.2	verse position	143	143, 144	Differs	286 numbered verses
+Baq	equal halves after leaving out 143	Tanzil Uthmani 1.0.2	interval endpoints	142, 142	142, 143	Differs	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Tanzil Uthmani 1.0.2	spelling and numbering alignment	True	True	Matches	native verse 143 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لراوف رحيم
+Baq	equal-frequency types, raw whitespace	Tanzil Uthmani 1.0.2	tokenization and heading	143	156	Differs	left tokens 2518, right tokens 3557, matching types 156
+Baq	equal-frequency types, base letters with file heading	Tanzil Uthmani 1.0.2	tokenization and heading	143	143	Matches	left tokens 2518, right tokens 3557, matching types 143
+Baq	equal-frequency types, base letters with heading removed	Tanzil Uthmani 1.0.2	tokenization and heading	143	142	Differs	left tokens 2514, right tokens 3557, matching types 142
+Fatiha	point 1, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	19	19	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 2 digits · remainder 0
+Fatiha	point 2, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	11234567	11234567	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	627005016	627005016	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	119171211191843	119171211191843	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 15 digits · remainder 0
+Fatiha	point 5, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	176756460623081710545966	176756460623081710545966	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 24 digits · remainder 0
+Fatiha	point 6, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	11978617581126181124119836181072436009	11978617581126181124119836181072436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 7, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	60094310721883619241116181258117786191	60094310721883619241116181258117786191	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 8, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	11978636136748198559222678306296413413910143	11978636136748198559222678306296413413910143	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 44 digits · remainder 0
+Fatiha	point 9, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	111978621758131261841124151983661810727436009	111978621758131261841124151983661810727436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 45 digits · remainder 0
+Fatiha	point 10, exact printed value	Tanzil Uthmani 1.0.2	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 274 digits · remainder 0
+Fatiha	point 11, exact printed value	Tanzil Uthmani 1.0.2	alif normalization in the Allah letter census	12222225	12122225	Differs	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 16
+Fatiha	point 10, using the chapter number alone as prefix	Tanzil Uthmani 1.0.2	encoded prefix		15	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Tanzil Uthmani 1.0.2	encoded fields		12	Comparison	chapter prefix 1 · 271 digits
+Fatiha	point 11, including alif with maddah	Tanzil Uthmani 1.0.2	alif normalization	12222225	12222225	Matches	أ, إ and آ folded · 1 alif-with-maddah forms added
+Nahl	bee prefix including النحل	Tanzil Uthmani 1.0.2	token endpoint	16	16	Matches	وأوحى ربك إلى النحل · before target 11
+Nahl	base letters in 16:68	Tanzil Uthmani 1.0.2	letter count	54	54	Matches	وأوحىربكإلىالنحلأناتخذىمنالجبالبيوتاومنالشجروممايعرشون
+Nahl	distinct alphabet letters in 16:68 after folding	Tanzil Uthmani 1.0.2	letter equivalence	16	16	Matches	base 19 · alif only 17 · folded ا, ب, ت, ج, ح, خ, ذ, ر, ش, ع, ك, ل, م, ن, و, ي
+Nahl	numbered verses	Tanzil Uthmani 1.0.2	verse numbering	128	128	Matches	native chapter 16
+Nahl	words in final verse	Tanzil Uthmani 1.0.2	word count	8	8	Matches	إن / الله / مع / الذين / اتقوا / والذين / هم / محسنون
+Nahl	chapter length divided by final-verse words	Tanzil Uthmani 1.0.2	arithmetic	16	16	Matches	128 / 8
+Nahl	base letters in final verse	Tanzil Uthmani 1.0.2	letter count	32	32	Matches	إناللهمعالذيناتقواوالذينهممحسنون
+Nahl	final verse number multiplied by its base letters	Tanzil Uthmani 1.0.2	arithmetic	4096	4096	Matches	128 × 32
+Nahl	words in 16:68	Tanzil Uthmani 1.0.2	word count	13	13	Matches	وأوحى / ربك / إلى / النحل / أن / اتخذى / من / الجبال / بيوتا / ومن / الشجر / ومما / يعرشون
+Nahl	word position of النحل	Tanzil Uthmani 1.0.2	word order	884	884	Matches	880 plus 4
+Nahl	verse 68 times its word count	Tanzil Uthmani 1.0.2	arithmetic	884	884	Matches	68 × 13
+Nahl	chapters with verse 16	Tanzil Uthmani 1.0.2	verse selection	85	85	Matches	2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 64, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 92, 96
+Nahl	words in 2:16	Tanzil Uthmani 1.0.2	word count	11	11	Matches	أولئك, الذين, اشتروا, الضللة, بالهدى, فما, ربحت, تجرتهم, وما, كانوا, مهتدين
+Nahl	words in 3:16	Tanzil Uthmani 1.0.2	word count	11	11	Matches	الذين, يقولون, ربنآ, إننآ, ءامنا, فاغفر, لنا, ذنوبنا, وقنا, عذاب, النار
+Nahl	words in 4:16	Tanzil Uthmani 1.0.2	word count	14	14	Matches	والذان, يأتينها, منكم, فاذوهما, فإن, تابا, وأصلحا, فأعرضوا, عنهمآ, إن, الله, كان, توابا, رحيما
+Nahl	words across all verse-16 rows	Tanzil Uthmani 1.0.2	word boundaries	884	884	Matches	sum of written word counts in the selected rows
+Nahl	letters in all sixteenth verses, baseline	Tanzil Uthmani 1.0.2	Unicode letter filter	3769	3764	Differs	affected verses 4:16, 25:16, 30:16, 46:16, 56:16
+Nahl	letters in all sixteenth verses, preserve printed hamza	Tanzil Uthmani 1.0.2	Unicode letter filter	3769	3769	Matches	3764 + 5 · 4:16, 25:16, 30:16, 46:16, 56:16
+Nahl	letters in 16:1–68, baseline	Tanzil Uthmani 1.0.2	Unicode letter filter	3769	3762	Differs	affected verses 16:20, 16:34, 16:43, 16:45, 16:53, 16:56, 16:61
+Nahl	letters in 16:1–68, preserve printed hamza	Tanzil Uthmani 1.0.2	Unicode letter filter	3769	3769	Matches	3762 + 7 · 16:20, 16:34, 16:43, 16:45, 16:53, 16:56, 16:61
+Nahl	words in chapter 16	Tanzil Uthmani 1.0.2	word count	1844	1844	Matches	all numbered verses of chapter 16
+Nahl	four-term sum	Tanzil Uthmani 1.0.2	arithmetic	4104	4104	Matches	16 × 85 + 884 + 16 + 1844
+Nahl	Abjad of 16:68	Tanzil Uthmani 1.0.2	Abjad	4104	4104	Matches	وأوحىربكإلىالنحلأناتخذىمنالجبالبيوتاومنالشجروممايعرشون
+Nahl	verse numbers divisible by 16 inside chapter	Tanzil Uthmani 1.0.2	verse selection	16, 32, 48, 64, 80, 96, 112, 128	16, 32, 48, 64, 80, 96, 112, 128	Matches	native verse number modulo 16
+Nahl	words in those verses	Tanzil Uthmani 1.0.2	word count	119	119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Nahl	Abjad of نحل	Tanzil Uthmani 1.0.2	word spelling	119	88	Differs	نحل
+Nahl	Abjad of النحل	Tanzil Uthmani 1.0.2	word spelling	119	119	Matches	النحل
+Nahl	verse numbers divisible by 16 through 16:128	Tanzil Uthmani 1.0.2	native verse numbering	119	119	Matches	(2, 17), (3, 12), (4, 11), (5, 7), (6, 10), (7, 12), (8, 4), (9, 8), (10, 6), (11, 7), (12, 6), (13, 2), (14, 3), (15, 6), (16, 8)
+Nahl-site	shortest verse by words	Tanzil Uthmani 1.0.2	verse ranking	16	16	Matches	minimum 4
+Nahl-site	longest verse by words	Tanzil Uthmani 1.0.2	verse ranking	92	35, 92	Differs	maximum 32
+Nahl-site	shortest verse by letters	Tanzil Uthmani 1.0.2	verse ranking	16	117	Differs	minimum 19
+Nahl-site	longest verse by letters	Tanzil Uthmani 1.0.2	verse ranking	92	92	Matches	maximum 128
+Nahl-site	letters in 16:92	Tanzil Uthmani 1.0.2	letter count	128	128	Matches	ولاتكونواكالتىنقضتغزلهامنبعدقوةأنكثاتتخذونأيمنكمدخلابينكمأنتكونأمةهىأربىمنأمةإنمايبلوكماللهبهوليبيننلكميومالقيمةماكنتمفيهتختلفون
+Nahl-site	words in 16:92	Tanzil Uthmani 1.0.2	word count	32	32	Matches	ولا, تكونوا, كالتى, نقضت, غزلها, من, بعد, قوة, أنكثا, تتخذون, أيمنكم, دخلا, بينكم, أن, تكون, أمة, هى, أربى, من, أمة, إنما, يبلوكم, الله, به, وليبينن, لكم, يوم, القيمة, ما, كنتم, فيه, تختلفون
+Nahl-site	absent letters in 16:16	Tanzil Uthmani 1.0.2	letter equivalence	16	16	Matches	ث, ح, خ, ذ, ر, ز, س, ش, ص, ض, ط, ظ, غ, ف, ق, ك
+Nahl-site	words in 16:68–69	Tanzil Uthmani 1.0.2	word count	37	37	Matches	13 + 24
+Nahl-site	concatenate word count with final verse number	Tanzil Uthmani 1.0.2	concatenation	3769	3769	Matches	37, 69
+Nahl-site	16:11 plant 4, printed label, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	5 / 11 / 16	5 / 11 / 16	Matches	الزرع · Abjad 308
+Nahl-site	16:11 plant 4, verse form, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	5 / 11 / 16	5 / 11 / 16	Matches	الزرع · Abjad 308
+Nahl-site	16:11 plant 5, printed label, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	7 / 9 / 16	7 / 9 / 16	Matches	الزيتون · Abjad 504
+Nahl-site	16:11 plant 5, verse form, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	7 / 9 / 16	7 / 9 / 16	Matches	الزيتون · Abjad 504
+Nahl-site	16:11 plant 6, printed label, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	6 / 10 / 16	5 / 9 / 14	Differs	النخل · Abjad 711
+Nahl-site	16:11 plant 6, verse form, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	6 / 10 / 16	6 / 10 / 16	Matches	النخيل · Abjad 721
+Nahl-site	16:11 plant 7, printed label, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	6 / 10 / 16	7 / 11 / 18	Differs	الأعناب · Abjad 155
+Nahl-site	16:11 plant 7, verse form, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	6 / 10 / 16	6 / 10 / 16	Matches	الأعنب · Abjad 154
+Nahl-site	16:11 plant 10, printed label, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	6 / 10 / 16	6 / 10 / 16	Matches	الثمرت · Abjad 1171
+Nahl-site	16:11 plant 10, verse form, letters / digit sum / total	Tanzil Uthmani 1.0.2	word spelling and Abjad	6 / 10 / 16	6 / 10 / 16	Matches	الثمرت · Abjad 1171
+Nahl-site	Abjad of الزرع	Tanzil Uthmani 1.0.2	Abjad	308	308	Matches	الزرع
+Nahl-site	final-verse word count times letter count	Tanzil Uthmani 1.0.2	arithmetic	256	256	Matches	8 × 32
+Nahl-site	final-verse product divided by 16	Tanzil Uthmani 1.0.2	arithmetic	16	16	Matches	256 / 16
+Nahl-site	final-verse product divided by 2	Tanzil Uthmani 1.0.2	arithmetic	128	128	Matches	256 / 2
+Nahl-site	all verses of exactly 16 words	Tanzil Uthmani 1.0.2	verse selection	11, 103	11, 45, 65, 90, 103	Differs	first and last agree with the page
+Nahl-site	verses with counts divisible by 16	Tanzil Uthmani 1.0.2	verse selection	11, 35, 45, 65, 90, 92, 103	11, 35, 45, 65, 90, 92, 103	Matches	(11, 16), (35, 32), (45, 16), (65, 16), (90, 16), (92, 32), (103, 16)
+Nahl-site	sum of verse numbers with word counts divisible by 16	Tanzil Uthmani 1.0.2	arithmetic	441	441	Matches	11, 35, 45, 65, 90, 92, 103
+Nahl-site	sum of those verse numbers plus number of entries	Tanzil Uthmani 1.0.2	arithmetic	448	448	Matches	7
+Nahl-site	16:2 words in the Abjad card	Tanzil Uthmani 1.0.2	written word count	18	18	Matches	ينزل, الملئكة, بالروح, من, أمره, على, من, يشآء, من, عباده, أن, أنذروا, أنه, لآ, إله, إلآ, أنا, فاتقون
+Nahl-site	16:17 words in the Abjad card	Tanzil Uthmani 1.0.2	written word count	7	7	Matches	أفمن, يخلق, كمن, لا, يخلق, أفلا, تذكرون
+Nahl-site	16:19 words in the Abjad card	Tanzil Uthmani 1.0.2	written word count	6	6	Matches	والله, يعلم, ما, تسرون, وما, تعلنون
+Nahl-site	16:22 words in the Abjad card	Tanzil Uthmani 1.0.2	written word count	11	11	Matches	إلهكم, إله, وحد, فالذين, لا, يؤمنون, بالءاخرة, قلوبهم, منكرة, وهم, مستكبرون
+Nahl-site	16:61 words in the Abjad card	Tanzil Uthmani 1.0.2	written word count	23	23	Matches	ولو, يؤاخذ, الله, الناس, بظلمهم, ما, ترك, عليها, من, دآبة, ولكن, يؤخرهم, إلى, أجل, مسمى, فإذا, جآء, أجلهم, لا, يستخرون, ساعة, ولا, يستقدمون
+Nahl-site	16:116 words in the Abjad card	Tanzil Uthmani 1.0.2	written word count	22	22	Matches	ولا, تقولوا, لما, تصف, ألسنتكم, الكذب, هذا, حلل, وهذا, حرام, لتفتروا, على, الله, الكذب, إن, الذين, يفترون, على, الله, الكذب, لا, يفلحون
+Nahl-site	16:2 Abjad · baseline	Tanzil Uthmani 1.0.2	letter valuation	3344	3353	Differs	ينزلالملئكةبالروحمنأمرهعلىمنيشآءمنعبادهأنأنذرواأنهلآإلهإلآأنافاتقون
+Nahl-site	16:17 Abjad · baseline	Tanzil Uthmani 1.0.2	letter valuation	3280	3280	Matches	أفمنيخلقكمنلايخلقأفلاتذكرون
+Nahl-site	16:19 Abjad · baseline	Tanzil Uthmani 1.0.2	letter valuation	1632	1632	Matches	واللهيعلمماتسرونوماتعلنون
+Nahl-site	16:22 Abjad · baseline	Tanzil Uthmani 1.0.2	letter valuation	3376	3381	Differs	إلهكمإلهوحدفالذينلايؤمنونبالءاخرةقلوبهممنكرةوهممستكبرون
+Nahl-site	16:61 Abjad · baseline	Tanzil Uthmani 1.0.2	letter valuation	7712	7721	Differs	ولويؤاخذاللهالناسبظلمهمماتركعليهامندآبةولكنيؤخرهمإلىأجلمسمىفإذاجآءأجلهملايستخرونساعةولايستقدمون
+Nahl-site	16:116 Abjad · baseline	Tanzil Uthmani 1.0.2	letter valuation	9088	9088	Matches	ولاتقولوالماتصفألسنتكمالكذبهذاحللوهذاحراملتفترواعلىاللهالكذبإنالذينيفترونعلىاللهالكذبلايفلحون
+Nahl-site	Abjad-divisible verse list · baseline	Tanzil Uthmani 1.0.2	Abjad then verse selection	2, 17, 19, 22, 61, 116	17, 19, 48, 50, 78, 116	Differs	3280, 1632, 4768, 1920, 4560, 9088
+Nahl-site	Abjad-divisible word total · baseline	Tanzil Uthmani 1.0.2	verse selection then word count	87	74	Differs	7, 6, 17, 7, 15, 22
+Nahl-site	Abjad-divisible score sum · baseline	Tanzil Uthmani 1.0.2	arithmetic	28432	25248	Differs	3280, 1632, 4768, 1920, 4560, 9088
+Nahl-site	Abjad-divisible score sum divided by 16 · baseline	Tanzil Uthmani 1.0.2	arithmetic	1777	1578	Differs	25248 / 16
+Nahl-site	verse-number sum plus Abjad-divisible words · baseline	Tanzil Uthmani 1.0.2	arithmetic	528	515	Differs	441 + 74
+Nahl-site	16:2 Abjad · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	letter valuation	3344	3344	Matches	ينزلالملاكةبالروحمنأمرهعلىمنيشآءمنعبادهأنأنذرواأنهلآإلهإلآأنافاتقون
+Nahl-site	16:17 Abjad · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	letter valuation	3280	3280	Matches	أفمنيخلقكمنلايخلقأفلاتذكرون
+Nahl-site	16:19 Abjad · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	letter valuation	1632	1632	Matches	واللهيعلمماتسرونوماتعلنون
+Nahl-site	16:22 Abjad · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	letter valuation	3376	3376	Matches	إلهكمإلهوحدفالذينلايامنونبالءاخرةقلوبهممنكرةوهممستكبرون
+Nahl-site	16:61 Abjad · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	letter valuation	7712	7712	Matches	ولويااخذاللهالناسبظلمهمماتركعليهامندآبةولكنياخرهمإلىأجلمسمىفإذاجآءأجلهملايستءخرونساعةولايستقدمون
+Nahl-site	16:116 Abjad · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	letter valuation	9088	9088	Matches	ولاتقولوالماتصفألسنتكمالكذبهذاحللوهذاحراملتفترواعلىاللهالكذبإنالذينيفترونعلىاللهالكذبلايفلحون
+Nahl-site	Abjad-divisible verse list · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	Abjad then verse selection	2, 17, 19, 22, 61, 116	2, 17, 19, 22, 61, 116	Matches	3344, 3280, 1632, 3376, 7712, 9088
+Nahl-site	Abjad-divisible word total · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	verse selection then word count	87	87	Matches	18, 7, 6, 11, 23, 22
+Nahl-site	Abjad-divisible score sum · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	arithmetic	28432	28432	Matches	3344, 3280, 1632, 3376, 7712, 9088
+Nahl-site	Abjad-divisible score sum divided by 16 · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	arithmetic	1777	1777	Matches	28432 / 16
+Nahl-site	verse-number sum plus Abjad-divisible words · recover hamza and score seated hamza as alif	Tanzil Uthmani 1.0.2	arithmetic	528	528	Matches	441 + 87
+Whole text	chapter 16 word and prefix counts	Tanzil Uthmani 1.0.2	native verse enumeration	119, 119	119, 119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Tanzil Uthmani 1.0.2	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Tanzil Uthmani 1.0.2	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Tanzil Uthmani 1.0.2	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Tanzil Uthmani 1.0.2	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Tanzil Uthmani 1.0.2	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Tanzil Uthmani 1.0.2	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Tanzil Uthmani 1.0.2	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Tanzil Uthmani 1.0.2	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Tanzil Uthmani 1.0.2	letter tally and numbering	28	28	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	greatest verse frequency	Tanzil Uthmani 1.0.2	letter tally and numbering	4	4	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Tanzil Uthmani 1.0.2	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Whole text	unique single medians · folded	Tanzil Uthmani 1.0.2	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Tanzil Uthmani 1.0.2	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Tanzil Simple Plain 1.1	verse numbering	286	286	Matches	native chapter 2
+Baq	chapter with the most verses	Tanzil Simple Plain 1.1	chapter ranking	2	2	Matches	largest native chapter has 286 verses
+Baq	middle verse coordinates	Tanzil Simple Plain 1.1	verse position	143	143, 144	Differs	286 numbered verses
+Baq	equal halves after leaving out 143	Tanzil Simple Plain 1.1	interval endpoints	142, 142	142, 143	Differs	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Tanzil Simple Plain 1.1	spelling and numbering alignment	True	True	Matches	native verse 143 · وكذلك جعلناكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمانكم ان الله بالناس لراوف رحيم
+Baq	equal-frequency types, raw whitespace	Tanzil Simple Plain 1.1	tokenization and heading	143	154	Differs	left tokens 2685, right tokens 3882, matching types 154
+Baq	equal-frequency types, base letters with file heading	Tanzil Simple Plain 1.1	tokenization and heading	143	143	Matches	left tokens 2529, right tokens 3571, matching types 143
+Baq	equal-frequency types, base letters with heading removed	Tanzil Simple Plain 1.1	tokenization and heading	143	142	Differs	left tokens 2525, right tokens 3571, matching types 142
+Fatiha	point 1, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	19	19	Matches	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 2 digits · remainder 0
+Fatiha	point 2, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	11234567	11234567	Matches	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	627005016	782255232	Differs	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	119171211191843	119181212191944	Differs	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 15 digits · remainder 7
+Fatiha	point 5, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	176756460623081710545966	176756460623081710545966	Matches	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 24 digits · remainder 0
+Fatiha	point 6, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	11978617581126181124119836181072436009	11978618582126181224219836191073446010	Differs	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 38 digits · remainder 2
+Fatiha	point 7, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	60094310721883619241116181258117786191	60104410731983619242126181258218786191	Differs	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 38 digits · remainder 3
+Fatiha	point 8, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	11978636136748198559222678306296413413910143	11978637136849198661222880306499413714310147	Differs	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 44 digits · remainder 5
+Fatiha	point 9, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	111978621758131261841124151983661810727436009	111978621858231261841224251983661910737446010	Differs	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 45 digits · remainder 5
+Fatiha	point 10, exact printed value	Tanzil Simple Plain 1.1	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	17119260401303051302008405013020081040218130840430305200213070130401050312130200840501302008104041240130201064013041050519110120507024611012050604007010506191545011309020019130406040010010407449020019130700105015070404007030105401000102001304010008006270301054063011308001301050	Differs	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 278 digits · remainder 14
+Fatiha	point 11, exact printed value	Tanzil Simple Plain 1.1	alif normalization in the Allah letter census	12222225	12622225	Differs	lengths 19, 18, 12, 12, 19, 19, 44 · Abjad 786, 582, 618, 242, 836, 1073, 6010 · 8 digits · remainder 12
+Fatiha	point 10, using the chapter number alone as prefix	Tanzil Simple Plain 1.1	encoded prefix		9	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Tanzil Simple Plain 1.1	encoded fields		14	Comparison	chapter prefix 1 · 275 digits
+Fatiha	point 11, including alif with maddah	Tanzil Simple Plain 1.1	alif normalization	12222225	12622225	Differs	أ, إ and آ folded · 0 alif-with-maddah forms added
+Nahl	bee prefix including النحل	Tanzil Simple Plain 1.1	token endpoint	16	16	Matches	وأوحى ربك إلى النحل · before target 11
+Nahl	base letters in 16:68	Tanzil Simple Plain 1.1	letter count	54	54	Matches	وأوحىربكإلىالنحلأناتخذيمنالجبالبيوتاومنالشجروممايعرشون
+Nahl	distinct alphabet letters in 16:68 after folding	Tanzil Simple Plain 1.1	letter equivalence	16	16	Matches	base 19 · alif only 17 · folded ا, ب, ت, ج, ح, خ, ذ, ر, ش, ع, ك, ل, م, ن, و, ي
+Nahl	numbered verses	Tanzil Simple Plain 1.1	verse numbering	128	128	Matches	native chapter 16
+Nahl	words in final verse	Tanzil Simple Plain 1.1	word count	8	8	Matches	إن / الله / مع / الذين / اتقوا / والذين / هم / محسنون
+Nahl	chapter length divided by final-verse words	Tanzil Simple Plain 1.1	arithmetic	16	16	Matches	128 / 8
+Nahl	base letters in final verse	Tanzil Simple Plain 1.1	letter count	32	32	Matches	إناللهمعالذيناتقواوالذينهممحسنون
+Nahl	final verse number multiplied by its base letters	Tanzil Simple Plain 1.1	arithmetic	4096	4096	Matches	128 × 32
+Nahl	words in 16:68	Tanzil Simple Plain 1.1	word count	13	13	Matches	وأوحى / ربك / إلى / النحل / أن / اتخذي / من / الجبال / بيوتا / ومن / الشجر / ومما / يعرشون
+Nahl	word position of النحل	Tanzil Simple Plain 1.1	word order	884	884	Matches	880 plus 4
+Nahl	verse 68 times its word count	Tanzil Simple Plain 1.1	arithmetic	884	884	Matches	68 × 13
+Nahl	chapters with verse 16	Tanzil Simple Plain 1.1	verse selection	85	85	Matches	2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 64, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 92, 96
+Nahl	words in 2:16	Tanzil Simple Plain 1.1	word count	11	11	Matches	أولئك, الذين, اشتروا, الضلالة, بالهدى, فما, ربحت, تجارتهم, وما, كانوا, مهتدين
+Nahl	words in 3:16	Tanzil Simple Plain 1.1	word count	11	11	Matches	الذين, يقولون, ربنا, إننا, آمنا, فاغفر, لنا, ذنوبنا, وقنا, عذاب, النار
+Nahl	words in 4:16	Tanzil Simple Plain 1.1	word count	14	14	Matches	واللذان, يأتيانها, منكم, فآذوهما, فإن, تابا, وأصلحا, فأعرضوا, عنهما, إن, الله, كان, توابا, رحيما
+Nahl	words across all verse-16 rows	Tanzil Simple Plain 1.1	word boundaries	884	888	Differs	sum of written word counts in the selected rows
+Nahl	letters in all sixteenth verses, baseline	Tanzil Simple Plain 1.1	Unicode letter filter	3769	3828	Differs	affected verses none
+Nahl	letters in all sixteenth verses, preserve printed hamza	Tanzil Simple Plain 1.1	Unicode letter filter	3769	3828	Differs	3828 + 0 · none
+Nahl	letters in 16:1–68, baseline	Tanzil Simple Plain 1.1	Unicode letter filter	3769	3824	Differs	affected verses none
+Nahl	letters in 16:1–68, preserve printed hamza	Tanzil Simple Plain 1.1	Unicode letter filter	3769	3824	Differs	3824 + 0 · none
+Nahl	words in chapter 16	Tanzil Simple Plain 1.1	word count	1844	1844	Matches	all numbered verses of chapter 16
+Nahl	four-term sum	Tanzil Simple Plain 1.1	arithmetic	4104	4108	Differs	16 × 85 + 888 + 16 + 1844
+Nahl	Abjad of 16:68	Tanzil Simple Plain 1.1	Abjad	4104	4104	Matches	وأوحىربكإلىالنحلأناتخذيمنالجبالبيوتاومنالشجروممايعرشون
+Nahl	verse numbers divisible by 16 inside chapter	Tanzil Simple Plain 1.1	verse selection	16, 32, 48, 64, 80, 96, 112, 128	16, 32, 48, 64, 80, 96, 112, 128	Matches	native verse number modulo 16
+Nahl	words in those verses	Tanzil Simple Plain 1.1	word count	119	119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Nahl	Abjad of نحل	Tanzil Simple Plain 1.1	word spelling	119	88	Differs	نحل
+Nahl	Abjad of النحل	Tanzil Simple Plain 1.1	word spelling	119	119	Matches	النحل
+Nahl	verse numbers divisible by 16 through 16:128	Tanzil Simple Plain 1.1	native verse numbering	119	119	Matches	(2, 17), (3, 12), (4, 11), (5, 7), (6, 10), (7, 12), (8, 4), (9, 8), (10, 6), (11, 7), (12, 6), (13, 2), (14, 3), (15, 6), (16, 8)
+Nahl-site	shortest verse by words	Tanzil Simple Plain 1.1	verse ranking	16	16	Matches	minimum 4
+Nahl-site	longest verse by words	Tanzil Simple Plain 1.1	verse ranking	92	35, 92	Differs	maximum 32
+Nahl-site	shortest verse by letters	Tanzil Simple Plain 1.1	verse ranking	16	117	Differs	minimum 20
+Nahl-site	longest verse by letters	Tanzil Simple Plain 1.1	verse ranking	92	92	Matches	maximum 131
+Nahl-site	letters in 16:92	Tanzil Simple Plain 1.1	letter count	128	131	Differs	ولاتكونواكالتينقضتغزلهامنبعدقوةأنكاثاتتخذونأيمانكمدخلابينكمأنتكونأمةهيأربىمنأمةإنمايبلوكماللهبهوليبيننلكميومالقيامةماكنتمفيهتختلفون
+Nahl-site	words in 16:92	Tanzil Simple Plain 1.1	word count	32	32	Matches	ولا, تكونوا, كالتي, نقضت, غزلها, من, بعد, قوة, أنكاثا, تتخذون, أيمانكم, دخلا, بينكم, أن, تكون, أمة, هي, أربى, من, أمة, إنما, يبلوكم, الله, به, وليبينن, لكم, يوم, القيامة, ما, كنتم, فيه, تختلفون
+Nahl-site	absent letters in 16:16	Tanzil Simple Plain 1.1	letter equivalence	16	16	Matches	ث, ح, خ, ذ, ر, ز, س, ش, ص, ض, ط, ظ, غ, ف, ق, ك
+Nahl-site	words in 16:68–69	Tanzil Simple Plain 1.1	word count	37	37	Matches	13 + 24
+Nahl-site	concatenate word count with final verse number	Tanzil Simple Plain 1.1	concatenation	3769	3769	Matches	37, 69
+Nahl-site	16:11 plant 4, printed label, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	5 / 11 / 16	5 / 11 / 16	Matches	الزرع · Abjad 308
+Nahl-site	16:11 plant 4, verse form, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	5 / 11 / 16	5 / 11 / 16	Matches	الزرع · Abjad 308
+Nahl-site	16:11 plant 5, printed label, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	7 / 9 / 16	7 / 9 / 16	Matches	الزيتون · Abjad 504
+Nahl-site	16:11 plant 5, verse form, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	7 / 9 / 16	7 / 9 / 16	Matches	الزيتون · Abjad 504
+Nahl-site	16:11 plant 6, printed label, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	6 / 10 / 16	5 / 9 / 14	Differs	النخل · Abjad 711
+Nahl-site	16:11 plant 6, verse form, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	6 / 10 / 16	6 / 10 / 16	Matches	النخيل · Abjad 721
+Nahl-site	16:11 plant 7, printed label, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	6 / 10 / 16	7 / 11 / 18	Differs	الأعناب · Abjad 155
+Nahl-site	16:11 plant 7, verse form, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	6 / 10 / 16	7 / 11 / 18	Differs	الأعناب · Abjad 155
+Nahl-site	16:11 plant 10, printed label, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	6 / 10 / 16	6 / 10 / 16	Matches	الثمرت · Abjad 1171
+Nahl-site	16:11 plant 10, verse form, letters / digit sum / total	Tanzil Simple Plain 1.1	word spelling and Abjad	6 / 10 / 16	7 / 11 / 18	Differs	الثمرات · Abjad 1172
+Nahl-site	Abjad of الزرع	Tanzil Simple Plain 1.1	Abjad	308	308	Matches	الزرع
+Nahl-site	final-verse word count times letter count	Tanzil Simple Plain 1.1	arithmetic	256	256	Matches	8 × 32
+Nahl-site	final-verse product divided by 16	Tanzil Simple Plain 1.1	arithmetic	16	16	Matches	256 / 16
+Nahl-site	final-verse product divided by 2	Tanzil Simple Plain 1.1	arithmetic	128	128	Matches	256 / 2
+Nahl-site	all verses of exactly 16 words	Tanzil Simple Plain 1.1	verse selection	11, 103	11, 45, 65, 90, 103	Differs	first and last agree with the page
+Nahl-site	verses with counts divisible by 16	Tanzil Simple Plain 1.1	verse selection	11, 35, 45, 65, 90, 92, 103	11, 35, 45, 65, 90, 92, 103	Matches	(11, 16), (35, 32), (45, 16), (65, 16), (90, 16), (92, 32), (103, 16)
+Nahl-site	sum of verse numbers with word counts divisible by 16	Tanzil Simple Plain 1.1	arithmetic	441	441	Matches	11, 35, 45, 65, 90, 92, 103
+Nahl-site	sum of those verse numbers plus number of entries	Tanzil Simple Plain 1.1	arithmetic	448	448	Matches	7
+Nahl-site	16:2 words in the Abjad card	Tanzil Simple Plain 1.1	written word count	18	18	Matches	ينزل, الملائكة, بالروح, من, أمره, على, من, يشاء, من, عباده, أن, أنذروا, أنه, لا, إله, إلا, أنا, فاتقون
+Nahl-site	16:17 words in the Abjad card	Tanzil Simple Plain 1.1	written word count	7	7	Matches	أفمن, يخلق, كمن, لا, يخلق, أفلا, تذكرون
+Nahl-site	16:19 words in the Abjad card	Tanzil Simple Plain 1.1	written word count	6	6	Matches	والله, يعلم, ما, تسرون, وما, تعلنون
+Nahl-site	16:22 words in the Abjad card	Tanzil Simple Plain 1.1	written word count	11	11	Matches	إلهكم, إله, واحد, فالذين, لا, يؤمنون, بالآخرة, قلوبهم, منكرة, وهم, مستكبرون
+Nahl-site	16:61 words in the Abjad card	Tanzil Simple Plain 1.1	written word count	23	23	Matches	ولو, يؤاخذ, الله, الناس, بظلمهم, ما, ترك, عليها, من, دابة, ولكن, يؤخرهم, إلى, أجل, مسمى, فإذا, جاء, أجلهم, لا, يستأخرون, ساعة, ولا, يستقدمون
+Nahl-site	16:116 words in the Abjad card	Tanzil Simple Plain 1.1	written word count	22	22	Matches	ولا, تقولوا, لما, تصف, ألسنتكم, الكذب, هذا, حلال, وهذا, حرام, لتفتروا, على, الله, الكذب, إن, الذين, يفترون, على, الله, الكذب, لا, يفلحون
+Nahl-site	16:2 Abjad · baseline	Tanzil Simple Plain 1.1	letter valuation	3344	3354	Differs	ينزلالملائكةبالروحمنأمرهعلىمنيشاءمنعبادهأنأنذرواأنهلاإلهإلاأنافاتقون
+Nahl-site	16:17 Abjad · baseline	Tanzil Simple Plain 1.1	letter valuation	3280	3280	Matches	أفمنيخلقكمنلايخلقأفلاتذكرون
+Nahl-site	16:19 Abjad · baseline	Tanzil Simple Plain 1.1	letter valuation	1632	1632	Matches	واللهيعلمماتسرونوماتعلنون
+Nahl-site	16:22 Abjad · baseline	Tanzil Simple Plain 1.1	letter valuation	3376	3381	Differs	إلهكمإلهواحدفالذينلايؤمنونبالآخرةقلوبهممنكرةوهممستكبرون
+Nahl-site	16:61 Abjad · baseline	Tanzil Simple Plain 1.1	letter valuation	7712	7722	Differs	ولويؤاخذاللهالناسبظلمهمماتركعليهامندابةولكنيؤخرهمإلىأجلمسمىفإذاجاءأجلهملايستأخرونساعةولايستقدمون
+Nahl-site	16:116 Abjad · baseline	Tanzil Simple Plain 1.1	letter valuation	9088	9089	Differs	ولاتقولوالماتصفألسنتكمالكذبهذاحلالوهذاحراملتفترواعلىاللهالكذبإنالذينيفترونعلىاللهالكذبلايفلحون
+Nahl-site	Abjad-divisible verse list · baseline	Tanzil Simple Plain 1.1	Abjad then verse selection	2, 17, 19, 22, 61, 116	16, 17, 19, 30, 45, 50, 97, 100, 117	Differs	1200, 3280, 1632, 8400, 6240, 1920, 3280, 3120, 1616
+Nahl-site	Abjad-divisible word total · baseline	Tanzil Simple Plain 1.1	verse selection then word count	87	92	Differs	4, 7, 6, 20, 16, 7, 18, 9, 5
+Nahl-site	Abjad-divisible score sum · baseline	Tanzil Simple Plain 1.1	arithmetic	28432	30688	Differs	1200, 3280, 1632, 8400, 6240, 1920, 3280, 3120, 1616
+Nahl-site	Abjad-divisible score sum divided by 16 · baseline	Tanzil Simple Plain 1.1	arithmetic	1777	1918	Differs	30688 / 16
+Nahl-site	verse-number sum plus Abjad-divisible words · baseline	Tanzil Simple Plain 1.1	arithmetic	528	533	Differs	441 + 92
+Nahl-site	16:2 Abjad · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	letter valuation	3344	3345	Differs	ينزلالملااكةبالروحمنأمرهعلىمنيشاءمنعبادهأنأنذرواأنهلاإلهإلاأنافاتقون
+Nahl-site	16:17 Abjad · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	letter valuation	3280	3280	Matches	أفمنيخلقكمنلايخلقأفلاتذكرون
+Nahl-site	16:19 Abjad · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	letter valuation	1632	1632	Matches	واللهيعلمماتسرونوماتعلنون
+Nahl-site	16:22 Abjad · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	letter valuation	3376	3376	Matches	إلهكمإلهواحدفالذينلايامنونبالآخرةقلوبهممنكرةوهممستكبرون
+Nahl-site	16:61 Abjad · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	letter valuation	7712	7712	Matches	ولويااخذاللهالناسبظلمهمماتركعليهامندابةولكنياخرهمإلىأجلمسمىفإذاجاءأجلهملايستأخرونساعةولايستقدمون
+Nahl-site	16:116 Abjad · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	letter valuation	9088	9089	Differs	ولاتقولوالماتصفألسنتكمالكذبهذاحلالوهذاحراملتفترواعلىاللهالكذبإنالذينيفترونعلىاللهالكذبلايفلحون
+Nahl-site	Abjad-divisible verse list · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	Abjad then verse selection	2, 17, 19, 22, 61, 116	16, 17, 19, 22, 27, 30, 61, 100, 106, 117	Differs	1200, 3280, 1632, 3376, 7392, 8400, 7712, 3120, 6896, 1616
+Nahl-site	Abjad-divisible word total · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	verse selection then word count	87	130	Differs	4, 7, 6, 11, 21, 20, 23, 9, 24, 5
+Nahl-site	Abjad-divisible score sum · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	arithmetic	28432	44624	Differs	1200, 3280, 1632, 3376, 7392, 8400, 7712, 3120, 6896, 1616
+Nahl-site	Abjad-divisible score sum divided by 16 · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	arithmetic	1777	2789	Differs	44624 / 16
+Nahl-site	verse-number sum plus Abjad-divisible words · recover hamza and score seated hamza as alif	Tanzil Simple Plain 1.1	arithmetic	528	571	Differs	441 + 130
+Whole text	chapter 16 word and prefix counts	Tanzil Simple Plain 1.1	native verse enumeration	119, 119	119, 119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Tanzil Simple Plain 1.1	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Tanzil Simple Plain 1.1	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Tanzil Simple Plain 1.1	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Tanzil Simple Plain 1.1	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Tanzil Simple Plain 1.1	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Tanzil Simple Plain 1.1	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Tanzil Simple Plain 1.1	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Tanzil Simple Plain 1.1	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Tanzil Simple Plain 1.1	letter tally and numbering	28	28	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	greatest verse frequency	Tanzil Simple Plain 1.1	letter tally and numbering	4	4	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Tanzil Simple Plain 1.1	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Whole text	unique single medians · folded	Tanzil Simple Plain 1.1	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Tanzil Simple Plain 1.1	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Tanzil Uthmani 1.1	verse numbering	286	286	Matches	native chapter 2
+Baq	chapter with the most verses	Tanzil Uthmani 1.1	chapter ranking	2	2	Matches	largest native chapter has 286 verses
+Baq	middle verse coordinates	Tanzil Uthmani 1.1	verse position	143	143, 144	Differs	286 numbered verses
+Baq	equal halves after leaving out 143	Tanzil Uthmani 1.1	interval endpoints	142, 142	142, 143	Differs	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Tanzil Uthmani 1.1	spelling and numbering alignment	True	True	Matches	native verse 143 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لراوف رحيم
+Baq	equal-frequency types, raw whitespace	Tanzil Uthmani 1.1	tokenization and heading	143	156	Differs	left tokens 2518, right tokens 3558, matching types 156
+Baq	equal-frequency types, base letters with file heading	Tanzil Uthmani 1.1	tokenization and heading	143	143	Matches	left tokens 2518, right tokens 3558, matching types 143
+Baq	equal-frequency types, base letters with heading removed	Tanzil Uthmani 1.1	tokenization and heading	143	142	Differs	left tokens 2514, right tokens 3558, matching types 142
+Fatiha	point 1, exact printed value	Tanzil Uthmani 1.1	encoded input fields	19	19	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 2 digits · remainder 0
+Fatiha	point 2, exact printed value	Tanzil Uthmani 1.1	encoded input fields	11234567	11234567	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Tanzil Uthmani 1.1	encoded input fields	627005016	627005016	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Tanzil Uthmani 1.1	encoded input fields	119171211191843	119171211191843	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 15 digits · remainder 0
+Fatiha	point 5, exact printed value	Tanzil Uthmani 1.1	encoded input fields	176756460623081710545966	176756460623081710545966	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 24 digits · remainder 0
+Fatiha	point 6, exact printed value	Tanzil Uthmani 1.1	encoded input fields	11978617581126181124119836181072436009	11978617581126181124119836181072436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 7, exact printed value	Tanzil Uthmani 1.1	encoded input fields	60094310721883619241116181258117786191	60094310721883619241116181258117786191	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 8, exact printed value	Tanzil Uthmani 1.1	encoded input fields	11978636136748198559222678306296413413910143	11978636136748198559222678306296413413910143	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 44 digits · remainder 0
+Fatiha	point 9, exact printed value	Tanzil Uthmani 1.1	encoded input fields	111978621758131261841124151983661810727436009	111978621758131261841124151983661810727436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 45 digits · remainder 0
+Fatiha	point 10, exact printed value	Tanzil Uthmani 1.1	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 274 digits · remainder 0
+Fatiha	point 11, exact printed value	Tanzil Uthmani 1.1	alif normalization in the Allah letter census	12222225	12122225	Differs	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 16
+Fatiha	point 10, using the chapter number alone as prefix	Tanzil Uthmani 1.1	encoded prefix		15	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Tanzil Uthmani 1.1	encoded fields		12	Comparison	chapter prefix 1 · 271 digits
+Fatiha	point 11, including alif with maddah	Tanzil Uthmani 1.1	alif normalization	12222225	12222225	Matches	أ, إ and آ folded · 1 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	Tanzil Uthmani 1.1	native verse enumeration	119, 119	119, 119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Tanzil Uthmani 1.1	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Tanzil Uthmani 1.1	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Tanzil Uthmani 1.1	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Tanzil Uthmani 1.1	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Tanzil Uthmani 1.1	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Tanzil Uthmani 1.1	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Tanzil Uthmani 1.1	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Tanzil Uthmani 1.1	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Tanzil Uthmani 1.1	letter tally and numbering	28	28	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	greatest verse frequency	Tanzil Uthmani 1.1	letter tally and numbering	4	4	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Tanzil Uthmani 1.1	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Whole text	unique single medians · folded	Tanzil Uthmani 1.1	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Tanzil Uthmani 1.1	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Tanzil Uthmani Minimal 1.1	verse numbering	286	286	Matches	native chapter 2
+Baq	chapter with the most verses	Tanzil Uthmani Minimal 1.1	chapter ranking	2	2	Matches	largest native chapter has 286 verses
+Baq	middle verse coordinates	Tanzil Uthmani Minimal 1.1	verse position	143	143, 144	Differs	286 numbered verses
+Baq	equal halves after leaving out 143	Tanzil Uthmani Minimal 1.1	interval endpoints	142, 142	142, 143	Differs	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Tanzil Uthmani Minimal 1.1	spelling and numbering alignment	True	True	Matches	native verse 143 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لراوف رحيم
+Baq	equal-frequency types, raw whitespace	Tanzil Uthmani Minimal 1.1	tokenization and heading	143	153	Differs	left tokens 2674, right tokens 3869, matching types 153
+Baq	equal-frequency types, base letters with file heading	Tanzil Uthmani Minimal 1.1	tokenization and heading	143	143	Matches	left tokens 2518, right tokens 3558, matching types 143
+Baq	equal-frequency types, base letters with heading removed	Tanzil Uthmani Minimal 1.1	tokenization and heading	143	142	Differs	left tokens 2514, right tokens 3558, matching types 142
+Fatiha	point 1, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	19	19	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 2 digits · remainder 0
+Fatiha	point 2, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	11234567	11234567	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	627005016	627005016	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	119171211191843	119171211191843	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 15 digits · remainder 0
+Fatiha	point 5, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	176756460623081710545966	176756460623081710545966	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 24 digits · remainder 0
+Fatiha	point 6, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	11978617581126181124119836181072436009	11978617581126181124119836181072436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 7, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	60094310721883619241116181258117786191	60094310721883619241116181258117786191	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 8, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	11978636136748198559222678306296413413910143	11978636136748198559222678306296413413910143	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 44 digits · remainder 0
+Fatiha	point 9, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	111978621758131261841124151983661810727436009	111978621758131261841124151983661810727436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 45 digits · remainder 0
+Fatiha	point 10, exact printed value	Tanzil Uthmani Minimal 1.1	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 274 digits · remainder 0
+Fatiha	point 11, exact printed value	Tanzil Uthmani Minimal 1.1	alif normalization in the Allah letter census	12222225	12222225	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 0
+Fatiha	point 10, using the chapter number alone as prefix	Tanzil Uthmani Minimal 1.1	encoded prefix		15	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Tanzil Uthmani Minimal 1.1	encoded fields		12	Comparison	chapter prefix 1 · 271 digits
+Fatiha	point 11, including alif with maddah	Tanzil Uthmani Minimal 1.1	alif normalization	12222225	12222225	Matches	أ, إ and آ folded · 0 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	Tanzil Uthmani Minimal 1.1	native verse enumeration	119, 119	119, 119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Tanzil Uthmani Minimal 1.1	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Tanzil Uthmani Minimal 1.1	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Tanzil Uthmani Minimal 1.1	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Tanzil Uthmani Minimal 1.1	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Tanzil Uthmani Minimal 1.1	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Tanzil Uthmani Minimal 1.1	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Tanzil Uthmani Minimal 1.1	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Tanzil Uthmani Minimal 1.1	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Tanzil Uthmani Minimal 1.1	letter tally and numbering	28	28	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	greatest verse frequency	Tanzil Uthmani Minimal 1.1	letter tally and numbering	4	4	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Tanzil Uthmani Minimal 1.1	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Whole text	unique single medians · folded	Tanzil Uthmani Minimal 1.1	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Tanzil Uthmani Minimal 1.1	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	QPC Ḥafṣ	verse numbering	286	286	Matches	native chapter 2
+Baq	chapter with the most verses	QPC Ḥafṣ	chapter ranking	2	2	Matches	largest native chapter has 286 verses
+Baq	middle verse coordinates	QPC Ḥafṣ	verse position	143	143, 144	Differs	286 numbered verses
+Baq	equal halves after leaving out 143	QPC Ḥafṣ	interval endpoints	142, 142	142, 143	Differs	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	QPC Ḥafṣ	spelling and numbering alignment	True	True	Matches	native verse 143 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لراوف رحيم
+Baq	equal-frequency types, raw whitespace	QPC Ḥafṣ	tokenization and heading	143	152	Differs	left tokens 2522, right tokens 3569, matching types 152
+Baq	equal-frequency types, base letters with file heading	QPC Ḥafṣ	tokenization and heading	143	143	Matches	left tokens 2514, right tokens 3558, matching types 143
+Baq	equal-frequency types, base letters with heading removed	QPC Ḥafṣ	tokenization and heading	143	143	Matches	left tokens 2514, right tokens 3558, matching types 143
+Fatiha	point 1, exact printed value	QPC Ḥafṣ	encoded input fields	19	19	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 2 digits · remainder 0
+Fatiha	point 2, exact printed value	QPC Ḥafṣ	encoded input fields	11234567	11234567	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	QPC Ḥafṣ	encoded input fields	627005016	627005016	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	QPC Ḥafṣ	encoded input fields	119171211191843	119171211191843	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 15 digits · remainder 0
+Fatiha	point 5, exact printed value	QPC Ḥafṣ	encoded input fields	176756460623081710545966	176756460623081710545966	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 24 digits · remainder 0
+Fatiha	point 6, exact printed value	QPC Ḥafṣ	encoded input fields	11978617581126181124119836181072436009	11978617581126181124119836181072436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 7, exact printed value	QPC Ḥafṣ	encoded input fields	60094310721883619241116181258117786191	60094310721883619241116181258117786191	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 8, exact printed value	QPC Ḥafṣ	encoded input fields	11978636136748198559222678306296413413910143	11978636136748198559222678306296413413910143	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 44 digits · remainder 0
+Fatiha	point 9, exact printed value	QPC Ḥafṣ	encoded input fields	111978621758131261841124151983661810727436009	111978621758131261841124151983661810727436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 45 digits · remainder 0
+Fatiha	point 10, exact printed value	QPC Ḥafṣ	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 274 digits · remainder 0
+Fatiha	point 11, exact printed value	QPC Ḥafṣ	alif normalization in the Allah letter census	12222225	12122225	Differs	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 16
+Fatiha	point 10, using the chapter number alone as prefix	QPC Ḥafṣ	encoded prefix		15	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	QPC Ḥafṣ	encoded fields		12	Comparison	chapter prefix 1 · 271 digits
+Fatiha	point 11, including alif with maddah	QPC Ḥafṣ	alif normalization	12222225	12222225	Matches	أ, إ and آ folded · 1 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	QPC Ḥafṣ	native verse enumeration	119, 119	119, 119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	QPC Ḥafṣ	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	QPC Ḥafṣ	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	QPC Ḥafṣ	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	QPC Ḥafṣ	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	QPC Ḥafṣ	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	QPC Ḥafṣ	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	QPC Ḥafṣ	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	QPC Ḥafṣ	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	QPC Ḥafṣ	letter tally and numbering	28	28	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	greatest verse frequency	QPC Ḥafṣ	letter tally and numbering	4	4	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	QPC Ḥafṣ	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Whole text	unique single medians · folded	QPC Ḥafṣ	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	QPC Ḥafṣ	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Ḥafṣ Nastaliq transcription	verse numbering	286	286	Matches	native chapter 2
+Baq	chapter with the most verses	Ḥafṣ Nastaliq transcription	chapter ranking	2	2	Matches	largest native chapter has 286 verses
+Baq	middle verse coordinates	Ḥafṣ Nastaliq transcription	verse position	143	143, 144	Differs	286 numbered verses
+Baq	equal halves after leaving out 143	Ḥafṣ Nastaliq transcription	interval endpoints	142, 142	142, 143	Differs	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Ḥafṣ Nastaliq transcription	spelling and numbering alignment	True	True	Matches	native verse 143 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمانكم ان الله بالناس لراوف رحيم
+Baq	equal-frequency types, raw whitespace	Ḥafṣ Nastaliq transcription	tokenization and heading	143	153	Differs	left tokens 2514, right tokens 3558, matching types 153
+Baq	equal-frequency types, base letters with file heading	Ḥafṣ Nastaliq transcription	tokenization and heading	143	139	Differs	left tokens 2514, right tokens 3558, matching types 139
+Baq	equal-frequency types, base letters with heading removed	Ḥafṣ Nastaliq transcription	tokenization and heading	143	139	Differs	left tokens 2514, right tokens 3558, matching types 139
+Fatiha	point 1, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	19	19	Matches	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 2 digits · remainder 0
+Fatiha	point 2, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	11234567	11234567	Matches	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	627005016	677230224	Differs	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	119171211191843	119171211191944	Differs	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 15 digits · remainder 6
+Fatiha	point 5, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	176756460623081710545966	176756460623081710545966	Matches	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 24 digits · remainder 0
+Fatiha	point 6, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	11978617581126181124119836181072436009	11978617581126181124119836191073446010	Differs	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 38 digits · remainder 8
+Fatiha	point 7, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	60094310721883619241116181258117786191	60104410731983619241116181258117786191	Differs	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 38 digits · remainder 8
+Fatiha	point 8, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	11978636136748198559222678306296413413910143	11978636136748198559222678306297413514110145	Differs	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 44 digits · remainder 13
+Fatiha	point 9, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	111978621758131261841124151983661810727436009	111978621758131261841124151983661910737446010	Differs	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 45 digits · remainder 17
+Fatiha	point 10, exact printed value	Ḥafṣ Nastaliq transcription	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	171192604013030513020084050130200810402171308404303052002130703040105031213020084050130200810404114030201064013041050519110120507024611012050604007010506191545011309020019130406040010010407449020019130700105015070404007030105401000102001304010008006270301054063011308001301050	Differs	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 276 digits · remainder 18
+Fatiha	point 11, exact printed value	Ḥafṣ Nastaliq transcription	alif normalization in the Allah letter census	12222225	12322225	Differs	lengths 19, 17, 12, 11, 19, 19, 44 · Abjad 786, 581, 618, 241, 836, 1073, 6010 · 8 digits · remainder 3
+Fatiha	point 10, using the chapter number alone as prefix	Ḥafṣ Nastaliq transcription	encoded prefix		17	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Ḥafṣ Nastaliq transcription	encoded fields		8	Comparison	chapter prefix 1 · 273 digits
+Fatiha	point 11, including alif with maddah	Ḥafṣ Nastaliq transcription	alif normalization	12222225	12422225	Differs	أ, إ and آ folded · 1 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	Ḥafṣ Nastaliq transcription	native verse enumeration	119, 119	119, 119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Ḥafṣ Nastaliq transcription	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Ḥafṣ Nastaliq transcription	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Ḥafṣ Nastaliq transcription	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Ḥafṣ Nastaliq transcription	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Ḥafṣ Nastaliq transcription	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Ḥafṣ Nastaliq transcription	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Ḥafṣ Nastaliq transcription	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Ḥafṣ Nastaliq transcription	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Ḥafṣ Nastaliq transcription	letter tally and numbering	28	28	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	greatest verse frequency	Ḥafṣ Nastaliq transcription	letter tally and numbering	4	4	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Ḥafṣ Nastaliq transcription	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Whole text	unique single medians · folded	Ḥafṣ Nastaliq transcription	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Ḥafṣ Nastaliq transcription	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Warsh	verse numbering	286	285	Differs	native chapter 2
+Baq	chapter with the most verses	Warsh	chapter ranking	2	2	Matches	largest native chapter has 285 verses
+Baq	middle verse coordinates	Warsh	verse position	143	143	Matches	285 numbered verses
+Baq	equal halves after leaving out 143	Warsh	interval endpoints	142, 142	142, 142	Matches	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Warsh	spelling and numbering alignment	True	True	Matches	native verse 142 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لراوف رحيم
+Baq	equal-frequency types, raw whitespace	Warsh	tokenization and heading	143	147	Differs	left tokens 2575, right tokens 3546, matching types 147
+Baq	equal-frequency types, base letters with file heading	Warsh	tokenization and heading	143	149	Differs	left tokens 2559, right tokens 3524, matching types 149
+Baq	equal-frequency types, base letters with heading removed	Warsh	tokenization and heading	143	149	Differs	left tokens 2559, right tokens 3524, matching types 149
+Fatiha	point 1, exact printed value	Warsh	encoded input fields	19	17	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 2 digits · remainder 17
+Fatiha	point 2, exact printed value	Warsh	encoded input fields	11234567	11234567	Matches	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Warsh	encoded input fields	627005016	345351600	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Warsh	encoded input fields	119171211191843	117121119181825	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 15 digits · remainder 7
+Fatiha	point 5, exact printed value	Warsh	encoded input fields	176756460623081710545966	1564606230817105417884178	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 25 digits · remainder 2
+Fatiha	point 6, exact printed value	Warsh	encoded input fields	11978617581126181124119836181072436009	117581126181124119836181072181806254203	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 39 digits · remainder 11
+Fatiha	point 7, exact printed value	Warsh	encoded input fields	60094310721883619241116181258117786191	420325180618107218836192411161812581171	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 39 digits · remainder 4
+Fatiha	point 8, exact printed value	Warsh	encoded input fields	11978636136748198559222678306296413413910143	1175812911994014405922767733489551541209357	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 43 digits · remainder 16
+Fatiha	point 9, exact printed value	Warsh	encoded input fields	111978621758131261841124151983661810727436009	1117581212618311241419836518107261818067254203	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 46 digits · remainder 15
+Fatiha	point 10, exact printed value	Warsh	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711713084043030520021307030401050212130200840501302008104031140302010640130410504191101205070246110120506040070105051815450113090200913040604001001040618902009130700105015070404007030105407251000102001304010008006270301054063011308001301050	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 241 digits · remainder 12
+Fatiha	point 11, exact printed value	Warsh	alif normalization in the Allah letter census	12222225	11818184	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 8 digits · remainder 13
+Fatiha	point 10, using the chapter number alone as prefix	Warsh	encoded prefix		2	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Warsh	encoded fields		9	Comparison	chapter prefix 1 · 238 digits
+Fatiha	point 11, including alif with maddah	Warsh	alif normalization	12222225	11918184	Differs	أ, إ and آ folded · 1 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	Warsh	native verse enumeration	119, 118	119, 118	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Warsh	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Warsh	native verse enumeration	none	none	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Warsh	native verse enumeration	none	none	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Warsh	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Warsh	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Warsh	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Warsh	letter tally and numbering	636	636	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Warsh	letter tally and numbering	636	636	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Warsh	letter tally and numbering	28	28	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	greatest verse frequency	Warsh	letter tally and numbering	4	4	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Warsh	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Whole text	unique single medians · folded	Warsh	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Warsh	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Qālūn	verse numbering	286	285	Differs	native chapter 2
+Baq	chapter with the most verses	Qālūn	chapter ranking	2	2	Matches	largest native chapter has 285 verses
+Baq	middle verse coordinates	Qālūn	verse position	143	143	Matches	285 numbered verses
+Baq	equal halves after leaving out 143	Qālūn	interval endpoints	142, 142	142, 142	Matches	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Qālūn	spelling and numbering alignment	True	True	Matches	native verse 142 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لراوف رحيم
+Baq	equal-frequency types, raw whitespace	Qālūn	tokenization and heading	143	148	Differs	left tokens 2575, right tokens 3545, matching types 148
+Baq	equal-frequency types, base letters with file heading	Qālūn	tokenization and heading	143	143	Matches	left tokens 2559, right tokens 3524, matching types 143
+Baq	equal-frequency types, base letters with heading removed	Qālūn	tokenization and heading	143	143	Matches	left tokens 2559, right tokens 3524, matching types 143
+Fatiha	point 1, exact printed value	Qālūn	encoded input fields	19	17	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 2 digits · remainder 17
+Fatiha	point 2, exact printed value	Qālūn	encoded input fields	11234567	11234567	Matches	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Qālūn	encoded input fields	627005016	345351600	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Qālūn	encoded input fields	119171211191843	117121119181825	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 15 digits · remainder 7
+Fatiha	point 5, exact printed value	Qālūn	encoded input fields	176756460623081710545966	1564606230817105417884178	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 25 digits · remainder 2
+Fatiha	point 6, exact printed value	Qālūn	encoded input fields	11978617581126181124119836181072436009	117581126181124119836181072181806254203	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 39 digits · remainder 11
+Fatiha	point 7, exact printed value	Qālūn	encoded input fields	60094310721883619241116181258117786191	420325180618107218836192411161812581171	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 39 digits · remainder 4
+Fatiha	point 8, exact printed value	Qālūn	encoded input fields	11978636136748198559222678306296413413910143	1175812911994014405922767733489551541209357	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 43 digits · remainder 16
+Fatiha	point 9, exact printed value	Qālūn	encoded input fields	111978621758131261841124151983661810727436009	1117581212618311241419836518107261818067254203	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 46 digits · remainder 15
+Fatiha	point 10, exact printed value	Qālūn	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711713084043030520021307030401050212130200840501302008104031140302010640130410504191101205070246110120506040070105051815450113090200913040604001001040618902009130700105015070404007030105407251000102001304010008006270301054063011308001301050	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 241 digits · remainder 12
+Fatiha	point 11, exact printed value	Qālūn	alif normalization in the Allah letter census	12222225	11818184	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 8 digits · remainder 13
+Fatiha	point 10, using the chapter number alone as prefix	Qālūn	encoded prefix		2	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Qālūn	encoded fields		9	Comparison	chapter prefix 1 · 238 digits
+Fatiha	point 11, including alif with maddah	Qālūn	alif normalization	12222225	11918184	Differs	أ, إ and آ folded · 1 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	Qālūn	native verse enumeration	119, 118	119, 118	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Qālūn	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Qālūn	native verse enumeration	none	none	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Qālūn	native verse enumeration	none	none	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Qālūn	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Qālūn	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Qālūn	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Qālūn	letter tally and numbering	636	636	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Qālūn	letter tally and numbering	636	636	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Qālūn	letter tally and numbering	28	28	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	greatest verse frequency	Qālūn	letter tally and numbering	4	4	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Qālūn	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Whole text	unique single medians · folded	Qālūn	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Qālūn	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Shuʿbah	verse numbering	286	286	Matches	native chapter 2
+Baq	chapter with the most verses	Shuʿbah	chapter ranking	2	2	Matches	largest native chapter has 286 verses
+Baq	middle verse coordinates	Shuʿbah	verse position	143	143, 144	Differs	286 numbered verses
+Baq	equal halves after leaving out 143	Shuʿbah	interval endpoints	142, 142	142, 143	Differs	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Shuʿbah	spelling and numbering alignment	True	True	Matches	native verse 143 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لروف رحيم
+Baq	equal-frequency types, raw whitespace	Shuʿbah	tokenization and heading	143	152	Differs	left tokens 2522, right tokens 3569, matching types 152
+Baq	equal-frequency types, base letters with file heading	Shuʿbah	tokenization and heading	143	143	Matches	left tokens 2514, right tokens 3558, matching types 143
+Baq	equal-frequency types, base letters with heading removed	Shuʿbah	tokenization and heading	143	143	Matches	left tokens 2514, right tokens 3558, matching types 143
+Fatiha	point 1, exact printed value	Shuʿbah	encoded input fields	19	19	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 2 digits · remainder 0
+Fatiha	point 2, exact printed value	Shuʿbah	encoded input fields	11234567	11234567	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Shuʿbah	encoded input fields	627005016	627005016	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Shuʿbah	encoded input fields	119171211191843	119171211191843	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 15 digits · remainder 0
+Fatiha	point 5, exact printed value	Shuʿbah	encoded input fields	176756460623081710545966	176756460623081710545966	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 24 digits · remainder 0
+Fatiha	point 6, exact printed value	Shuʿbah	encoded input fields	11978617581126181124119836181072436009	11978617581126181124119836181072436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 7, exact printed value	Shuʿbah	encoded input fields	60094310721883619241116181258117786191	60094310721883619241116181258117786191	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 38 digits · remainder 0
+Fatiha	point 8, exact printed value	Shuʿbah	encoded input fields	11978636136748198559222678306296413413910143	11978636136748198559222678306296413413910143	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 44 digits · remainder 0
+Fatiha	point 9, exact printed value	Shuʿbah	encoded input fields	111978621758131261841124151983661810727436009	111978621758131261841124151983661810727436009	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 45 digits · remainder 0
+Fatiha	point 10, exact printed value	Shuʿbah	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	Matches	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 274 digits · remainder 0
+Fatiha	point 11, exact printed value	Shuʿbah	alif normalization in the Allah letter census	12222225	12122225	Differs	lengths 19, 17, 12, 11, 19, 18, 43 · Abjad 786, 581, 618, 241, 836, 1072, 6009 · 8 digits · remainder 16
+Fatiha	point 10, using the chapter number alone as prefix	Shuʿbah	encoded prefix		15	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Shuʿbah	encoded fields		12	Comparison	chapter prefix 1 · 271 digits
+Fatiha	point 11, including alif with maddah	Shuʿbah	alif normalization	12222225	12222225	Matches	أ, إ and آ folded · 1 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	Shuʿbah	native verse enumeration	119, 119	119, 119	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Shuʿbah	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Shuʿbah	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Shuʿbah	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Shuʿbah	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Shuʿbah	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Shuʿbah	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Shuʿbah	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Shuʿbah	letter tally and numbering	636	636	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Shuʿbah	letter tally and numbering	28	28	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	greatest verse frequency	Shuʿbah	letter tally and numbering	4	4	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Shuʿbah	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:5, 5:6, 24:21, 24:26
+Whole text	unique single medians · folded	Shuʿbah	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Shuʿbah	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Al-Dūrī from Abū ʿAmr	verse numbering	286	285	Differs	native chapter 2
+Baq	chapter with the most verses	Al-Dūrī from Abū ʿAmr	chapter ranking	2	2	Matches	largest native chapter has 285 verses
+Baq	middle verse coordinates	Al-Dūrī from Abū ʿAmr	verse position	143	143	Matches	285 numbered verses
+Baq	equal halves after leaving out 143	Al-Dūrī from Abū ʿAmr	interval endpoints	142, 142	142, 142	Matches	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Al-Dūrī from Abū ʿAmr	spelling and numbering alignment	True	True	Matches	native verse 142 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لروف رحيم
+Baq	equal-frequency types, raw whitespace	Al-Dūrī from Abū ʿAmr	tokenization and heading	143	148	Differs	left tokens 2575, right tokens 3546, matching types 148
+Baq	equal-frequency types, base letters with file heading	Al-Dūrī from Abū ʿAmr	tokenization and heading	143	143	Matches	left tokens 2559, right tokens 3524, matching types 143
+Baq	equal-frequency types, base letters with heading removed	Al-Dūrī from Abū ʿAmr	tokenization and heading	143	143	Matches	left tokens 2559, right tokens 3524, matching types 143
+Fatiha	point 1, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	19	17	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 2 digits · remainder 17
+Fatiha	point 2, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	11234567	11234567	Matches	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	627005016	345351600	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	119171211191843	117121119181825	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 15 digits · remainder 7
+Fatiha	point 5, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	176756460623081710545966	1564606230817105417884178	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 25 digits · remainder 2
+Fatiha	point 6, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	11978617581126181124119836181072436009	117581126181124119836181072181806254203	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 39 digits · remainder 11
+Fatiha	point 7, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	60094310721883619241116181258117786191	420325180618107218836192411161812581171	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 39 digits · remainder 4
+Fatiha	point 8, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	11978636136748198559222678306296413413910143	1175812911994014405922767733489551541209357	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 43 digits · remainder 16
+Fatiha	point 9, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	111978621758131261841124151983661810727436009	1117581212618311241419836518107261818067254203	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 46 digits · remainder 15
+Fatiha	point 10, exact printed value	Al-Dūrī from Abū ʿAmr	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711713084043030520021307030401050212130200840501302008104031140302010640130410504191101205070246110120506040070105051815450113090200913040604001001040618902009130700105015070404007030105407251000102001304010008006270301054063011308001301050	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 241 digits · remainder 12
+Fatiha	point 11, exact printed value	Al-Dūrī from Abū ʿAmr	alif normalization in the Allah letter census	12222225	11818184	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 8 digits · remainder 13
+Fatiha	point 10, using the chapter number alone as prefix	Al-Dūrī from Abū ʿAmr	encoded prefix		2	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Al-Dūrī from Abū ʿAmr	encoded fields		9	Comparison	chapter prefix 1 · 238 digits
+Fatiha	point 11, including alif with maddah	Al-Dūrī from Abū ʿAmr	alif normalization	12222225	11918184	Differs	أ, إ and آ folded · 1 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	Al-Dūrī from Abū ʿAmr	native verse enumeration	119, 118	119, 118	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Al-Dūrī from Abū ʿAmr	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Al-Dūrī from Abū ʿAmr	native verse enumeration	none	none	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Al-Dūrī from Abū ʿAmr	native verse enumeration	none	none	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Al-Dūrī from Abū ʿAmr	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Al-Dūrī from Abū ʿAmr	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Al-Dūrī from Abū ʿAmr	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Al-Dūrī from Abū ʿAmr	letter tally and numbering	636	636	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Al-Dūrī from Abū ʿAmr	letter tally and numbering	636	636	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Al-Dūrī from Abū ʿAmr	letter tally and numbering	28	28	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	greatest verse frequency	Al-Dūrī from Abū ʿAmr	letter tally and numbering	4	4	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Al-Dūrī from Abū ʿAmr	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Whole text	unique single medians · folded	Al-Dūrī from Abū ʿAmr	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Al-Dūrī from Abū ʿAmr	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Baq	verse total	Al-Sūsī	verse numbering	286	285	Differs	native chapter 2
+Baq	chapter with the most verses	Al-Sūsī	chapter ranking	2	2	Matches	largest native chapter has 285 verses
+Baq	middle verse coordinates	Al-Sūsī	verse position	143	143	Matches	285 numbered verses
+Baq	equal halves after leaving out 143	Al-Sūsī	interval endpoints	142, 142	142, 142	Matches	1–142 and 144 through native end
+Baq	phrase aligned to Ḥafṣ 2:143	Al-Sūsī	spelling and numbering alignment	True	True	Matches	native verse 142 · وكذلك جعلنكم امه وسطا لتكونوا شهداا علي الناس ويكون الرسول عليكم شهيدا وما جعلنا القبله التي كنت عليها الا لنعلم من يتبع الرسول ممن ينقلب علي عقبيه وان كانت لكبيره الا علي الذين هدي الله وما كان الله ليضيع ايمنكم ان الله بالناس لروف رحيم
+Baq	equal-frequency types, raw whitespace	Al-Sūsī	tokenization and heading	143	150	Differs	left tokens 2575, right tokens 3546, matching types 150
+Baq	equal-frequency types, base letters with file heading	Al-Sūsī	tokenization and heading	143	141	Differs	left tokens 2559, right tokens 3524, matching types 141
+Baq	equal-frequency types, base letters with heading removed	Al-Sūsī	tokenization and heading	143	141	Differs	left tokens 2559, right tokens 3524, matching types 141
+Fatiha	point 1, exact printed value	Al-Sūsī	encoded input fields	19	17	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 2 digits · remainder 17
+Fatiha	point 2, exact printed value	Al-Sūsī	encoded input fields	11234567	11234567	Matches	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 8 digits · remainder 0
+Fatiha	point 3, exact printed value	Al-Sūsī	encoded input fields	627005016	345351600	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 9 digits · remainder 0
+Fatiha	point 4, exact printed value	Al-Sūsī	encoded input fields	119171211191843	117121119181825	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 15 digits · remainder 7
+Fatiha	point 5, exact printed value	Al-Sūsī	encoded input fields	176756460623081710545966	1564606230817105417884178	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 25 digits · remainder 2
+Fatiha	point 6, exact printed value	Al-Sūsī	encoded input fields	11978617581126181124119836181072436009	117581126181124119836181072181806254203	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 39 digits · remainder 11
+Fatiha	point 7, exact printed value	Al-Sūsī	encoded input fields	60094310721883619241116181258117786191	420325180618107218836192411161812581171	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 39 digits · remainder 4
+Fatiha	point 8, exact printed value	Al-Sūsī	encoded input fields	11978636136748198559222678306296413413910143	1175812911994014405922767733489551541209357	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 43 digits · remainder 16
+Fatiha	point 9, exact printed value	Al-Sūsī	encoded input fields	111978621758131261841124151983661810727436009	1117581212618311241419836518107261818067254203	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 46 digits · remainder 15
+Fatiha	point 10, exact printed value	Al-Sūsī	encoded input fields	1711926040130305130200840501302008104021713084043030520021307030401050312130200840501302008104041140302010640130410505191101205070246110120506040070105061815450113090200913040604001001040743902009130700105015070404007030105401000102001304010008006270301054063011308001301050	1711713084043030520021307030401050212130200840501302008104031140302010640130410504191101205070246110120506040070105051815450113090200913040604001001040618902009130700105015070404007030105407251000102001304010008006270301054063011308001301050	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 241 digits · remainder 12
+Fatiha	point 11, exact printed value	Al-Sūsī	alif normalization in the Allah letter census	12222225	11818184	Differs	lengths 17, 12, 11, 19, 18, 18, 25 · Abjad 581, 618, 241, 836, 1072, 1806, 4203 · 8 digits · remainder 13
+Fatiha	point 10, using the chapter number alone as prefix	Al-Sūsī	encoded prefix		2	Comparison	1 replaces the code's 17
+Fatiha	point 10, displayed equation with final length field omitted	Al-Sūsī	encoded fields		9	Comparison	chapter prefix 1 · 238 digits
+Fatiha	point 11, including alif with maddah	Al-Sūsī	alif normalization	12222225	11918184	Differs	أ, إ and آ folded · 1 alif-with-maddah forms added
+Whole text	chapter 16 word and prefix counts	Al-Sūsī	native verse enumeration	119, 118	119, 118	Matches	4, 12, 17, 14, 25, 15, 24, 8
+Whole text	eligible chapters	Al-Sūsī	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Al-Sūsī	native verse enumeration	none	none	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Al-Sūsī	native verse enumeration	none	none	Matches	direct scan of chapter and verse IDs
+Whole text	unique single medians · base	Al-Sūsī	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	base normalization · cumulative rank checked at each initial
+Whole text	even middle positions · base	Al-Sūsī	rank arithmetic	none	none	Matches	base normalization · cumulative rank checked at each initial
+Ta-site	total ṭāʾ	Al-Sūsī	letter tally and numbering	1273	1273	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ before 20:1	Al-Sūsī	letter tally and numbering	636	636	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ after the first letter of 20:1	Al-Sūsī	letter tally and numbering	636	636	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	ṭāʾ inside chapter 20	Al-Sūsī	letter tally and numbering	28	28	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	greatest verse frequency	Al-Sūsī	letter tally and numbering	4	4	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Ta-site	verses reaching that frequency aligned to Ḥafṣ	Al-Sūsī	letter tally and numbering	5:5, 5:6, 24:21, 24:26	5:5, 5:6, 24:21, 24:26	Matches	native maximum coordinates 5:6, 5:7, 24:21, 24:26
+Whole text	unique single medians · folded	Al-Sūsī	rank arithmetic	ط at 20:1:1	ط at 20:1:1	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	even middle positions · folded	Al-Sūsī	rank arithmetic	none	none	Matches	folded normalization · cumulative rank checked at each initial
+Whole text	chapter 16 word and prefix counts	Quranic Arabic Corpus	native verse enumeration	119, 119	119, 119	Matches	17, 14, 15, 25, 8, 24, 12, 4
+Whole text	eligible chapters	Quranic Arabic Corpus	native verse enumeration	48	48	Matches	direct scan of chapter and verse IDs
+Whole text	word-count and prefix-count matches	Quranic Arabic Corpus	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs
+Whole text	matches also agreeing with Abjad of title	Quranic Arabic Corpus	native verse enumeration	16	16	Matches	direct scan of chapter and verse IDs

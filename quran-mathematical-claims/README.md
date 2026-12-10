@@ -1,6 +1,6 @@
 # Quran mathematical claims verified with Python
 
-This collection has 71 numbered audits, including full-text studies of mathematical patterns and follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
+This collection has 72 numbered audits, including full-text studies of mathematical patterns and follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
 
 Each numbered folder contains a `verify.py`, a claim note with references, and computed results. Word-based audits also retain occurrence tables. In the results, **Matches** means the specified counting rule reproduced the expected value, **Differs** records a discrepancy, and **Comparison** gives a measurement without a proposed target. A computed match establishes the stated numerical observation under that rule. Any inference about intent, chance, or divine origin requires evidence beyond the match.
 
@@ -25,7 +25,7 @@ Each numbered folder contains a `verify.py`, a claim note with references, and c
 | 13 | [Disjoint letters and Qāf](13-disjoint-letters-and-qaf/README.md) | 29 initial-bearing chapters and 57 qāfs each in chapters 42 and 50. Several other letter totals differ by rule or edition. |
 | 14 | [Chapter and verse parity](14-chapter-and-verse-parity/README.md) | 57 even and 57 odd chapter-plus-verse-count sums. |
 | 15 | [Iron and Abjad](15-iron-and-abjad/README.md) | حديد = 26 and الحديد = 57 by Eastern Abjad. |
-| 16 | [Al-Baqarah midpoint](16-al-baqarah-midpoint/README.md) | The midpoint boundary lies between verses 143 and 144. The equal-frequency word count varies with tokenization. |
+| 16 | [Al-Baqarah midpoint](16-al-baqarah-midpoint/README.md) | The midpoint boundary lies between verses 143 and 144. Counting base-letter word types with the file’s opening heading gives 143. |
 | 17 | [An-Naḥl and sixteen](17-an-nahl-and-sixteen/README.md) | Several counts reproduce, including 8 words and 32 letters in 16:128. Results for other rules vary. |
 | 18 | [Al-Fātiḥah and nineteen](18-al-fatiha-and-nineteen/README.md) | Uthmani Minimal reproduces all 11 article results. The Abjad encodings and letter counts vary across editions. |
 | 19 | [Al-Kawthar and ten](19-al-kawthar-and-ten/README.md) | 10 words in both editions. The distinct-letter claims vary by rule. |
@@ -81,6 +81,7 @@ Each numbered folder contains a `verify.py`, a claim note with references, and c
 | 69 | [The longest repeated passage](69-longest-repeated-passage/README.md) | 23:5–8 and 70:29–32 are the unique four-verse repeat and share the longest base-letter match of 28 consecutive words. |
 | 70 | [Numerical Miracles of Quran source inventory](70-numerical-miracles-site-claims/README.md) | Three articles and two public website pages. An-Naḥl has 16 rukūʿ sections, and the reported Abjad verse list varies with the mapping. |
 | 71 | [Chapter multiples and letter centers](71-chapter-multiples-and-letter-centers/README.md) | An-Naḥl has the only 119-to-119 match in the Kūfan-numbered sources. Ṭāʾ is the only letter with its middle occurrence in the disjoint initials. |
+| 72 | [Publisher claim recheck and calculation trace](72-publisher-claim-recheck/README.md) | The exact preprocessing that reproduces Al-Baqarah’s 143 word types, both An-Naḥl letter totals of 3,769, and the An-Naḥl Abjad table. |
 
 ## Reproduce the audit
 

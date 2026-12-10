@@ -87,7 +87,7 @@ Each numbered folder contains a `verify.py`, a claim note with references, and c
 | 75 | [Why Al-Ḥijr and Ṣād differ by 43](75-why-hijr-and-sad-differ-by-43/README.md) | The offset is half of Ṣād’s verse count minus one in all 11 snapshots. The account’s introductory wording also aligns. |
 | 76 | [Letter and word-sequence tests for 43](76-forty-three-words-and-letters/README.md) | Written jīm counts are 43 and 36 in Al-Ḥijr and Ṣād. The two selected accounts together contain 43 written wāw letters. |
 | 77 | [The story and speakers in Al-Ḥijr and Ṣād](77-hijr-sad-story-and-speakers/README.md) | Eight standalone qāla tokens in each account across 11 Arabic snapshots. The Bengali notes compare the events and the sequence of speakers. |
-| 78 | [The same words in a different order](78-full-verse-word-permutation/README.md) | 23:83 and 27:68 are the only complete verse pair that uses every word equally often in a different order, across all 11 scans and the Corpus cross-check. |
+| 78 | [Narrative openings and endings in Ash-Shuʿarāʾ](78-ash-shuara-narrative-pattern/README.md) | Five consecutive accounts have the same verses in positions three through five and the same closing verse. The full-text scan finds one run of five for a three-verse opening. |
 
 ## Reproduce the audit
 

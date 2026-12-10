@@ -7,7 +7,7 @@ This repository contains Python audits of numerical and grammatical claims about
 | Start here | What it contains |
 |---|---|
 | [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 78 numbered audits, with a summary and links to each folder |
-| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 3,539 checks with expected values, observed values, outcomes, and report paths |
+| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 3,648 checks with expected values, observed values, outcomes, and report paths |
 | [Grammar and counting guide](quran-mathematical-claims/GRAMMAR.md) | How morphology, spelling, syntax, recitation, and counting conventions affect the results |
 | [বাংলা সারসংক্ষেপ](quran-mathematical-claims/README.bn.md) | A Bengali summary of selected findings |
 | [Original land-and-sea audit](quran-land-sea/README.md) | The original claim, counted occurrences, and source references |
@@ -17,7 +17,7 @@ This repository contains Python audits of numerical and grammatical claims about
 | [Publisher claim recheck](quran-mathematical-claims/72-publisher-claim-recheck/README.md) | Step-by-step reproduction of the Al-Baqarah word count and An-Naḥl letter and Abjad totals |
 | [Ordered verse alignments](quran-mathematical-claims/73-ordered-verse-alignments/README.md) | The seven exact and eight grammatical verse matches between Al-Ḥijr and Ṣād |
 | [হিজর ও সাদে আদম–ইবলিসের ঘটনা](quran-mathematical-claims/77-hijr-sad-story-and-speakers/README.md) | Bengali verse-by-verse comparison and a Python audit of the Arabic speech markers |
-| [Same words in a different order](quran-mathematical-claims/78-full-verse-word-permutation/README.md) | A whole-Quran search for complete verses with the same word counts and different word order |
+| [The narrative structure of Ash-Shuʿarāʾ](quran-mathematical-claims/78-ash-shuara-narrative-pattern/README.md) | A whole-Quran comparison of repeated, consecutive verse openings between recurring endings |
 
 ## Reproduce the results
 

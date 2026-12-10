@@ -27,7 +27,7 @@ Each numbered folder contains a `verify.py`, a claim note with references, and c
 | 15 | [Iron and Abjad](15-iron-and-abjad/README.md) | حديد = 26 and الحديد = 57 by Eastern Abjad. |
 | 16 | [Al-Baqarah midpoint](16-al-baqarah-midpoint/README.md) | The midpoint boundary lies between verses 143 and 144. The equal-frequency word count varies with tokenization. |
 | 17 | [An-Naḥl and sixteen](17-an-nahl-and-sixteen/README.md) | Several counts reproduce, including 8 words and 32 letters in 16:128. Results for other rules vary. |
-| 18 | [Al-Fātiḥah and nineteen](18-al-fatiha-and-nineteen/README.md) | 19 letters in 1:1 in both editions. Later verse lengths vary by edition. |
+| 18 | [Al-Fātiḥah and nineteen](18-al-fatiha-and-nineteen/README.md) | Uthmani Minimal reproduces all 11 article results. The Abjad encodings and letter counts vary across editions. |
 | 19 | [Al-Kawthar and ten](19-al-kawthar-and-ten/README.md) | 10 words in both editions. The distinct-letter claims vary by rule. |
 | 20 | [Al-Ikhlāṣ at the center](20-al-ikhlas-at-the-center/README.md) | 15 words, 47 letters, and seven words and 22 letters on each side of يلد. |
 | 21 | [Cave years, solar and lunar](21-cave-years-solar-and-lunar/README.md) | 300 mean solar years is approximately 309.21 mean lunar years. |

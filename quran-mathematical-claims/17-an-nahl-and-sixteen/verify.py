@@ -18,6 +18,7 @@ for edition in EDITIONS:
     final = verse_body(edition, 16, 128)
     prefix = [verse_body(edition, 16, v) for v in range(1, 68)]
     sixth_teens = [verse_body(edition, c, 16) for c, verses in data.items() if 16 in verses]
+    sixteenth_words = sum(len(tokens(v)) for v in sixth_teens)
     audit.measure(f"{edition}: letters before النحل in verse 68", sum(map(len, words[:position])), 16)
     audit.measure(f"{edition}: letters through the end of النحل in verse 68",
                   sum(map(len, words[:position + 1])), 16)
@@ -33,15 +34,20 @@ for edition in EDITIONS:
     audit.measure(f"{edition}: position of النحل in chapter",
                   sum(len(tokens(v)) for v in prefix) + position + 1, 68 * len(words))
     audit.measure(f"{edition}: chapters with a sixteenth numbered verse", len(sixth_teens), 85)
-    audit.measure(f"{edition}: words in all sixteenth verses",
-                  sum(len(tokens(v)) for v in sixth_teens), 884)
+    audit.measure(f"{edition}: words in all sixteenth verses", sixteenth_words, 884)
     audit.measure(f"{edition}: letters in all sixteenth verses",
                   sum(len(letters(v)) for v in sixth_teens), 3769)
     audit.measure(f"{edition}: letters through verse 68 in An-Naḥl",
                   sum(len(letters(v)) for v in prefix + [target]), 3769)
-    audit.measure(f"{edition}: Abjad value of 16:68", abjad(target), 4104)
+    verse_abjad = audit.measure(f"{edition}: Abjad value of 16:68", abjad(target), 4104)
     audit.measure(f"{edition}: total words in numbered multiples of 16 within chapter 16",
                   sum(len(tokens(verse_body(edition, 16, v))) for v in data[16] if v % 16 == 0), 119)
+    chapter_words = sum(len(tokens(verse_body(edition, 16, v))) for v in data[16])
+    audit.measure(f"{edition}: words in chapter 16 for the published sum", chapter_words, 1844)
+    total = 16 * len(sixth_teens) + sixteenth_words + 16 + chapter_words
+    audit.measure(f"{edition}: published sum compared with the Abjad value of 16:68", total, verse_abjad)
+    multiples = sum(v % 16 == 0 for c in range(1, 17) for v in data[c] if (c, v) <= (16, 128))
+    audit.measure(f"{edition}: verse numbers divisible by 16 from 1:1 through 16:128", multiples, 119)
 audit.measure("Abjad value of indefinite نحل", abjad("نحل"), 119)
 audit.measure("Abjad value of definite النحل", abjad("النحل"), 119)
 audit.save()

@@ -184,6 +184,9 @@ id	folder	rule	expected	observed	outcome	note	report
 17	17-an-nahl-and-sixteen	Uthmani: letters through verse 68 in An-Naḥl	3769	3762	Differs	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Uthmani: Abjad value of 16:68	4104	4104	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Uthmani: total words in numbered multiples of 16 within chapter 16	119	119	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
+17	17-an-nahl-and-sixteen	Uthmani: words in chapter 16 for the published sum	1844	1844	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
+17	17-an-nahl-and-sixteen	Uthmani: published sum compared with the Abjad value of 16:68	4104	4104	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
+17	17-an-nahl-and-sixteen	Uthmani: verse numbers divisible by 16 from 1:1 through 16:128	119	119	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Simple Plain: letters before النحل in verse 68	16	11	Differs	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Simple Plain: letters through the end of النحل in verse 68	16	16	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Simple Plain: total letters in 16:68	54	54	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
@@ -201,6 +204,9 @@ id	folder	rule	expected	observed	outcome	note	report
 17	17-an-nahl-and-sixteen	Simple Plain: letters through verse 68 in An-Naḥl	3769	3824	Differs	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Simple Plain: Abjad value of 16:68	4104	4104	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Simple Plain: total words in numbered multiples of 16 within chapter 16	119	119	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
+17	17-an-nahl-and-sixteen	Simple Plain: words in chapter 16 for the published sum	1844	1844	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
+17	17-an-nahl-and-sixteen	Simple Plain: published sum compared with the Abjad value of 16:68	4104	4108	Differs	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
+17	17-an-nahl-and-sixteen	Simple Plain: verse numbers divisible by 16 from 1:1 through 16:128	119	119	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Abjad value of indefinite نحل	119	88	Differs	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 17	17-an-nahl-and-sixteen	Abjad value of definite النحل	119	119	Matches	17-an-nahl-and-sixteen/README.md	17-an-nahl-and-sixteen/results.md
 18	18-al-fatiha-and-nineteen	Uthmani: numbered verses	7	7	Matches	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
@@ -219,6 +225,30 @@ id	folder	rule	expected	observed	outcome	note	report
 18	18-al-fatiha-and-nineteen	Simple Plain: verse length product	627005016	782255232	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
 18	18-al-fatiha-and-nineteen	Simple Plain: verse length product, remainder mod 19	0	0	Matches	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
 18	18-al-fatiha-and-nineteen	Simple Plain: chapter plus verse lengths, remainder mod 19	0	7	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Tanzil Uthmani 1.0.2: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	5, 6, 7, 8, 9, 10	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Tanzil Uthmani 1.0.2: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	0, 0, 0, 0, 0, 0, 16	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Uthmani: point 11 after folding alif with maddah	12222225	12222225	Matches	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Tanzil Simple Plain 1.1: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	5	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Tanzil Simple Plain 1.1: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	0, 2, 3, 5, 5, 14, 12	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Tanzil Uthmani 1.1: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	5, 6, 7, 8, 9, 10	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Tanzil Uthmani 1.1: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	0, 0, 0, 0, 0, 0, 16	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Tanzil Uthmani Minimal 1.1: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	5, 6, 7, 8, 9, 10, 11	Matches	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Tanzil Uthmani Minimal 1.1: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	0, 0, 0, 0, 0, 0, 0	Matches	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Uthmani Minimal: point 10 with prefix 1, remainder mod 19		15	Comparison	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	QPC Ḥafṣ: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	5, 6, 7, 8, 9, 10	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	QPC Ḥafṣ: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	0, 0, 0, 0, 0, 0, 16	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Ḥafṣ Nastaliq transcription: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	5	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Ḥafṣ Nastaliq transcription: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	0, 8, 8, 13, 17, 18, 3	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Warsh: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	none	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Warsh: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	2, 11, 4, 16, 15, 12, 13	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Qālūn: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	none	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Qālūn: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	2, 11, 4, 16, 15, 12, 13	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Shuʿbah: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	5, 6, 7, 8, 9, 10	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Shuʿbah: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	0, 0, 0, 0, 0, 0, 16	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Al-Dūrī from Abū ʿAmr: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	none	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Al-Dūrī from Abū ʿAmr: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	2, 11, 4, 16, 15, 12, 13	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Al-Sūsī: points 5–11 reproducing the printed integer	5, 6, 7, 8, 9, 10, 11	none	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
+18	18-al-fatiha-and-nineteen	Al-Sūsī: remainders mod 19 for points 5–11 in article order	0, 0, 0, 0, 0, 0, 0	2, 11, 4, 16, 15, 12, 13	Differs	18-al-fatiha-and-nineteen/README.md	18-al-fatiha-and-nineteen/results.md
 19	19-al-kawthar-and-ten	Uthmani: total words in chapter 108	10	10	Matches	19-al-kawthar-and-ten/README.md	19-al-kawthar-and-ten/results.md
 19	19-al-kawthar-and-ten	Uthmani: endings of three verses	ر, ر, ر	ر, ر, ر	Matches	19-al-kawthar-and-ten/README.md	19-al-kawthar-and-ten/results.md
 19	19-al-kawthar-and-ten	Uthmani: starting position of نحر in 108:2	10	10	Matches	19-al-kawthar-and-ten/README.md	19-al-kawthar-and-ten/results.md

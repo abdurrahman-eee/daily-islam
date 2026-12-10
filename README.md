@@ -6,8 +6,8 @@ This repository contains Python audits of numerical and grammatical claims about
 
 | Start here | What it contains |
 |---|---|
-| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 78 numbered audits, with a summary and links to each folder |
-| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 3,648 checks with expected values, observed values, outcomes, and report paths |
+| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 79 numbered audits, with a summary and links to each folder |
+| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 3,711 checks with expected values, observed values, outcomes, and report paths |
 | [Grammar and counting guide](quran-mathematical-claims/GRAMMAR.md) | How morphology, spelling, syntax, recitation, and counting conventions affect the results |
 | [বাংলা সারসংক্ষেপ](quran-mathematical-claims/README.bn.md) | A Bengali summary of selected findings |
 | [Original land-and-sea audit](quran-land-sea/README.md) | The original claim, counted occurrences, and source references |
@@ -18,6 +18,7 @@ This repository contains Python audits of numerical and grammatical claims about
 | [Ordered verse alignments](quran-mathematical-claims/73-ordered-verse-alignments/README.md) | The seven exact and eight grammatical verse matches between Al-Ḥijr and Ṣād |
 | [হিজর ও সাদে আদম–ইবলিসের ঘটনা](quran-mathematical-claims/77-hijr-sad-story-and-speakers/README.md) | Bengali verse-by-verse comparison and a Python audit of the Arabic speech markers |
 | [The narrative structure of Ash-Shuʿarāʾ](quran-mathematical-claims/78-ash-shuara-narrative-pattern/README.md) | A whole-Quran comparison of repeated, consecutive verse openings between recurring endings |
+| [Four question pairs in Al-Wāqiʿah](quran-mathematical-claims/79-al-waqiah-four-questions/README.md) | A whole-Quran search for the question frame and a check of the four matching verb and participle roots |
 
 ## Reproduce the results
 

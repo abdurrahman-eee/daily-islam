@@ -1,0 +1,927 @@
+snapshot	scope	words_per_sequence	sequence	hijr_occurrences	sad_occurrences	shared_occurrences
+Tanzil Uthmani 1.0.2	exact alignment span	2	أجمعون إلآ	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	أجمعين إلا	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	إلآ إبليس	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	إلا عبادك	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	إلى يوم	3	3	3
+Tanzil Uthmani 1.0.2	exact alignment span	2	الدين قال	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	المعلوم قال	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	الملئكة كلهم	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	المنظرين إلى	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	الوقت المعلوم	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	رب فأنظرنى	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	رجيم وإن	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	روحى فقعوا	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	سجدين فسجد	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	سويته ونفخت	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	عبادك منهم	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	فأنظرنى إلى	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	فإذا سويته	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	فإنك رجيم	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	فإنك من	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	فاخرج منها	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	فسجد الملئكة	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	فقعوا له	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	فيه من	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	قال رب	2	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	قال فإنك	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	قال فاخرج	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	قال يإبليس	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	كلهم أجمعون	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	له سجدين	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	من المنظرين	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	من روحى	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	منها فإنك	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	منهم المخلصين	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	وإن عليك	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	ونفخت فيه	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	يإبليس ما	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	يبعثون قال	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	يوم الدين	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	يوم الوقت	1	1	1
+Tanzil Uthmani 1.0.2	exact alignment span	2	يوم يبعثون	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	أجمعون إلآ إبليس	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	إنى خلق بشرا	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	الدين قال رب	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	خلق بشرا من	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	رب فأنظرنى إلى	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	ربك للملئكة إنى	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	روحى فقعوا له	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	فأنظرنى إلى يوم	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	فيه من روحى	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	قال رب فأنظرنى	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	قال فإنك من	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	قال يإبليس ما	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	كلهم أجمعون إلآ	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	للملئكة إنى خلق	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	من روحى فقعوا	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	يوم الدين قال	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	أجمعون إلا	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	أجمعين إلا	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	إبليس ما	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	إلا إبليس	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	إلا عبادك	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	إلى يوم	3	3	3
+Tanzil Simple Plain 1.1	exact alignment span	2	الدين قال	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	المعلوم قال	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	الملائكة كلهم	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	المنظرين إلى	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	الوقت المعلوم	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	رب فأنظرني	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	رجيم وإن	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	روحي فقعوا	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	ساجدين فسجد	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	سويته ونفخت	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	عبادك منهم	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	فأنظرني إلى	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	فإذا سويته	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	فإنك رجيم	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	فإنك من	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	فاخرج منها	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	فسجد الملائكة	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	فقعوا له	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	فيه من	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	قال رب	2	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	قال فإنك	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	قال فاخرج	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	قال يا	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	كلهم أجمعون	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	له ساجدين	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	من المنظرين	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	من روحي	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	منها فإنك	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	منهم المخلصين	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	وإن عليك	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	ونفخت فيه	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	يا إبليس	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	يبعثون قال	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	يوم الدين	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	يوم الوقت	1	1	1
+Tanzil Simple Plain 1.1	exact alignment span	2	يوم يبعثون	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	أجمعون إلا إبليس	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	إني خالق بشرا	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	الدين قال رب	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	الملائكة كلهم أجمعون	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	خالق بشرا من	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	رب فأنظرني إلى	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	ربك للملائكة إني	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	روحي فقعوا له	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	ساجدين فسجد الملائكة	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	فأنظرني إلى يوم	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	فسجد الملائكة كلهم	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	فقعوا له ساجدين	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	فيه من روحي	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	قال رب فأنظرني	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	قال ربك للملائكة	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	قال فإنك من	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	قال يا إبليس	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	كلهم أجمعون إلا	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	للملائكة إني خالق	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	له ساجدين فسجد	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	من روحي فقعوا	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	يا إبليس ما	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	يوم الدين قال	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Tanzil Simple Plain 1.1	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	أجمعون إلآ	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	أجمعين إلا	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	إلآ إبليس	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	إلا عبادك	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	إلى يوم	3	3	3
+Tanzil Uthmani 1.1	exact alignment span	2	الدين قال	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	المعلوم قال	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	الملئكة كلهم	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	المنظرين إلى	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	الوقت المعلوم	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	رب فأنظرنى	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	رجيم وإن	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	روحى فقعوا	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	سجدين فسجد	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	سويته ونفخت	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	عبادك منهم	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	فأنظرنى إلى	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	فإذا سويته	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	فإنك رجيم	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	فإنك من	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	فاخرج منها	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	فسجد الملئكة	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	فقعوا له	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	فيه من	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	قال رب	2	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	قال فإنك	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	قال فاخرج	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	قال يإبليس	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	كلهم أجمعون	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	له سجدين	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	من المنظرين	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	من روحى	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	منها فإنك	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	منهم المخلصين	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	وإن عليك	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	ونفخت فيه	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	يإبليس ما	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	يبعثون قال	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	يوم الدين	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	يوم الوقت	1	1	1
+Tanzil Uthmani 1.1	exact alignment span	2	يوم يبعثون	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	أجمعون إلآ إبليس	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	إنى خلق بشرا	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	الدين قال رب	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	خلق بشرا من	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	رب فأنظرنى إلى	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	ربك للملئكة إنى	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	روحى فقعوا له	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	فأنظرنى إلى يوم	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	فيه من روحى	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	قال رب فأنظرنى	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	قال فإنك من	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	قال يإبليس ما	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	كلهم أجمعون إلآ	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	للملئكة إنى خلق	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	من روحى فقعوا	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	يوم الدين قال	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Tanzil Uthmani 1.1	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	أجمعون إلا	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	أجمعين إلا	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	إلا إبليس	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	إلا عبادك	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	إلى يوم	3	3	3
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	الدين قال	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	المعلوم قال	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	الملئكة كلهم	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	المنظرين إلى	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	الوقت المعلوم	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	رب فأنظرنى	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	رجيم وإن	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	روحى فقعوا	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	سجدين فسجد	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	سويته ونفخت	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	عبادك منهم	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	فأنظرنى إلى	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	فإذا سويته	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	فإنك رجيم	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	فإنك من	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	فاخرج منها	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	فسجد الملئكة	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	فقعوا له	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	فيه من	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	قال رب	2	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	قال فإنك	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	قال فاخرج	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	قال يإبليس	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	كلهم أجمعون	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	له سجدين	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	من المنظرين	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	من روحى	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	منها فإنك	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	منهم المخلصين	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	وإن عليك	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	ونفخت فيه	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	يإبليس ما	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	يبعثون قال	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	يوم الدين	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	يوم الوقت	1	1	1
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	يوم يبعثون	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	أجمعون إلا إبليس	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	إنى خلق بشرا	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	الدين قال رب	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	خلق بشرا من	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	رب فأنظرنى إلى	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	ربك للملئكة إنى	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	روحى فقعوا له	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	فأنظرنى إلى يوم	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	فيه من روحى	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	قال رب فأنظرنى	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	قال فإنك من	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	قال يإبليس ما	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	كلهم أجمعون إلا	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	للملئكة إنى خلق	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	من روحى فقعوا	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	يوم الدين قال	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+QPC Ḥafṣ	exact alignment span	2	أجمعون إلآ	1	1	1
+QPC Ḥafṣ	exact alignment span	2	أجمعين إلا	1	1	1
+QPC Ḥafṣ	exact alignment span	2	إلآ إبليس	1	1	1
+QPC Ḥafṣ	exact alignment span	2	إلا عبادك	1	1	1
+QPC Ḥafṣ	exact alignment span	2	إلى يوم	3	3	3
+QPC Ḥafṣ	exact alignment span	2	الدين قال	1	1	1
+QPC Ḥafṣ	exact alignment span	2	المعلوم قال	1	1	1
+QPC Ḥafṣ	exact alignment span	2	الملئكة كلهم	1	1	1
+QPC Ḥafṣ	exact alignment span	2	المنظرين إلى	1	1	1
+QPC Ḥafṣ	exact alignment span	2	الوقت المعلوم	1	1	1
+QPC Ḥafṣ	exact alignment span	2	رب فأنظرني	1	1	1
+QPC Ḥafṣ	exact alignment span	2	رجيم وإن	1	1	1
+QPC Ḥafṣ	exact alignment span	2	روحي فقعوا	1	1	1
+QPC Ḥafṣ	exact alignment span	2	سجدين فسجد	1	1	1
+QPC Ḥafṣ	exact alignment span	2	سويته ونفخت	1	1	1
+QPC Ḥafṣ	exact alignment span	2	عبادك منهم	1	1	1
+QPC Ḥafṣ	exact alignment span	2	فأنظرني إلى	1	1	1
+QPC Ḥafṣ	exact alignment span	2	فإذا سويته	1	1	1
+QPC Ḥafṣ	exact alignment span	2	فإنك رجيم	1	1	1
+QPC Ḥafṣ	exact alignment span	2	فإنك من	1	1	1
+QPC Ḥafṣ	exact alignment span	2	فاخرج منها	1	1	1
+QPC Ḥafṣ	exact alignment span	2	فسجد الملئكة	1	1	1
+QPC Ḥafṣ	exact alignment span	2	فقعوا له	1	1	1
+QPC Ḥafṣ	exact alignment span	2	فيه من	1	1	1
+QPC Ḥafṣ	exact alignment span	2	قال رب	2	1	1
+QPC Ḥafṣ	exact alignment span	2	قال فإنك	1	1	1
+QPC Ḥafṣ	exact alignment span	2	قال فاخرج	1	1	1
+QPC Ḥafṣ	exact alignment span	2	قال يإبليس	1	1	1
+QPC Ḥafṣ	exact alignment span	2	كلهم أجمعون	1	1	1
+QPC Ḥafṣ	exact alignment span	2	له سجدين	1	1	1
+QPC Ḥafṣ	exact alignment span	2	من المنظرين	1	1	1
+QPC Ḥafṣ	exact alignment span	2	من روحي	1	1	1
+QPC Ḥafṣ	exact alignment span	2	منها فإنك	1	1	1
+QPC Ḥafṣ	exact alignment span	2	منهم المخلصين	1	1	1
+QPC Ḥafṣ	exact alignment span	2	وإن عليك	1	1	1
+QPC Ḥafṣ	exact alignment span	2	ونفخت فيه	1	1	1
+QPC Ḥafṣ	exact alignment span	2	يإبليس ما	1	1	1
+QPC Ḥafṣ	exact alignment span	2	يبعثون قال	1	1	1
+QPC Ḥafṣ	exact alignment span	2	يوم الدين	1	1	1
+QPC Ḥafṣ	exact alignment span	2	يوم الوقت	1	1	1
+QPC Ḥafṣ	exact alignment span	2	يوم يبعثون	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	أجمعون إلآ إبليس	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	إلى يوم الدين	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	إني خلق بشرا	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	الدين قال رب	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	خلق بشرا من	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	رب فأنظرني إلى	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	ربك للملئكة إني	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	روحي فقعوا له	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	فأنظرني إلى يوم	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	فيه من روحي	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	قال رب فأنظرني	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	قال فإنك من	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	قال فاخرج منها	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	قال يإبليس ما	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	كلهم أجمعون إلآ	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	للملئكة إني خلق	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	له سجدين فسجد	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	من المنظرين إلى	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	من روحي فقعوا	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	ونفخت فيه من	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	يوم الدين قال	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+QPC Ḥafṣ	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	اجمعون الا	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	اجمعين الا	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	الا ابليس	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	الا عبادك	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	الدين قال	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	المعلوم قال	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	الملئكة كلهم	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	المنظرين الي	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	الوقت المعلوم	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	الي يوم	3	3	3
+Ḥafṣ Nastaliq transcription	exact alignment span	2	رب فانظرني	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	رجيم وان	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	روحي فقعوا	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	سجدين فسجد	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	سويته ونفخت	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	عبادك منهم	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	فاخرج منها	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	فاذا سويته	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	فانظرني الي	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	فانك رجيم	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	فانك من	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	فسجد الملئكة	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	فقعوا له	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	فيه من	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	قال رب	2	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	قال فاخرج	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	قال فانك	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	قال يابليس	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	كلهم اجمعون	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	له سجدين	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	من المنظرين	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	من روحي	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	منها فانك	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	منهم المخلصين	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	وان عليك	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	ونفخت فيه	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	يابليس ما	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	يبعثون قال	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	يوم الدين	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	يوم الوقت	1	1	1
+Ḥafṣ Nastaliq transcription	exact alignment span	2	يوم يبعثون	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	اجمعون الا ابليس	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	اجمعين الا عبادك	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	الا عبادك منهم	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	الدين قال رب	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	الملئكة كلهم اجمعون	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	المنظرين الي يوم	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	الي يوم الدين	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	الي يوم الوقت	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	الي يوم يبعثون	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	اني خالق بشرا	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	خالق بشرا من	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	رب فانظرني الي	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	ربك للملئكة اني	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	رجيم وان عليك	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	روحي فقعوا له	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	فاخرج منها فانك	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	فاذا سويته ونفخت	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	فانظرني الي يوم	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	فانك رجيم وان	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	فانك من المنظرين	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	فيه من روحي	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	قال رب فانظرني	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	قال فانك من	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	قال يابليس ما	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	كلهم اجمعون الا	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	للملئكة اني خالق	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	من المنظرين الي	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	من روحي فقعوا	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	منها فانك رجيم	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	يبعثون قال فانك	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	يوم الدين قال	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Warsh	exact alignment span	2	أجمعون إلآ	1	1	1
+Warsh	exact alignment span	2	أجمعين إلا	1	1	1
+Warsh	exact alignment span	2	إلآ إبليس	1	1	1
+Warsh	exact alignment span	2	إلا عبادك	1	1	1
+Warsh	exact alignment span	2	إلى يوم	3	3	3
+Warsh	exact alignment span	2	الدين قال	1	1	1
+Warsh	exact alignment span	2	المعلوم قال	1	1	1
+Warsh	exact alignment span	2	الملئكة كلهم	1	1	1
+Warsh	exact alignment span	2	المنظرين إلى	1	1	1
+Warsh	exact alignment span	2	الوقت المعلوم	1	1	1
+Warsh	exact alignment span	2	رب فأنظرنے	1	1	1
+Warsh	exact alignment span	2	رجيم وإن	1	1	1
+Warsh	exact alignment span	2	روحے فقعوا	1	1	1
+Warsh	exact alignment span	2	سجدين فسجد	1	1	1
+Warsh	exact alignment span	2	سويته ونفخت	1	1	1
+Warsh	exact alignment span	2	عبادك منهم	1	1	1
+Warsh	exact alignment span	2	فأنظرنے إلى	1	1	1
+Warsh	exact alignment span	2	فإذا سويته	1	1	1
+Warsh	exact alignment span	2	فإنك رجيم	1	1	1
+Warsh	exact alignment span	2	فإنك من	1	1	1
+Warsh	exact alignment span	2	فاخرج منها	1	1	1
+Warsh	exact alignment span	2	فسجد الملئكة	1	1	1
+Warsh	exact alignment span	2	فقعوا له	1	1	1
+Warsh	exact alignment span	2	فيه من	1	1	1
+Warsh	exact alignment span	2	قال رب	2	1	1
+Warsh	exact alignment span	2	قال فإنك	1	1	1
+Warsh	exact alignment span	2	قال فاخرج	1	1	1
+Warsh	exact alignment span	2	قال يإبليس	1	1	1
+Warsh	exact alignment span	2	كلهم أجمعون	1	1	1
+Warsh	exact alignment span	2	له سجدين	1	1	1
+Warsh	exact alignment span	2	من المنظرين	1	1	1
+Warsh	exact alignment span	2	من روحے	1	1	1
+Warsh	exact alignment span	2	منها فإنك	1	1	1
+Warsh	exact alignment span	2	منهم المخلصين	1	1	1
+Warsh	exact alignment span	2	وإن عليك	1	1	1
+Warsh	exact alignment span	2	ونفخت فيه	1	1	1
+Warsh	exact alignment span	2	يإبليس ما	1	1	1
+Warsh	exact alignment span	2	يبعثون قال	1	1	1
+Warsh	exact alignment span	2	يوم الدين	1	1	1
+Warsh	exact alignment span	2	يوم الوقت	1	1	1
+Warsh	exact alignment span	2	يوم يبعثون	1	1	1
+Warsh	announcement through last exact match	3	أجمعون إلآ إبليس	1	1	1
+Warsh	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Warsh	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Warsh	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Warsh	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Warsh	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Warsh	announcement through last exact match	3	إنے خلق بشرا	1	1	1
+Warsh	announcement through last exact match	3	الدين قال رب	1	1	1
+Warsh	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+Warsh	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Warsh	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Warsh	announcement through last exact match	3	خلق بشرا من	1	1	1
+Warsh	announcement through last exact match	3	رب فأنظرنے إلى	1	1	1
+Warsh	announcement through last exact match	3	ربك للملئكة إنے	1	1	1
+Warsh	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Warsh	announcement through last exact match	3	روحے فقعوا له	1	1	1
+Warsh	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Warsh	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Warsh	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Warsh	announcement through last exact match	3	فأنظرنے إلى يوم	1	1	1
+Warsh	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Warsh	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Warsh	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Warsh	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Warsh	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Warsh	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Warsh	announcement through last exact match	3	فيه من روحے	1	1	1
+Warsh	announcement through last exact match	3	قال رب فأنظرنے	1	1	1
+Warsh	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Warsh	announcement through last exact match	3	قال فإنك من	1	1	1
+Warsh	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Warsh	announcement through last exact match	3	قال يإبليس ما	1	1	1
+Warsh	announcement through last exact match	3	كلهم أجمعون إلآ	1	1	1
+Warsh	announcement through last exact match	3	للملئكة إنے خلق	1	1	1
+Warsh	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Warsh	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Warsh	announcement through last exact match	3	من روحے فقعوا	1	1	1
+Warsh	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Warsh	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Warsh	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Warsh	announcement through last exact match	3	يوم الدين قال	1	1	1
+Warsh	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Warsh	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Qālūn	exact alignment span	2	أجمعون إلا	1	1	1
+Qālūn	exact alignment span	2	أجمعين إلا	1	1	1
+Qālūn	exact alignment span	2	إلا إبليس	1	1	1
+Qālūn	exact alignment span	2	إلا عبادك	1	1	1
+Qālūn	exact alignment span	2	إلى يوم	3	3	3
+Qālūn	exact alignment span	2	الدين قال	1	1	1
+Qālūn	exact alignment span	2	المعلوم قال	1	1	1
+Qālūn	exact alignment span	2	الملئكة كلهم	1	1	1
+Qālūn	exact alignment span	2	المنظرين إلى	1	1	1
+Qālūn	exact alignment span	2	الوقت المعلوم	1	1	1
+Qālūn	exact alignment span	2	رب فأنظرنے	1	1	1
+Qālūn	exact alignment span	2	رجيم وإن	1	1	1
+Qālūn	exact alignment span	2	روحے فقعوا	1	1	1
+Qālūn	exact alignment span	2	سجدين فسجد	1	1	1
+Qālūn	exact alignment span	2	سويته ونفخت	1	1	1
+Qālūn	exact alignment span	2	عبادك منهم	1	1	1
+Qālūn	exact alignment span	2	فأنظرنے إلى	1	1	1
+Qālūn	exact alignment span	2	فإذا سويته	1	1	1
+Qālūn	exact alignment span	2	فإنك رجيم	1	1	1
+Qālūn	exact alignment span	2	فإنك من	1	1	1
+Qālūn	exact alignment span	2	فاخرج منها	1	1	1
+Qālūn	exact alignment span	2	فسجد الملئكة	1	1	1
+Qālūn	exact alignment span	2	فقعوا له	1	1	1
+Qālūn	exact alignment span	2	فيه من	1	1	1
+Qālūn	exact alignment span	2	قال رب	2	1	1
+Qālūn	exact alignment span	2	قال فإنك	1	1	1
+Qālūn	exact alignment span	2	قال فاخرج	1	1	1
+Qālūn	exact alignment span	2	قال يإبليس	1	1	1
+Qālūn	exact alignment span	2	كلهم أجمعون	1	1	1
+Qālūn	exact alignment span	2	له سجدين	1	1	1
+Qālūn	exact alignment span	2	من المنظرين	1	1	1
+Qālūn	exact alignment span	2	من روحے	1	1	1
+Qālūn	exact alignment span	2	منها فإنك	1	1	1
+Qālūn	exact alignment span	2	منهم المخلصين	1	1	1
+Qālūn	exact alignment span	2	وإن عليك	1	1	1
+Qālūn	exact alignment span	2	ونفخت فيه	1	1	1
+Qālūn	exact alignment span	2	يإبليس ما	1	1	1
+Qālūn	exact alignment span	2	يبعثون قال	1	1	1
+Qālūn	exact alignment span	2	يوم الدين	1	1	1
+Qālūn	exact alignment span	2	يوم الوقت	1	1	1
+Qālūn	exact alignment span	2	يوم يبعثون	1	1	1
+Qālūn	announcement through last exact match	3	أجمعون إلا إبليس	1	1	1
+Qālūn	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Qālūn	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Qālūn	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Qālūn	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Qālūn	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Qālūn	announcement through last exact match	3	إنے خلق بشرا	1	1	1
+Qālūn	announcement through last exact match	3	الدين قال رب	1	1	1
+Qālūn	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+Qālūn	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Qālūn	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Qālūn	announcement through last exact match	3	خلق بشرا من	1	1	1
+Qālūn	announcement through last exact match	3	رب فأنظرنے إلى	1	1	1
+Qālūn	announcement through last exact match	3	ربك للملئكة إنے	1	1	1
+Qālūn	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Qālūn	announcement through last exact match	3	روحے فقعوا له	1	1	1
+Qālūn	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Qālūn	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Qālūn	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Qālūn	announcement through last exact match	3	فأنظرنے إلى يوم	1	1	1
+Qālūn	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Qālūn	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Qālūn	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Qālūn	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Qālūn	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Qālūn	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Qālūn	announcement through last exact match	3	فيه من روحے	1	1	1
+Qālūn	announcement through last exact match	3	قال رب فأنظرنے	1	1	1
+Qālūn	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Qālūn	announcement through last exact match	3	قال فإنك من	1	1	1
+Qālūn	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Qālūn	announcement through last exact match	3	قال يإبليس ما	1	1	1
+Qālūn	announcement through last exact match	3	كلهم أجمعون إلا	1	1	1
+Qālūn	announcement through last exact match	3	للملئكة إنے خلق	1	1	1
+Qālūn	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Qālūn	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Qālūn	announcement through last exact match	3	من روحے فقعوا	1	1	1
+Qālūn	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Qālūn	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Qālūn	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Qālūn	announcement through last exact match	3	يوم الدين قال	1	1	1
+Qālūn	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Qālūn	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Shuʿbah	exact alignment span	2	أجمعون إلآ	1	1	1
+Shuʿbah	exact alignment span	2	أجمعين إلا	1	1	1
+Shuʿbah	exact alignment span	2	إلآ إبليس	1	1	1
+Shuʿbah	exact alignment span	2	إلا عبادك	1	1	1
+Shuʿbah	exact alignment span	2	إلى يوم	3	3	3
+Shuʿbah	exact alignment span	2	الدين قال	1	1	1
+Shuʿbah	exact alignment span	2	المعلوم قال	1	1	1
+Shuʿbah	exact alignment span	2	الملئكة كلهم	1	1	1
+Shuʿbah	exact alignment span	2	المنظرين إلى	1	1	1
+Shuʿbah	exact alignment span	2	الوقت المعلوم	1	1	1
+Shuʿbah	exact alignment span	2	رب فأنظرني	1	1	1
+Shuʿbah	exact alignment span	2	رجيم وإن	1	1	1
+Shuʿbah	exact alignment span	2	روحي فقعوا	1	1	1
+Shuʿbah	exact alignment span	2	سجدين فسجد	1	1	1
+Shuʿbah	exact alignment span	2	سويته ونفخت	1	1	1
+Shuʿbah	exact alignment span	2	عبادك منهم	1	1	1
+Shuʿbah	exact alignment span	2	فأنظرني إلى	1	1	1
+Shuʿbah	exact alignment span	2	فإذا سويته	1	1	1
+Shuʿbah	exact alignment span	2	فإنك رجيم	1	1	1
+Shuʿbah	exact alignment span	2	فإنك من	1	1	1
+Shuʿbah	exact alignment span	2	فاخرج منها	1	1	1
+Shuʿbah	exact alignment span	2	فسجد الملئكة	1	1	1
+Shuʿbah	exact alignment span	2	فقعوا له	1	1	1
+Shuʿbah	exact alignment span	2	فيه من	1	1	1
+Shuʿbah	exact alignment span	2	قال رب	2	1	1
+Shuʿbah	exact alignment span	2	قال فإنك	1	1	1
+Shuʿbah	exact alignment span	2	قال فاخرج	1	1	1
+Shuʿbah	exact alignment span	2	قال يإبليس	1	1	1
+Shuʿbah	exact alignment span	2	كلهم أجمعون	1	1	1
+Shuʿbah	exact alignment span	2	له سجدين	1	1	1
+Shuʿbah	exact alignment span	2	من المنظرين	1	1	1
+Shuʿbah	exact alignment span	2	من روحي	1	1	1
+Shuʿbah	exact alignment span	2	منها فإنك	1	1	1
+Shuʿbah	exact alignment span	2	منهم المخلصين	1	1	1
+Shuʿbah	exact alignment span	2	وإن عليك	1	1	1
+Shuʿbah	exact alignment span	2	ونفخت فيه	1	1	1
+Shuʿbah	exact alignment span	2	يإبليس ما	1	1	1
+Shuʿbah	exact alignment span	2	يبعثون قال	1	1	1
+Shuʿbah	exact alignment span	2	يوم الدين	1	1	1
+Shuʿbah	exact alignment span	2	يوم الوقت	1	1	1
+Shuʿbah	exact alignment span	2	يوم يبعثون	1	1	1
+Shuʿbah	announcement through last exact match	3	أجمعون إلآ إبليس	1	1	1
+Shuʿbah	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Shuʿbah	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Shuʿbah	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Shuʿbah	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Shuʿbah	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Shuʿbah	announcement through last exact match	3	إني خلق بشرا	1	1	1
+Shuʿbah	announcement through last exact match	3	الدين قال رب	1	1	1
+Shuʿbah	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+Shuʿbah	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Shuʿbah	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Shuʿbah	announcement through last exact match	3	خلق بشرا من	1	1	1
+Shuʿbah	announcement through last exact match	3	رب فأنظرني إلى	1	1	1
+Shuʿbah	announcement through last exact match	3	ربك للملئكة إني	1	1	1
+Shuʿbah	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Shuʿbah	announcement through last exact match	3	روحي فقعوا له	1	1	1
+Shuʿbah	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Shuʿbah	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Shuʿbah	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Shuʿbah	announcement through last exact match	3	فأنظرني إلى يوم	1	1	1
+Shuʿbah	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Shuʿbah	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Shuʿbah	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Shuʿbah	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Shuʿbah	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Shuʿbah	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Shuʿbah	announcement through last exact match	3	فيه من روحي	1	1	1
+Shuʿbah	announcement through last exact match	3	قال رب فأنظرني	1	1	1
+Shuʿbah	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Shuʿbah	announcement through last exact match	3	قال فإنك من	1	1	1
+Shuʿbah	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Shuʿbah	announcement through last exact match	3	قال يإبليس ما	1	1	1
+Shuʿbah	announcement through last exact match	3	كلهم أجمعون إلآ	1	1	1
+Shuʿbah	announcement through last exact match	3	للملئكة إني خلق	1	1	1
+Shuʿbah	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Shuʿbah	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Shuʿbah	announcement through last exact match	3	من روحي فقعوا	1	1	1
+Shuʿbah	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Shuʿbah	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Shuʿbah	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Shuʿbah	announcement through last exact match	3	يوم الدين قال	1	1	1
+Shuʿbah	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Shuʿbah	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	أجمعون إلآ	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	أجمعين إلا	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	إلآ إبليس	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	إلا عبادك	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	إلى يوم	3	3	3
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	الدين قال	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	المعلوم قال	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	الملئكة كلهم	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	المنظرين إلى	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	الوقت المعلوم	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	رب فأنظرني	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	رجيم وإن	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	روحي فقعوا	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	سجدين فسجد	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	سويته ونفخت	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	عبادك منهم	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	فأنظرني إلى	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	فإذا سويته	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	فإنك رجيم	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	فإنك من	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	فاخرج منها	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	فسجد الملئكة	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	فقعوا له	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	فيه من	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	قال رب	2	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	قال فإنك	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	قال فاخرج	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	قال يإبليس	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	كلهم أجمعون	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	له سجدين	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	من المنظرين	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	من روحي	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	منها فإنك	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	منهم المخلصين	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	وإن عليك	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	ونفخت فيه	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	يإبليس ما	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	يبعثون قال	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	يوم الدين	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	يوم الوقت	1	1	1
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	يوم يبعثون	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	أجمعون إلآ إبليس	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	إني خلق بشرا	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	الدين قال رب	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	خلق بشرا من	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	رب فأنظرني إلى	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	ربك للملئكة إني	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	روحي فقعوا له	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	فأنظرني إلى يوم	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	فيه من روحي	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	قال رب فأنظرني	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	قال فإنك من	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	قال يإبليس ما	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	كلهم أجمعون إلآ	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	للملئكة إني خلق	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	من روحي فقعوا	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	يوم الدين قال	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	يوم يبعثون قال	1	1	1
+Al-Sūsī	exact alignment span	2	أجمعون إلا	1	1	1
+Al-Sūsī	exact alignment span	2	أجمعين إلا	1	1	1
+Al-Sūsī	exact alignment span	2	إلا إبليس	1	1	1
+Al-Sūsī	exact alignment span	2	إلا عبادك	1	1	1
+Al-Sūsī	exact alignment span	2	إلى يوم	3	3	3
+Al-Sūsī	exact alignment span	2	الدين قال	1	1	1
+Al-Sūsī	exact alignment span	2	المعلوم قال	1	1	1
+Al-Sūsī	exact alignment span	2	الملئكة كلهم	1	1	1
+Al-Sūsī	exact alignment span	2	المنظرين إلى	1	1	1
+Al-Sūsī	exact alignment span	2	الوقت المعلوم	1	1	1
+Al-Sūsī	exact alignment span	2	رب فأنظرني	1	1	1
+Al-Sūsī	exact alignment span	2	رجيم وإن	1	1	1
+Al-Sūsī	exact alignment span	2	روحي فقعوا	1	1	1
+Al-Sūsī	exact alignment span	2	سجدين فسجد	1	1	1
+Al-Sūsī	exact alignment span	2	سويته ونفخت	1	1	1
+Al-Sūsī	exact alignment span	2	عبادك منهم	1	1	1
+Al-Sūsī	exact alignment span	2	فأنظرني إلى	1	1	1
+Al-Sūsī	exact alignment span	2	فإذا سويته	1	1	1
+Al-Sūsī	exact alignment span	2	فإنك رجيم	1	1	1
+Al-Sūsī	exact alignment span	2	فإنك من	1	1	1
+Al-Sūsī	exact alignment span	2	فاخرج منها	1	1	1
+Al-Sūsī	exact alignment span	2	فسجد الملئكة	1	1	1
+Al-Sūsī	exact alignment span	2	فقعوا له	1	1	1
+Al-Sūsī	exact alignment span	2	فيه من	1	1	1
+Al-Sūsī	exact alignment span	2	قال رب	2	1	1
+Al-Sūsī	exact alignment span	2	قال فإنك	1	1	1
+Al-Sūsī	exact alignment span	2	قال فاخرج	1	1	1
+Al-Sūsī	exact alignment span	2	قال يإبليس	1	1	1
+Al-Sūsī	exact alignment span	2	كلهم أجمعون	1	1	1
+Al-Sūsī	exact alignment span	2	له سجدين	1	1	1
+Al-Sūsī	exact alignment span	2	من المنظرين	1	1	1
+Al-Sūsī	exact alignment span	2	من روحي	1	1	1
+Al-Sūsī	exact alignment span	2	منها فإنك	1	1	1
+Al-Sūsī	exact alignment span	2	منهم المخلصين	1	1	1
+Al-Sūsī	exact alignment span	2	وإن عليك	1	1	1
+Al-Sūsī	exact alignment span	2	ونفخت فيه	1	1	1
+Al-Sūsī	exact alignment span	2	يإبليس ما	1	1	1
+Al-Sūsī	exact alignment span	2	يبعثون قال	1	1	1
+Al-Sūsī	exact alignment span	2	يوم الدين	1	1	1
+Al-Sūsī	exact alignment span	2	يوم الوقت	1	1	1
+Al-Sūsī	exact alignment span	2	يوم يبعثون	1	1	1
+Al-Sūsī	announcement through last exact match	3	أجمعون إلا إبليس	1	1	1
+Al-Sūsī	announcement through last exact match	3	أجمعين إلا عبادك	1	1	1
+Al-Sūsī	announcement through last exact match	3	إلا عبادك منهم	1	1	1
+Al-Sūsī	announcement through last exact match	3	إلى يوم الدين	1	1	1
+Al-Sūsī	announcement through last exact match	3	إلى يوم الوقت	1	1	1
+Al-Sūsī	announcement through last exact match	3	إلى يوم يبعثون	1	1	1
+Al-Sūsī	announcement through last exact match	3	إني خلق بشرا	1	1	1
+Al-Sūsī	announcement through last exact match	3	الدين قال رب	1	1	1
+Al-Sūsī	announcement through last exact match	3	الملئكة كلهم أجمعون	1	1	1
+Al-Sūsī	announcement through last exact match	3	المنظرين إلى يوم	1	1	1
+Al-Sūsī	announcement through last exact match	3	الوقت المعلوم قال	1	1	1
+Al-Sūsī	announcement through last exact match	3	خلق بشرا من	1	1	1
+Al-Sūsī	announcement through last exact match	3	رب فأنظرني إلى	1	1	1
+Al-Sūsī	announcement through last exact match	3	ربك للملئكة إني	1	1	1
+Al-Sūsī	announcement through last exact match	3	رجيم وإن عليك	1	1	1
+Al-Sūsī	announcement through last exact match	3	روحي فقعوا له	1	1	1
+Al-Sūsī	announcement through last exact match	3	سجدين فسجد الملئكة	1	1	1
+Al-Sūsī	announcement through last exact match	3	سويته ونفخت فيه	1	1	1
+Al-Sūsī	announcement through last exact match	3	عبادك منهم المخلصين	1	1	1
+Al-Sūsī	announcement through last exact match	3	فأنظرني إلى يوم	1	1	1
+Al-Sūsī	announcement through last exact match	3	فإذا سويته ونفخت	1	1	1
+Al-Sūsī	announcement through last exact match	3	فإنك رجيم وإن	1	1	1
+Al-Sūsī	announcement through last exact match	3	فإنك من المنظرين	1	1	1
+Al-Sūsī	announcement through last exact match	3	فاخرج منها فإنك	1	1	1
+Al-Sūsī	announcement through last exact match	3	فسجد الملئكة كلهم	1	1	1
+Al-Sūsī	announcement through last exact match	3	فقعوا له سجدين	1	1	1
+Al-Sūsī	announcement through last exact match	3	فيه من روحي	1	1	1
+Al-Sūsī	announcement through last exact match	3	قال رب فأنظرني	1	1	1
+Al-Sūsī	announcement through last exact match	3	قال ربك للملئكة	1	1	1
+Al-Sūsī	announcement through last exact match	3	قال فإنك من	1	1	1
+Al-Sūsī	announcement through last exact match	3	قال فاخرج منها	1	1	1
+Al-Sūsī	announcement through last exact match	3	قال يإبليس ما	1	1	1
+Al-Sūsī	announcement through last exact match	3	كلهم أجمعون إلا	1	1	1
+Al-Sūsī	announcement through last exact match	3	للملئكة إني خلق	1	1	1
+Al-Sūsī	announcement through last exact match	3	له سجدين فسجد	1	1	1
+Al-Sūsī	announcement through last exact match	3	من المنظرين إلى	1	1	1
+Al-Sūsī	announcement through last exact match	3	من روحي فقعوا	1	1	1
+Al-Sūsī	announcement through last exact match	3	منها فإنك رجيم	1	1	1
+Al-Sūsī	announcement through last exact match	3	ونفخت فيه من	1	1	1
+Al-Sūsī	announcement through last exact match	3	يبعثون قال فإنك	1	1	1
+Al-Sūsī	announcement through last exact match	3	يوم الدين قال	1	1	1
+Al-Sūsī	announcement through last exact match	3	يوم الوقت المعلوم	1	1	1
+Al-Sūsī	announcement through last exact match	3	يوم يبعثون قال	1	1	1

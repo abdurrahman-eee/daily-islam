@@ -28,3 +28,5 @@ The narrative comparison covers **2:30–39, 7:11–27, 15:28–44, 17:61–65, 
 ## Reproduce
 
 Run `python3 verify.py` with the full collection present. Each rule uses the same tokenizer and exact verse index as audits 73 and 74. The midpoint and balanced-cut relations were examined after observing the original alignment. Their results establish how the verse positions and boundaries relate in the tested sources. [Arabic text and Corpus sources](../01-land-and-sea/sources/README.md) · [Earlier comparison](../73-ordered-verse-alignments/README.md)
+
+The next study compares the same chapters by letter frequency and shared word sequences. [Letter and word-sequence tests for 43](../76-forty-three-words-and-letters/README.md)

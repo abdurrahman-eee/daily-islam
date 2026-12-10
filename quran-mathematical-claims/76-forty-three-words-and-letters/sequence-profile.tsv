@@ -1,0 +1,221 @@
+snapshot	scope	words_per_sequence	allow_verse_crossing	hijr_words	sad_words	shared_distinct_sequences	shared_sequence_occurrences
+Tanzil Uthmani 1.0.2	exact alignment span	1	False	78	76	39	52
+Tanzil Uthmani 1.0.2	exact alignment span	2	False	78	76	33	35
+Tanzil Uthmani 1.0.2	exact alignment span	2	True	78	76	41	43
+Tanzil Uthmani 1.0.2	exact alignment span	3	False	78	76	24	24
+Tanzil Uthmani 1.0.2	exact alignment span	3	True	78	76	38	38
+Tanzil Uthmani 1.0.2	announcement through last exact match	1	False	90	85	44	60
+Tanzil Uthmani 1.0.2	announcement through last exact match	2	False	90	85	39	41
+Tanzil Uthmani 1.0.2	announcement through last exact match	2	True	90	85	47	49
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	False	90	85	29	29
+Tanzil Uthmani 1.0.2	announcement through last exact match	3	True	90	85	43	43
+Tanzil Uthmani 1.0.2	creation accounts	1	False	118	96	45	65
+Tanzil Uthmani 1.0.2	creation accounts	2	False	118	96	39	41
+Tanzil Uthmani 1.0.2	creation accounts	2	True	118	96	48	50
+Tanzil Uthmani 1.0.2	creation accounts	3	False	118	96	29	29
+Tanzil Uthmani 1.0.2	creation accounts	3	True	118	96	44	44
+Tanzil Uthmani 1.0.2	whole chapters	1	False	655	733	116	233
+Tanzil Uthmani 1.0.2	whole chapters	2	False	655	733	51	54
+Tanzil Uthmani 1.0.2	whole chapters	2	True	655	733	60	63
+Tanzil Uthmani 1.0.2	whole chapters	3	False	655	733	30	30
+Tanzil Uthmani 1.0.2	whole chapters	3	True	655	733	45	45
+Tanzil Simple Plain 1.1	exact alignment span	1	False	79	77	38	53
+Tanzil Simple Plain 1.1	exact alignment span	2	False	79	77	34	36
+Tanzil Simple Plain 1.1	exact alignment span	2	True	79	77	42	44
+Tanzil Simple Plain 1.1	exact alignment span	3	False	79	77	25	25
+Tanzil Simple Plain 1.1	exact alignment span	3	True	79	77	39	39
+Tanzil Simple Plain 1.1	announcement through last exact match	1	False	91	86	43	61
+Tanzil Simple Plain 1.1	announcement through last exact match	2	False	91	86	40	42
+Tanzil Simple Plain 1.1	announcement through last exact match	2	True	91	86	48	50
+Tanzil Simple Plain 1.1	announcement through last exact match	3	False	91	86	30	30
+Tanzil Simple Plain 1.1	announcement through last exact match	3	True	91	86	44	44
+Tanzil Simple Plain 1.1	creation accounts	1	False	119	97	44	66
+Tanzil Simple Plain 1.1	creation accounts	2	False	119	97	40	42
+Tanzil Simple Plain 1.1	creation accounts	2	True	119	97	49	51
+Tanzil Simple Plain 1.1	creation accounts	3	False	119	97	30	30
+Tanzil Simple Plain 1.1	creation accounts	3	True	119	97	45	45
+Tanzil Simple Plain 1.1	whole chapters	1	False	657	735	117	238
+Tanzil Simple Plain 1.1	whole chapters	2	False	657	735	53	56
+Tanzil Simple Plain 1.1	whole chapters	2	True	657	735	62	65
+Tanzil Simple Plain 1.1	whole chapters	3	False	657	735	32	32
+Tanzil Simple Plain 1.1	whole chapters	3	True	657	735	47	47
+Tanzil Uthmani 1.1	exact alignment span	1	False	78	76	39	52
+Tanzil Uthmani 1.1	exact alignment span	2	False	78	76	33	35
+Tanzil Uthmani 1.1	exact alignment span	2	True	78	76	41	43
+Tanzil Uthmani 1.1	exact alignment span	3	False	78	76	24	24
+Tanzil Uthmani 1.1	exact alignment span	3	True	78	76	38	38
+Tanzil Uthmani 1.1	announcement through last exact match	1	False	90	85	44	60
+Tanzil Uthmani 1.1	announcement through last exact match	2	False	90	85	39	41
+Tanzil Uthmani 1.1	announcement through last exact match	2	True	90	85	47	49
+Tanzil Uthmani 1.1	announcement through last exact match	3	False	90	85	29	29
+Tanzil Uthmani 1.1	announcement through last exact match	3	True	90	85	43	43
+Tanzil Uthmani 1.1	creation accounts	1	False	118	96	45	65
+Tanzil Uthmani 1.1	creation accounts	2	False	118	96	39	41
+Tanzil Uthmani 1.1	creation accounts	2	True	118	96	48	50
+Tanzil Uthmani 1.1	creation accounts	3	False	118	96	29	29
+Tanzil Uthmani 1.1	creation accounts	3	True	118	96	44	44
+Tanzil Uthmani 1.1	whole chapters	1	False	655	733	116	233
+Tanzil Uthmani 1.1	whole chapters	2	False	655	733	51	54
+Tanzil Uthmani 1.1	whole chapters	2	True	655	733	60	63
+Tanzil Uthmani 1.1	whole chapters	3	False	655	733	30	30
+Tanzil Uthmani 1.1	whole chapters	3	True	655	733	45	45
+Tanzil Uthmani Minimal 1.1	exact alignment span	1	False	78	76	38	52
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	False	78	76	33	35
+Tanzil Uthmani Minimal 1.1	exact alignment span	2	True	78	76	41	43
+Tanzil Uthmani Minimal 1.1	exact alignment span	3	False	78	76	24	24
+Tanzil Uthmani Minimal 1.1	exact alignment span	3	True	78	76	38	38
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	1	False	90	85	43	60
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	2	False	90	85	39	41
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	2	True	90	85	47	49
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	False	90	85	29	29
+Tanzil Uthmani Minimal 1.1	announcement through last exact match	3	True	90	85	43	43
+Tanzil Uthmani Minimal 1.1	creation accounts	1	False	118	96	44	65
+Tanzil Uthmani Minimal 1.1	creation accounts	2	False	118	96	39	41
+Tanzil Uthmani Minimal 1.1	creation accounts	2	True	118	96	48	50
+Tanzil Uthmani Minimal 1.1	creation accounts	3	False	118	96	29	29
+Tanzil Uthmani Minimal 1.1	creation accounts	3	True	118	96	44	44
+Tanzil Uthmani Minimal 1.1	whole chapters	1	False	655	733	115	235
+Tanzil Uthmani Minimal 1.1	whole chapters	2	False	655	733	52	55
+Tanzil Uthmani Minimal 1.1	whole chapters	2	True	655	733	61	64
+Tanzil Uthmani Minimal 1.1	whole chapters	3	False	655	733	31	31
+Tanzil Uthmani Minimal 1.1	whole chapters	3	True	655	733	46	46
+QPC Ḥafṣ	exact alignment span	1	False	78	76	39	52
+QPC Ḥafṣ	exact alignment span	2	False	78	76	33	35
+QPC Ḥafṣ	exact alignment span	2	True	78	76	41	43
+QPC Ḥafṣ	exact alignment span	3	False	78	76	24	24
+QPC Ḥafṣ	exact alignment span	3	True	78	76	38	38
+QPC Ḥafṣ	announcement through last exact match	1	False	90	85	44	60
+QPC Ḥafṣ	announcement through last exact match	2	False	90	85	39	41
+QPC Ḥafṣ	announcement through last exact match	2	True	90	85	47	49
+QPC Ḥafṣ	announcement through last exact match	3	False	90	85	29	29
+QPC Ḥafṣ	announcement through last exact match	3	True	90	85	43	43
+QPC Ḥafṣ	creation accounts	1	False	118	96	45	65
+QPC Ḥafṣ	creation accounts	2	False	118	96	39	41
+QPC Ḥafṣ	creation accounts	2	True	118	96	48	50
+QPC Ḥafṣ	creation accounts	3	False	118	96	29	29
+QPC Ḥafṣ	creation accounts	3	True	118	96	44	44
+QPC Ḥafṣ	whole chapters	1	False	654	733	117	232
+QPC Ḥafṣ	whole chapters	2	False	654	733	51	54
+QPC Ḥafṣ	whole chapters	2	True	654	733	60	63
+QPC Ḥafṣ	whole chapters	3	False	654	733	30	30
+QPC Ḥafṣ	whole chapters	3	True	654	733	45	45
+Ḥafṣ Nastaliq transcription	exact alignment span	1	False	78	76	38	52
+Ḥafṣ Nastaliq transcription	exact alignment span	2	False	78	76	33	35
+Ḥafṣ Nastaliq transcription	exact alignment span	2	True	78	76	41	43
+Ḥafṣ Nastaliq transcription	exact alignment span	3	False	78	76	24	24
+Ḥafṣ Nastaliq transcription	exact alignment span	3	True	78	76	38	38
+Ḥafṣ Nastaliq transcription	announcement through last exact match	1	False	90	85	43	60
+Ḥafṣ Nastaliq transcription	announcement through last exact match	2	False	90	85	39	41
+Ḥafṣ Nastaliq transcription	announcement through last exact match	2	True	90	85	47	49
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	False	90	85	29	29
+Ḥafṣ Nastaliq transcription	announcement through last exact match	3	True	90	85	43	43
+Ḥafṣ Nastaliq transcription	creation accounts	1	False	118	96	44	65
+Ḥafṣ Nastaliq transcription	creation accounts	2	False	118	96	39	41
+Ḥafṣ Nastaliq transcription	creation accounts	2	True	118	96	48	50
+Ḥafṣ Nastaliq transcription	creation accounts	3	False	118	96	29	29
+Ḥafṣ Nastaliq transcription	creation accounts	3	True	118	96	44	44
+Ḥafṣ Nastaliq transcription	whole chapters	1	False	654	733	112	236
+Ḥafṣ Nastaliq transcription	whole chapters	2	False	654	733	53	56
+Ḥafṣ Nastaliq transcription	whole chapters	2	True	654	733	62	65
+Ḥafṣ Nastaliq transcription	whole chapters	3	False	654	733	31	31
+Ḥafṣ Nastaliq transcription	whole chapters	3	True	654	733	46	46
+Warsh	exact alignment span	1	False	78	76	39	52
+Warsh	exact alignment span	2	False	78	76	33	35
+Warsh	exact alignment span	2	True	78	76	41	43
+Warsh	exact alignment span	3	False	78	76	24	24
+Warsh	exact alignment span	3	True	78	76	38	38
+Warsh	announcement through last exact match	1	False	90	85	44	60
+Warsh	announcement through last exact match	2	False	90	85	39	41
+Warsh	announcement through last exact match	2	True	90	85	47	49
+Warsh	announcement through last exact match	3	False	90	85	29	29
+Warsh	announcement through last exact match	3	True	90	85	43	43
+Warsh	creation accounts	1	False	118	96	45	65
+Warsh	creation accounts	2	False	118	96	39	41
+Warsh	creation accounts	2	True	118	96	48	50
+Warsh	creation accounts	3	False	118	96	29	29
+Warsh	creation accounts	3	True	118	96	44	44
+Warsh	whole chapters	1	False	654	733	117	225
+Warsh	whole chapters	2	False	654	733	50	53
+Warsh	whole chapters	2	True	654	733	59	62
+Warsh	whole chapters	3	False	654	733	30	30
+Warsh	whole chapters	3	True	654	733	45	45
+Qālūn	exact alignment span	1	False	78	76	38	52
+Qālūn	exact alignment span	2	False	78	76	33	35
+Qālūn	exact alignment span	2	True	78	76	41	43
+Qālūn	exact alignment span	3	False	78	76	24	24
+Qālūn	exact alignment span	3	True	78	76	38	38
+Qālūn	announcement through last exact match	1	False	90	85	43	60
+Qālūn	announcement through last exact match	2	False	90	85	39	41
+Qālūn	announcement through last exact match	2	True	90	85	47	49
+Qālūn	announcement through last exact match	3	False	90	85	29	29
+Qālūn	announcement through last exact match	3	True	90	85	43	43
+Qālūn	creation accounts	1	False	118	96	44	65
+Qālūn	creation accounts	2	False	118	96	39	41
+Qālūn	creation accounts	2	True	118	96	48	50
+Qālūn	creation accounts	3	False	118	96	29	29
+Qālūn	creation accounts	3	True	118	96	44	44
+Qālūn	whole chapters	1	False	654	733	115	232
+Qālūn	whole chapters	2	False	654	733	52	55
+Qālūn	whole chapters	2	True	654	733	61	64
+Qālūn	whole chapters	3	False	654	733	31	31
+Qālūn	whole chapters	3	True	654	733	46	46
+Shuʿbah	exact alignment span	1	False	78	76	39	52
+Shuʿbah	exact alignment span	2	False	78	76	33	35
+Shuʿbah	exact alignment span	2	True	78	76	41	43
+Shuʿbah	exact alignment span	3	False	78	76	24	24
+Shuʿbah	exact alignment span	3	True	78	76	38	38
+Shuʿbah	announcement through last exact match	1	False	90	85	44	60
+Shuʿbah	announcement through last exact match	2	False	90	85	39	41
+Shuʿbah	announcement through last exact match	2	True	90	85	47	49
+Shuʿbah	announcement through last exact match	3	False	90	85	29	29
+Shuʿbah	announcement through last exact match	3	True	90	85	43	43
+Shuʿbah	creation accounts	1	False	118	96	45	65
+Shuʿbah	creation accounts	2	False	118	96	39	41
+Shuʿbah	creation accounts	2	True	118	96	48	50
+Shuʿbah	creation accounts	3	False	118	96	29	29
+Shuʿbah	creation accounts	3	True	118	96	44	44
+Shuʿbah	whole chapters	1	False	654	733	117	232
+Shuʿbah	whole chapters	2	False	654	733	51	54
+Shuʿbah	whole chapters	2	True	654	733	60	63
+Shuʿbah	whole chapters	3	False	654	733	30	30
+Shuʿbah	whole chapters	3	True	654	733	45	45
+Al-Dūrī from Abū ʿAmr	exact alignment span	1	False	78	76	39	52
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	False	78	76	33	35
+Al-Dūrī from Abū ʿAmr	exact alignment span	2	True	78	76	41	43
+Al-Dūrī from Abū ʿAmr	exact alignment span	3	False	78	76	24	24
+Al-Dūrī from Abū ʿAmr	exact alignment span	3	True	78	76	38	38
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	1	False	90	85	44	60
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	2	False	90	85	39	41
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	2	True	90	85	47	49
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	False	90	85	29	29
+Al-Dūrī from Abū ʿAmr	announcement through last exact match	3	True	90	85	43	43
+Al-Dūrī from Abū ʿAmr	creation accounts	1	False	118	96	45	65
+Al-Dūrī from Abū ʿAmr	creation accounts	2	False	118	96	39	41
+Al-Dūrī from Abū ʿAmr	creation accounts	2	True	118	96	48	50
+Al-Dūrī from Abū ʿAmr	creation accounts	3	False	118	96	29	29
+Al-Dūrī from Abū ʿAmr	creation accounts	3	True	118	96	44	44
+Al-Dūrī from Abū ʿAmr	whole chapters	1	False	654	733	116	231
+Al-Dūrī from Abū ʿAmr	whole chapters	2	False	654	733	51	54
+Al-Dūrī from Abū ʿAmr	whole chapters	2	True	654	733	60	63
+Al-Dūrī from Abū ʿAmr	whole chapters	3	False	654	733	30	30
+Al-Dūrī from Abū ʿAmr	whole chapters	3	True	654	733	45	45
+Al-Sūsī	exact alignment span	1	False	78	76	38	52
+Al-Sūsī	exact alignment span	2	False	78	76	33	35
+Al-Sūsī	exact alignment span	2	True	78	76	41	43
+Al-Sūsī	exact alignment span	3	False	78	76	24	24
+Al-Sūsī	exact alignment span	3	True	78	76	38	38
+Al-Sūsī	announcement through last exact match	1	False	90	85	43	60
+Al-Sūsī	announcement through last exact match	2	False	90	85	39	41
+Al-Sūsī	announcement through last exact match	2	True	90	85	47	49
+Al-Sūsī	announcement through last exact match	3	False	90	85	29	29
+Al-Sūsī	announcement through last exact match	3	True	90	85	43	43
+Al-Sūsī	creation accounts	1	False	118	96	44	65
+Al-Sūsī	creation accounts	2	False	118	96	39	41
+Al-Sūsī	creation accounts	2	True	118	96	48	50
+Al-Sūsī	creation accounts	3	False	118	96	29	29
+Al-Sūsī	creation accounts	3	True	118	96	44	44
+Al-Sūsī	whole chapters	1	False	654	733	115	233
+Al-Sūsī	whole chapters	2	False	654	733	52	55
+Al-Sūsī	whole chapters	2	True	654	733	61	64
+Al-Sūsī	whole chapters	3	False	654	733	31	31
+Al-Sūsī	whole chapters	3	True	654	733	46	46

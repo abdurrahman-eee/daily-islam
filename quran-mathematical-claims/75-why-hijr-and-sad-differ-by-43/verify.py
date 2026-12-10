@@ -11,11 +11,9 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00-tools"))
 
 from quran import Audit, abjad, annotations, letters, require
 from readings import reading_inputs, tanzil_metadata
-from verse_pairs import matching_edges, reading_keys
+from verse_pairs import CREATION_ACCOUNTS, matching_edges, reading_keys
 
 FOLDER = Path(__file__).resolve().parent
-ACCOUNTS = {2: (30, 39), 7: (11, 27), 15: (28, 44), 17: (61, 65), 18: (50, 50),
-            20: (115, 123), 38: (71, 85)}
 
 
 def listing(items):
@@ -58,8 +56,8 @@ def report_half_rule(writer, source, mode, edges, lengths):
 def episode_matches(writer, source, mode, verses, edges):
     locations = set()
     for row in verses:
-        if row.chapter in ACCOUNTS:
-            start, end = ACCOUNTS[row.chapter]
+        if row.chapter in CREATION_ACCOUNTS:
+            start, end = CREATION_ACCOUNTS[row.chapter]
             if any(start <= v <= end for v in row.hafs_verses):
                 locations.add((row.chapter, row.native_verse))
     found = []

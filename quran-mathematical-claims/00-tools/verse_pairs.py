@@ -6,6 +6,8 @@ from itertools import combinations
 from quran import require, tokens
 
 BASMALA = ("بسم", "الله", "الرحمن", "الرحيم")
+CREATION_ACCOUNTS = {2: (30, 39), 7: (11, 27), 15: (28, 44), 17: (61, 65), 18: (50, 50),
+                     20: (115, 123), 38: (71, 85)}
 
 
 def reading_keys(rows, mode):

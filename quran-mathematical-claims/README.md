@@ -1,6 +1,6 @@
 # Quran mathematical claims verified with Python
 
-This collection has 72 numbered audits, including full-text studies of mathematical patterns and follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
+This collection has 73 numbered audits, including full-text studies of mathematical patterns and follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
 
 Each numbered folder contains a `verify.py`, a claim note with references, and computed results. Word-based audits also retain occurrence tables. In the results, **Matches** means the specified counting rule reproduced the expected value, **Differs** records a discrepancy, and **Comparison** gives a measurement without a proposed target. A computed match establishes the stated numerical observation under that rule. Any inference about intent, chance, or divine origin requires evidence beyond the match.
 
@@ -82,6 +82,7 @@ Each numbered folder contains a `verify.py`, a claim note with references, and c
 | 70 | [Numerical Miracles of Quran source inventory](70-numerical-miracles-site-claims/README.md) | Three articles and two public website pages. An-Naḥl has 16 rukūʿ sections, and the reported Abjad verse list varies with the mapping. |
 | 71 | [Chapter multiples and letter centers](71-chapter-multiples-and-letter-centers/README.md) | An-Naḥl has the only 119-to-119 match in the Kūfan-numbered sources. Ṭāʾ is the only letter with its middle occurrence in the disjoint initials. |
 | 72 | [Publisher claim recheck and calculation trace](72-publisher-claim-recheck/README.md) | The exact preprocessing that reproduces Al-Baqarah’s 143 word types, both An-Naḥl letter totals of 3,769, and the An-Naḥl Abjad table. |
+| 73 | [Ordered verse alignments](73-ordered-verse-alignments/README.md) | Al-Ḥijr and Ṣād share seven identical verses in order and at one offset. Matching stem lemmas and tags adds an eighth. |
 
 ## Reproduce the audit
 

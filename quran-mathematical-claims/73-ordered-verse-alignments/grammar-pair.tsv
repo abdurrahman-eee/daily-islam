@@ -1,0 +1,13 @@
+reference	word	written_word	stem_lemma	tag	features	definite_article	possessive_suffix
+15:35	1	وَإِنَّ	<in~	ACC	LEM:<in~, POS:ACC, SP:<in~, STEM	False	False
+15:35	2	عَلَيْكَ	EalaY`	P	LEM:EalaY`, POS:P, STEM	False	True
+15:35	3	ٱللَّعْنَةَ	laEonap	N	ACC, F, LEM:laEonap, POS:N, ROOT:lEn, STEM	True	False
+15:35	4	إِلَىٰ	<ilaY`	P	LEM:<ilaY`, POS:P, STEM	False	False
+15:35	5	يَوْمِ	yawom	N	GEN, LEM:yawom, M, POS:N, ROOT:ywm, STEM	False	False
+15:35	6	ٱلدِّينِ	diyn	N	GEN, LEM:diyn, M, POS:N, ROOT:dyn, STEM	True	False
+38:78	1	وَإِنَّ	<in~	ACC	LEM:<in~, POS:ACC, SP:<in~, STEM	False	False
+38:78	2	عَلَيْكَ	EalaY`	P	LEM:EalaY`, POS:P, STEM	False	True
+38:78	3	لَعْنَتِىٓ	laEonap	N	F, LEM:laEonap, NOM, POS:N, ROOT:lEn, STEM	False	True
+38:78	4	إِلَىٰ	<ilaY`	P	LEM:<ilaY`, POS:P, STEM	False	False
+38:78	5	يَوْمِ	yawom	N	GEN, LEM:yawom, M, POS:N, ROOT:ywm, STEM	False	False
+38:78	6	ٱلدِّينِ	diyn	N	GEN, LEM:diyn, M, POS:N, ROOT:dyn, STEM	True	False

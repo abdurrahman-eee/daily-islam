@@ -1,0 +1,2233 @@
+source	comparison	first_chapter	second_chapter	matching_cells	forward_length	forward_optimal_paths	example_forward_native	reverse_length	reverse_optimal_paths	example_reverse_native	fixed_offset_maximum	best_native_offsets	fixed_reflection_maximum
+Tanzil Uthmani 1.0.2	base letters	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Tanzil Uthmani 1.0.2	base letters	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Tanzil Uthmani 1.0.2	base letters	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Tanzil Uthmani 1.0.2	base letters	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Tanzil Uthmani 1.0.2	base letters	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Tanzil Uthmani 1.0.2	base letters	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani 1.0.2	base letters	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Tanzil Uthmani 1.0.2	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Tanzil Uthmani 1.0.2	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Tanzil Uthmani 1.0.2	base letters	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Tanzil Uthmani 1.0.2	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Tanzil Uthmani 1.0.2	base letters	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Tanzil Uthmani 1.0.2	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Tanzil Uthmani 1.0.2	base letters	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Tanzil Uthmani 1.0.2	base letters	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani 1.0.2	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Tanzil Uthmani 1.0.2	base letters	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Tanzil Uthmani 1.0.2	base letters	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Tanzil Uthmani 1.0.2	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Tanzil Uthmani 1.0.2	base letters	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Tanzil Uthmani 1.0.2	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Tanzil Uthmani 1.0.2	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Tanzil Uthmani 1.0.2	base letters	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Tanzil Uthmani 1.0.2	base letters	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Tanzil Uthmani 1.0.2	base letters	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Tanzil Uthmani 1.0.2	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Tanzil Uthmani 1.0.2	base letters	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Tanzil Uthmani 1.0.2	base letters	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Tanzil Uthmani 1.0.2	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Tanzil Uthmani 1.0.2	base letters	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Tanzil Uthmani 1.0.2	base letters	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.0.2	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Tanzil Uthmani 1.0.2	base letters	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Tanzil Uthmani 1.0.2	base letters	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Tanzil Uthmani 1.0.2	base letters	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Tanzil Uthmani 1.0.2	base letters	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Tanzil Uthmani 1.0.2	base letters	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Tanzil Uthmani 1.0.2	base letters	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Tanzil Uthmani 1.0.2	base letters	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Tanzil Uthmani 1.0.2	base letters	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani 1.0.2	base letters	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Tanzil Uthmani 1.0.2	base letters	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Tanzil Uthmani 1.0.2	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Tanzil Uthmani 1.0.2	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Tanzil Uthmani 1.0.2	base letters	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Tanzil Uthmani 1.0.2	base letters	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani 1.0.2	base letters	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani 1.0.2	base letters	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.0.2	base letters	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Tanzil Uthmani 1.0.2	base letters	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.0.2	base letters	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Tanzil Uthmani 1.0.2	base letters	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Tanzil Uthmani 1.0.2	base letters	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Tanzil Uthmani 1.0.2	base letters	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Tanzil Uthmani 1.0.2	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani 1.0.2	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Tanzil Uthmani 1.0.2	base letters	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Tanzil Uthmani 1.0.2	base letters	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Tanzil Uthmani 1.0.2	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Tanzil Uthmani 1.0.2	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Tanzil Uthmani 1.0.2	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Tanzil Uthmani 1.0.2	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Tanzil Uthmani 1.0.2	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Tanzil Uthmani 1.0.2	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Tanzil Uthmani 1.0.2	NFC written words	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Tanzil Uthmani 1.0.2	NFC written words	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Tanzil Uthmani 1.0.2	NFC written words	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Tanzil Uthmani 1.0.2	NFC written words	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Tanzil Uthmani 1.0.2	NFC written words	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Tanzil Uthmani 1.0.2	NFC written words	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani 1.0.2	NFC written words	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Tanzil Uthmani 1.0.2	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Tanzil Uthmani 1.0.2	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Tanzil Uthmani 1.0.2	NFC written words	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Tanzil Uthmani 1.0.2	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Tanzil Uthmani 1.0.2	NFC written words	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Tanzil Uthmani 1.0.2	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Tanzil Uthmani 1.0.2	NFC written words	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani 1.0.2	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Tanzil Uthmani 1.0.2	NFC written words	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Tanzil Uthmani 1.0.2	NFC written words	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Tanzil Uthmani 1.0.2	NFC written words	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Tanzil Uthmani 1.0.2	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Tanzil Uthmani 1.0.2	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Tanzil Uthmani 1.0.2	NFC written words	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Tanzil Uthmani 1.0.2	NFC written words	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Tanzil Uthmani 1.0.2	NFC written words	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Tanzil Uthmani 1.0.2	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Tanzil Uthmani 1.0.2	NFC written words	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Tanzil Uthmani 1.0.2	NFC written words	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Tanzil Uthmani 1.0.2	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Tanzil Uthmani 1.0.2	NFC written words	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Tanzil Uthmani 1.0.2	NFC written words	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.0.2	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Tanzil Uthmani 1.0.2	NFC written words	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Tanzil Uthmani 1.0.2	NFC written words	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Tanzil Uthmani 1.0.2	NFC written words	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Tanzil Uthmani 1.0.2	NFC written words	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Tanzil Uthmani 1.0.2	NFC written words	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Tanzil Uthmani 1.0.2	NFC written words	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Tanzil Uthmani 1.0.2	NFC written words	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Tanzil Uthmani 1.0.2	NFC written words	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani 1.0.2	NFC written words	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Tanzil Uthmani 1.0.2	NFC written words	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Tanzil Uthmani 1.0.2	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Tanzil Uthmani 1.0.2	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Tanzil Uthmani 1.0.2	NFC written words	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Tanzil Uthmani 1.0.2	NFC written words	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani 1.0.2	NFC written words	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani 1.0.2	NFC written words	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.0.2	NFC written words	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Tanzil Uthmani 1.0.2	NFC written words	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.0.2	NFC written words	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Tanzil Uthmani 1.0.2	NFC written words	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Tanzil Uthmani 1.0.2	NFC written words	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Tanzil Uthmani 1.0.2	NFC written words	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Tanzil Uthmani 1.0.2	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.0.2	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani 1.0.2	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Tanzil Uthmani 1.0.2	NFC written words	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Tanzil Uthmani 1.0.2	NFC written words	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Tanzil Uthmani 1.0.2	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Tanzil Uthmani 1.0.2	NFC written words	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Tanzil Uthmani 1.0.2	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Tanzil Uthmani 1.0.2	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Tanzil Uthmani 1.0.2	NFC written words	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Tanzil Simple Plain 1.1	base letters	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Tanzil Simple Plain 1.1	base letters	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Tanzil Simple Plain 1.1	base letters	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	3	8	1	1	1	182/51	1	1	182/51	1	-131	1
+Tanzil Simple Plain 1.1	base letters	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Tanzil Simple Plain 1.1	base letters	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Tanzil Simple Plain 1.1	base letters	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Tanzil Simple Plain 1.1	base letters	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Simple Plain 1.1	base letters	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Tanzil Simple Plain 1.1	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Tanzil Simple Plain 1.1	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Tanzil Simple Plain 1.1	base letters	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Tanzil Simple Plain 1.1	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Tanzil Simple Plain 1.1	base letters	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Tanzil Simple Plain 1.1	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Tanzil Simple Plain 1.1	base letters	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Tanzil Simple Plain 1.1	base letters	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Simple Plain 1.1	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Tanzil Simple Plain 1.1	base letters	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Tanzil Simple Plain 1.1	base letters	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Tanzil Simple Plain 1.1	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Tanzil Simple Plain 1.1	base letters	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Tanzil Simple Plain 1.1	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Tanzil Simple Plain 1.1	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Tanzil Simple Plain 1.1	base letters	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Tanzil Simple Plain 1.1	base letters	17	25	1	1	1	48/9	1	1	48/9	1	-39	1
+Tanzil Simple Plain 1.1	base letters	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Tanzil Simple Plain 1.1	base letters	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Tanzil Simple Plain 1.1	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Tanzil Simple Plain 1.1	base letters	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Tanzil Simple Plain 1.1	base letters	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Tanzil Simple Plain 1.1	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Tanzil Simple Plain 1.1	base letters	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Tanzil Simple Plain 1.1	base letters	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Simple Plain 1.1	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Tanzil Simple Plain 1.1	base letters	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Tanzil Simple Plain 1.1	base letters	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Tanzil Simple Plain 1.1	base letters	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Tanzil Simple Plain 1.1	base letters	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Tanzil Simple Plain 1.1	base letters	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Tanzil Simple Plain 1.1	base letters	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Tanzil Simple Plain 1.1	base letters	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Tanzil Simple Plain 1.1	base letters	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Simple Plain 1.1	base letters	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Tanzil Simple Plain 1.1	base letters	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Tanzil Simple Plain 1.1	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Tanzil Simple Plain 1.1	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Tanzil Simple Plain 1.1	base letters	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Tanzil Simple Plain 1.1	base letters	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Simple Plain 1.1	base letters	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Simple Plain 1.1	base letters	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Simple Plain 1.1	base letters	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Tanzil Simple Plain 1.1	base letters	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Simple Plain 1.1	base letters	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Tanzil Simple Plain 1.1	base letters	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Tanzil Simple Plain 1.1	base letters	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Tanzil Simple Plain 1.1	base letters	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Tanzil Simple Plain 1.1	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Simple Plain 1.1	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Tanzil Simple Plain 1.1	base letters	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Tanzil Simple Plain 1.1	base letters	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Tanzil Simple Plain 1.1	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Tanzil Simple Plain 1.1	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Tanzil Simple Plain 1.1	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Tanzil Simple Plain 1.1	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Tanzil Simple Plain 1.1	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Tanzil Simple Plain 1.1	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Tanzil Simple Plain 1.1	NFC written words	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Tanzil Simple Plain 1.1	NFC written words	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Tanzil Simple Plain 1.1	NFC written words	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	3	8	1	1	1	182/51	1	1	182/51	1	-131	1
+Tanzil Simple Plain 1.1	NFC written words	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Tanzil Simple Plain 1.1	NFC written words	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Tanzil Simple Plain 1.1	NFC written words	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Tanzil Simple Plain 1.1	NFC written words	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Simple Plain 1.1	NFC written words	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Tanzil Simple Plain 1.1	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Tanzil Simple Plain 1.1	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Tanzil Simple Plain 1.1	NFC written words	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Tanzil Simple Plain 1.1	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Tanzil Simple Plain 1.1	NFC written words	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Tanzil Simple Plain 1.1	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Tanzil Simple Plain 1.1	NFC written words	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Simple Plain 1.1	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Tanzil Simple Plain 1.1	NFC written words	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Tanzil Simple Plain 1.1	NFC written words	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Tanzil Simple Plain 1.1	NFC written words	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Tanzil Simple Plain 1.1	NFC written words	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Tanzil Simple Plain 1.1	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Tanzil Simple Plain 1.1	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Tanzil Simple Plain 1.1	NFC written words	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Tanzil Simple Plain 1.1	NFC written words	17	25	1	1	1	48/9	1	1	48/9	1	-39	1
+Tanzil Simple Plain 1.1	NFC written words	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Tanzil Simple Plain 1.1	NFC written words	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Tanzil Simple Plain 1.1	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Tanzil Simple Plain 1.1	NFC written words	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Tanzil Simple Plain 1.1	NFC written words	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Tanzil Simple Plain 1.1	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Tanzil Simple Plain 1.1	NFC written words	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Tanzil Simple Plain 1.1	NFC written words	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Simple Plain 1.1	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Tanzil Simple Plain 1.1	NFC written words	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Tanzil Simple Plain 1.1	NFC written words	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Tanzil Simple Plain 1.1	NFC written words	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Tanzil Simple Plain 1.1	NFC written words	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Tanzil Simple Plain 1.1	NFC written words	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Tanzil Simple Plain 1.1	NFC written words	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Tanzil Simple Plain 1.1	NFC written words	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Tanzil Simple Plain 1.1	NFC written words	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Simple Plain 1.1	NFC written words	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Tanzil Simple Plain 1.1	NFC written words	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Tanzil Simple Plain 1.1	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Tanzil Simple Plain 1.1	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Tanzil Simple Plain 1.1	NFC written words	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Tanzil Simple Plain 1.1	NFC written words	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Simple Plain 1.1	NFC written words	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Simple Plain 1.1	NFC written words	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Simple Plain 1.1	NFC written words	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Tanzil Simple Plain 1.1	NFC written words	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Simple Plain 1.1	NFC written words	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Tanzil Simple Plain 1.1	NFC written words	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Tanzil Simple Plain 1.1	NFC written words	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Tanzil Simple Plain 1.1	NFC written words	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Tanzil Simple Plain 1.1	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Simple Plain 1.1	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Simple Plain 1.1	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Tanzil Simple Plain 1.1	NFC written words	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Tanzil Simple Plain 1.1	NFC written words	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Tanzil Simple Plain 1.1	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Tanzil Simple Plain 1.1	NFC written words	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Tanzil Simple Plain 1.1	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Tanzil Simple Plain 1.1	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Tanzil Simple Plain 1.1	NFC written words	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Tanzil Simple Plain 1.1	NFC written words	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Tanzil Uthmani 1.1	base letters	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Tanzil Uthmani 1.1	base letters	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Tanzil Uthmani 1.1	base letters	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Tanzil Uthmani 1.1	base letters	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Tanzil Uthmani 1.1	base letters	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Tanzil Uthmani 1.1	base letters	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani 1.1	base letters	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Tanzil Uthmani 1.1	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Tanzil Uthmani 1.1	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Tanzil Uthmani 1.1	base letters	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Tanzil Uthmani 1.1	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Tanzil Uthmani 1.1	base letters	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Tanzil Uthmani 1.1	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Tanzil Uthmani 1.1	base letters	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Tanzil Uthmani 1.1	base letters	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani 1.1	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Tanzil Uthmani 1.1	base letters	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Tanzil Uthmani 1.1	base letters	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Tanzil Uthmani 1.1	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Tanzil Uthmani 1.1	base letters	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Tanzil Uthmani 1.1	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Tanzil Uthmani 1.1	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Tanzil Uthmani 1.1	base letters	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Tanzil Uthmani 1.1	base letters	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Tanzil Uthmani 1.1	base letters	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Tanzil Uthmani 1.1	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Tanzil Uthmani 1.1	base letters	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Tanzil Uthmani 1.1	base letters	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Tanzil Uthmani 1.1	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Tanzil Uthmani 1.1	base letters	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Tanzil Uthmani 1.1	base letters	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.1	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Tanzil Uthmani 1.1	base letters	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Tanzil Uthmani 1.1	base letters	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Tanzil Uthmani 1.1	base letters	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Tanzil Uthmani 1.1	base letters	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Tanzil Uthmani 1.1	base letters	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Tanzil Uthmani 1.1	base letters	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Tanzil Uthmani 1.1	base letters	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Tanzil Uthmani 1.1	base letters	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani 1.1	base letters	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Tanzil Uthmani 1.1	base letters	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Tanzil Uthmani 1.1	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Tanzil Uthmani 1.1	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Tanzil Uthmani 1.1	base letters	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Tanzil Uthmani 1.1	base letters	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani 1.1	base letters	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani 1.1	base letters	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.1	base letters	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Tanzil Uthmani 1.1	base letters	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.1	base letters	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Tanzil Uthmani 1.1	base letters	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Tanzil Uthmani 1.1	base letters	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Tanzil Uthmani 1.1	base letters	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Tanzil Uthmani 1.1	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani 1.1	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Tanzil Uthmani 1.1	base letters	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Tanzil Uthmani 1.1	base letters	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Tanzil Uthmani 1.1	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Tanzil Uthmani 1.1	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Tanzil Uthmani 1.1	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Tanzil Uthmani 1.1	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Tanzil Uthmani 1.1	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Tanzil Uthmani 1.1	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Tanzil Uthmani 1.1	NFC written words	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Tanzil Uthmani 1.1	NFC written words	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Tanzil Uthmani 1.1	NFC written words	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Tanzil Uthmani 1.1	NFC written words	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Tanzil Uthmani 1.1	NFC written words	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Tanzil Uthmani 1.1	NFC written words	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani 1.1	NFC written words	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Tanzil Uthmani 1.1	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Tanzil Uthmani 1.1	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Tanzil Uthmani 1.1	NFC written words	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Tanzil Uthmani 1.1	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Tanzil Uthmani 1.1	NFC written words	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Tanzil Uthmani 1.1	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Tanzil Uthmani 1.1	NFC written words	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Tanzil Uthmani 1.1	NFC written words	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani 1.1	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Tanzil Uthmani 1.1	NFC written words	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Tanzil Uthmani 1.1	NFC written words	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Tanzil Uthmani 1.1	NFC written words	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Tanzil Uthmani 1.1	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Tanzil Uthmani 1.1	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Tanzil Uthmani 1.1	NFC written words	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Tanzil Uthmani 1.1	NFC written words	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Tanzil Uthmani 1.1	NFC written words	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Tanzil Uthmani 1.1	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Tanzil Uthmani 1.1	NFC written words	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Tanzil Uthmani 1.1	NFC written words	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Tanzil Uthmani 1.1	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Tanzil Uthmani 1.1	NFC written words	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Tanzil Uthmani 1.1	NFC written words	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.1	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Tanzil Uthmani 1.1	NFC written words	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Tanzil Uthmani 1.1	NFC written words	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Tanzil Uthmani 1.1	NFC written words	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Tanzil Uthmani 1.1	NFC written words	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Tanzil Uthmani 1.1	NFC written words	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Tanzil Uthmani 1.1	NFC written words	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Tanzil Uthmani 1.1	NFC written words	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Tanzil Uthmani 1.1	NFC written words	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani 1.1	NFC written words	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Tanzil Uthmani 1.1	NFC written words	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Tanzil Uthmani 1.1	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Tanzil Uthmani 1.1	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Tanzil Uthmani 1.1	NFC written words	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Tanzil Uthmani 1.1	NFC written words	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani 1.1	NFC written words	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani 1.1	NFC written words	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.1	NFC written words	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Tanzil Uthmani 1.1	NFC written words	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani 1.1	NFC written words	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Tanzil Uthmani 1.1	NFC written words	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Tanzil Uthmani 1.1	NFC written words	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Tanzil Uthmani 1.1	NFC written words	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Tanzil Uthmani 1.1	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani 1.1	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani 1.1	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Tanzil Uthmani 1.1	NFC written words	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Tanzil Uthmani 1.1	NFC written words	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Tanzil Uthmani 1.1	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Tanzil Uthmani 1.1	NFC written words	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Tanzil Uthmani 1.1	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Tanzil Uthmani 1.1	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Tanzil Uthmani 1.1	NFC written words	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Tanzil Uthmani Minimal 1.1	base letters	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Tanzil Uthmani Minimal 1.1	base letters	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Tanzil Uthmani Minimal 1.1	base letters	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Tanzil Uthmani Minimal 1.1	base letters	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Tanzil Uthmani Minimal 1.1	base letters	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Tanzil Uthmani Minimal 1.1	base letters	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani Minimal 1.1	base letters	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Tanzil Uthmani Minimal 1.1	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Tanzil Uthmani Minimal 1.1	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Tanzil Uthmani Minimal 1.1	base letters	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Tanzil Uthmani Minimal 1.1	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Tanzil Uthmani Minimal 1.1	base letters	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Tanzil Uthmani Minimal 1.1	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Tanzil Uthmani Minimal 1.1	base letters	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani Minimal 1.1	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Tanzil Uthmani Minimal 1.1	base letters	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Tanzil Uthmani Minimal 1.1	base letters	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Tanzil Uthmani Minimal 1.1	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Tanzil Uthmani Minimal 1.1	base letters	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Tanzil Uthmani Minimal 1.1	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Tanzil Uthmani Minimal 1.1	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Tanzil Uthmani Minimal 1.1	base letters	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Tanzil Uthmani Minimal 1.1	base letters	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Tanzil Uthmani Minimal 1.1	base letters	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Tanzil Uthmani Minimal 1.1	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Tanzil Uthmani Minimal 1.1	base letters	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Tanzil Uthmani Minimal 1.1	base letters	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Tanzil Uthmani Minimal 1.1	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Tanzil Uthmani Minimal 1.1	base letters	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Tanzil Uthmani Minimal 1.1	base letters	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani Minimal 1.1	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Tanzil Uthmani Minimal 1.1	base letters	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Tanzil Uthmani Minimal 1.1	base letters	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Tanzil Uthmani Minimal 1.1	base letters	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Tanzil Uthmani Minimal 1.1	base letters	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Tanzil Uthmani Minimal 1.1	base letters	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Tanzil Uthmani Minimal 1.1	base letters	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Tanzil Uthmani Minimal 1.1	base letters	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Tanzil Uthmani Minimal 1.1	base letters	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani Minimal 1.1	base letters	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Tanzil Uthmani Minimal 1.1	base letters	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Tanzil Uthmani Minimal 1.1	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Tanzil Uthmani Minimal 1.1	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Tanzil Uthmani Minimal 1.1	base letters	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Tanzil Uthmani Minimal 1.1	base letters	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani Minimal 1.1	base letters	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani Minimal 1.1	base letters	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani Minimal 1.1	base letters	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Tanzil Uthmani Minimal 1.1	base letters	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani Minimal 1.1	base letters	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Tanzil Uthmani Minimal 1.1	base letters	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Tanzil Uthmani Minimal 1.1	base letters	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Tanzil Uthmani Minimal 1.1	base letters	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Tanzil Uthmani Minimal 1.1	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani Minimal 1.1	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Tanzil Uthmani Minimal 1.1	base letters	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Tanzil Uthmani Minimal 1.1	base letters	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Tanzil Uthmani Minimal 1.1	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Tanzil Uthmani Minimal 1.1	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Tanzil Uthmani Minimal 1.1	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Tanzil Uthmani Minimal 1.1	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Tanzil Uthmani Minimal 1.1	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Tanzil Uthmani Minimal 1.1	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Tanzil Uthmani Minimal 1.1	NFC written words	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Tanzil Uthmani Minimal 1.1	NFC written words	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Tanzil Uthmani Minimal 1.1	NFC written words	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Tanzil Uthmani Minimal 1.1	NFC written words	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani Minimal 1.1	NFC written words	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Tanzil Uthmani Minimal 1.1	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Tanzil Uthmani Minimal 1.1	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Tanzil Uthmani Minimal 1.1	NFC written words	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Tanzil Uthmani Minimal 1.1	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Tanzil Uthmani Minimal 1.1	NFC written words	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Tanzil Uthmani Minimal 1.1	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Tanzil Uthmani Minimal 1.1	NFC written words	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani Minimal 1.1	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Tanzil Uthmani Minimal 1.1	NFC written words	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Tanzil Uthmani Minimal 1.1	NFC written words	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Tanzil Uthmani Minimal 1.1	NFC written words	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Tanzil Uthmani Minimal 1.1	NFC written words	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Tanzil Uthmani Minimal 1.1	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Tanzil Uthmani Minimal 1.1	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Tanzil Uthmani Minimal 1.1	NFC written words	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Tanzil Uthmani Minimal 1.1	NFC written words	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Tanzil Uthmani Minimal 1.1	NFC written words	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Tanzil Uthmani Minimal 1.1	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Tanzil Uthmani Minimal 1.1	NFC written words	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Tanzil Uthmani Minimal 1.1	NFC written words	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Tanzil Uthmani Minimal 1.1	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Tanzil Uthmani Minimal 1.1	NFC written words	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Tanzil Uthmani Minimal 1.1	NFC written words	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Tanzil Uthmani Minimal 1.1	NFC written words	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Tanzil Uthmani Minimal 1.1	NFC written words	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Tanzil Uthmani Minimal 1.1	NFC written words	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Tanzil Uthmani Minimal 1.1	NFC written words	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Tanzil Uthmani Minimal 1.1	NFC written words	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Tanzil Uthmani Minimal 1.1	NFC written words	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Tanzil Uthmani Minimal 1.1	NFC written words	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Tanzil Uthmani Minimal 1.1	NFC written words	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Tanzil Uthmani Minimal 1.1	NFC written words	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Tanzil Uthmani Minimal 1.1	NFC written words	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Tanzil Uthmani Minimal 1.1	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Tanzil Uthmani Minimal 1.1	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Tanzil Uthmani Minimal 1.1	NFC written words	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Tanzil Uthmani Minimal 1.1	NFC written words	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani Minimal 1.1	NFC written words	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Tanzil Uthmani Minimal 1.1	NFC written words	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Tanzil Uthmani Minimal 1.1	NFC written words	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Tanzil Uthmani Minimal 1.1	NFC written words	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Tanzil Uthmani Minimal 1.1	NFC written words	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Tanzil Uthmani Minimal 1.1	NFC written words	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Tanzil Uthmani Minimal 1.1	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Tanzil Uthmani Minimal 1.1	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Tanzil Uthmani Minimal 1.1	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Tanzil Uthmani Minimal 1.1	NFC written words	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Tanzil Uthmani Minimal 1.1	NFC written words	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Tanzil Uthmani Minimal 1.1	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Tanzil Uthmani Minimal 1.1	NFC written words	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Tanzil Uthmani Minimal 1.1	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Tanzil Uthmani Minimal 1.1	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Tanzil Uthmani Minimal 1.1	NFC written words	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Tanzil Uthmani Minimal 1.1	NFC written words	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+QPC Ḥafṣ	base letters	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+QPC Ḥafṣ	base letters	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+QPC Ḥafṣ	base letters	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+QPC Ḥafṣ	base letters	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+QPC Ḥafṣ	base letters	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+QPC Ḥafṣ	base letters	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+QPC Ḥafṣ	base letters	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+QPC Ḥafṣ	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+QPC Ḥafṣ	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+QPC Ḥafṣ	base letters	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+QPC Ḥafṣ	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+QPC Ḥafṣ	base letters	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+QPC Ḥafṣ	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+QPC Ḥafṣ	base letters	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+QPC Ḥafṣ	base letters	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+QPC Ḥafṣ	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+QPC Ḥafṣ	base letters	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+QPC Ḥafṣ	base letters	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+QPC Ḥafṣ	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+QPC Ḥafṣ	base letters	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+QPC Ḥafṣ	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+QPC Ḥafṣ	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+QPC Ḥafṣ	base letters	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+QPC Ḥafṣ	base letters	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+QPC Ḥafṣ	base letters	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+QPC Ḥafṣ	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+QPC Ḥafṣ	base letters	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+QPC Ḥafṣ	base letters	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+QPC Ḥafṣ	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+QPC Ḥafṣ	base letters	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+QPC Ḥafṣ	base letters	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+QPC Ḥafṣ	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+QPC Ḥafṣ	base letters	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+QPC Ḥafṣ	base letters	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+QPC Ḥafṣ	base letters	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+QPC Ḥafṣ	base letters	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+QPC Ḥafṣ	base letters	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+QPC Ḥafṣ	base letters	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+QPC Ḥafṣ	base letters	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+QPC Ḥafṣ	base letters	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+QPC Ḥafṣ	base letters	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+QPC Ḥafṣ	base letters	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+QPC Ḥafṣ	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+QPC Ḥafṣ	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+QPC Ḥafṣ	base letters	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+QPC Ḥafṣ	base letters	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+QPC Ḥafṣ	base letters	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+QPC Ḥafṣ	base letters	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+QPC Ḥafṣ	base letters	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+QPC Ḥafṣ	base letters	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+QPC Ḥafṣ	base letters	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+QPC Ḥafṣ	base letters	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+QPC Ḥafṣ	base letters	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+QPC Ḥafṣ	base letters	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+QPC Ḥafṣ	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+QPC Ḥafṣ	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+QPC Ḥafṣ	base letters	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+QPC Ḥafṣ	base letters	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+QPC Ḥafṣ	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+QPC Ḥafṣ	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+QPC Ḥafṣ	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+QPC Ḥafṣ	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+QPC Ḥafṣ	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+QPC Ḥafṣ	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+QPC Ḥafṣ	NFC written words	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+QPC Ḥafṣ	NFC written words	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+QPC Ḥafṣ	NFC written words	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+QPC Ḥafṣ	NFC written words	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+QPC Ḥafṣ	NFC written words	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+QPC Ḥafṣ	NFC written words	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+QPC Ḥafṣ	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+QPC Ḥafṣ	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+QPC Ḥafṣ	NFC written words	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+QPC Ḥafṣ	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+QPC Ḥafṣ	NFC written words	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+QPC Ḥafṣ	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+QPC Ḥafṣ	NFC written words	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+QPC Ḥafṣ	NFC written words	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+QPC Ḥafṣ	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+QPC Ḥafṣ	NFC written words	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+QPC Ḥafṣ	NFC written words	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+QPC Ḥafṣ	NFC written words	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+QPC Ḥafṣ	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+QPC Ḥafṣ	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+QPC Ḥafṣ	NFC written words	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+QPC Ḥafṣ	NFC written words	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+QPC Ḥafṣ	NFC written words	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+QPC Ḥafṣ	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+QPC Ḥafṣ	NFC written words	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+QPC Ḥafṣ	NFC written words	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+QPC Ḥafṣ	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+QPC Ḥafṣ	NFC written words	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+QPC Ḥafṣ	NFC written words	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+QPC Ḥafṣ	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+QPC Ḥafṣ	NFC written words	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+QPC Ḥafṣ	NFC written words	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+QPC Ḥafṣ	NFC written words	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+QPC Ḥafṣ	NFC written words	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+QPC Ḥafṣ	NFC written words	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+QPC Ḥafṣ	NFC written words	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+QPC Ḥafṣ	NFC written words	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+QPC Ḥafṣ	NFC written words	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+QPC Ḥafṣ	NFC written words	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+QPC Ḥafṣ	NFC written words	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+QPC Ḥafṣ	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+QPC Ḥafṣ	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+QPC Ḥafṣ	NFC written words	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+QPC Ḥafṣ	NFC written words	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+QPC Ḥafṣ	NFC written words	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+QPC Ḥafṣ	NFC written words	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+QPC Ḥafṣ	NFC written words	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+QPC Ḥafṣ	NFC written words	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+QPC Ḥafṣ	NFC written words	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+QPC Ḥafṣ	NFC written words	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+QPC Ḥafṣ	NFC written words	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+QPC Ḥafṣ	NFC written words	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+QPC Ḥafṣ	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+QPC Ḥafṣ	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+QPC Ḥafṣ	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+QPC Ḥafṣ	NFC written words	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+QPC Ḥafṣ	NFC written words	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+QPC Ḥafṣ	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+QPC Ḥafṣ	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+QPC Ḥafṣ	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Ḥafṣ Nastaliq transcription	base letters	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Ḥafṣ Nastaliq transcription	base letters	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Ḥafṣ Nastaliq transcription	base letters	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	3	8	1	1	1	182/51	1	1	182/51	1	-131	1
+Ḥafṣ Nastaliq transcription	base letters	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Ḥafṣ Nastaliq transcription	base letters	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Ḥafṣ Nastaliq transcription	base letters	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Ḥafṣ Nastaliq transcription	base letters	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Ḥafṣ Nastaliq transcription	base letters	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Ḥafṣ Nastaliq transcription	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Ḥafṣ Nastaliq transcription	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Ḥafṣ Nastaliq transcription	base letters	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Ḥafṣ Nastaliq transcription	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Ḥafṣ Nastaliq transcription	base letters	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Ḥafṣ Nastaliq transcription	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Ḥafṣ Nastaliq transcription	base letters	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Ḥafṣ Nastaliq transcription	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Ḥafṣ Nastaliq transcription	base letters	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Ḥafṣ Nastaliq transcription	base letters	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Ḥafṣ Nastaliq transcription	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Ḥafṣ Nastaliq transcription	base letters	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Ḥafṣ Nastaliq transcription	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Ḥafṣ Nastaliq transcription	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Ḥafṣ Nastaliq transcription	base letters	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Ḥafṣ Nastaliq transcription	base letters	17	25	1	1	1	48/9	1	1	48/9	1	-39	1
+Ḥafṣ Nastaliq transcription	base letters	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Ḥafṣ Nastaliq transcription	base letters	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Ḥafṣ Nastaliq transcription	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Ḥafṣ Nastaliq transcription	base letters	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Ḥafṣ Nastaliq transcription	base letters	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Ḥafṣ Nastaliq transcription	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Ḥafṣ Nastaliq transcription	base letters	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Ḥafṣ Nastaliq transcription	base letters	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Ḥafṣ Nastaliq transcription	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Ḥafṣ Nastaliq transcription	base letters	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Ḥafṣ Nastaliq transcription	base letters	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Ḥafṣ Nastaliq transcription	base letters	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Ḥafṣ Nastaliq transcription	base letters	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Ḥafṣ Nastaliq transcription	base letters	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Ḥafṣ Nastaliq transcription	base letters	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Ḥafṣ Nastaliq transcription	base letters	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Ḥafṣ Nastaliq transcription	base letters	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Ḥafṣ Nastaliq transcription	base letters	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Ḥafṣ Nastaliq transcription	base letters	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Ḥafṣ Nastaliq transcription	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Ḥafṣ Nastaliq transcription	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Ḥafṣ Nastaliq transcription	base letters	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Ḥafṣ Nastaliq transcription	base letters	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Ḥafṣ Nastaliq transcription	base letters	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Ḥafṣ Nastaliq transcription	base letters	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Ḥafṣ Nastaliq transcription	base letters	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Ḥafṣ Nastaliq transcription	base letters	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Ḥafṣ Nastaliq transcription	base letters	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Ḥafṣ Nastaliq transcription	base letters	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Ḥafṣ Nastaliq transcription	base letters	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Ḥafṣ Nastaliq transcription	base letters	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Ḥafṣ Nastaliq transcription	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Ḥafṣ Nastaliq transcription	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Ḥafṣ Nastaliq transcription	base letters	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Ḥafṣ Nastaliq transcription	base letters	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Ḥafṣ Nastaliq transcription	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Ḥafṣ Nastaliq transcription	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Ḥafṣ Nastaliq transcription	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Ḥafṣ Nastaliq transcription	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Ḥafṣ Nastaliq transcription	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Ḥafṣ Nastaliq transcription	NFC written words	2	3	1	1	1	162/88	1	1	162/88	1	-74	1
+Ḥafṣ Nastaliq transcription	NFC written words	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	3	8	1	1	1	182/51	1	1	182/51	1	-131	1
+Ḥafṣ Nastaliq transcription	NFC written words	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Ḥafṣ Nastaliq transcription	NFC written words	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Ḥafṣ Nastaliq transcription	NFC written words	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Ḥafṣ Nastaliq transcription	NFC written words	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Ḥafṣ Nastaliq transcription	NFC written words	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Ḥafṣ Nastaliq transcription	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Ḥafṣ Nastaliq transcription	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Ḥafṣ Nastaliq transcription	NFC written words	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Ḥafṣ Nastaliq transcription	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Ḥafṣ Nastaliq transcription	NFC written words	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Ḥafṣ Nastaliq transcription	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Ḥafṣ Nastaliq transcription	NFC written words	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Ḥafṣ Nastaliq transcription	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Ḥafṣ Nastaliq transcription	NFC written words	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Ḥafṣ Nastaliq transcription	NFC written words	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Ḥafṣ Nastaliq transcription	NFC written words	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Ḥafṣ Nastaliq transcription	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Ḥafṣ Nastaliq transcription	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Ḥafṣ Nastaliq transcription	NFC written words	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Ḥafṣ Nastaliq transcription	NFC written words	17	25	1	1	1	48/9	1	1	48/9	1	-39	1
+Ḥafṣ Nastaliq transcription	NFC written words	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Ḥafṣ Nastaliq transcription	NFC written words	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Ḥafṣ Nastaliq transcription	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Ḥafṣ Nastaliq transcription	NFC written words	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Ḥafṣ Nastaliq transcription	NFC written words	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Ḥafṣ Nastaliq transcription	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Ḥafṣ Nastaliq transcription	NFC written words	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Ḥafṣ Nastaliq transcription	NFC written words	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Ḥafṣ Nastaliq transcription	NFC written words	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Ḥafṣ Nastaliq transcription	NFC written words	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Ḥafṣ Nastaliq transcription	NFC written words	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Ḥafṣ Nastaliq transcription	NFC written words	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Ḥafṣ Nastaliq transcription	NFC written words	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Ḥafṣ Nastaliq transcription	NFC written words	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Ḥafṣ Nastaliq transcription	NFC written words	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Ḥafṣ Nastaliq transcription	NFC written words	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Ḥafṣ Nastaliq transcription	NFC written words	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Ḥafṣ Nastaliq transcription	NFC written words	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Ḥafṣ Nastaliq transcription	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Ḥafṣ Nastaliq transcription	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Ḥafṣ Nastaliq transcription	NFC written words	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Ḥafṣ Nastaliq transcription	NFC written words	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Ḥafṣ Nastaliq transcription	NFC written words	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Ḥafṣ Nastaliq transcription	NFC written words	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Ḥafṣ Nastaliq transcription	NFC written words	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Ḥafṣ Nastaliq transcription	NFC written words	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Ḥafṣ Nastaliq transcription	NFC written words	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Ḥafṣ Nastaliq transcription	NFC written words	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Ḥafṣ Nastaliq transcription	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Ḥafṣ Nastaliq transcription	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Ḥafṣ Nastaliq transcription	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Ḥafṣ Nastaliq transcription	NFC written words	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Ḥafṣ Nastaliq transcription	NFC written words	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Ḥafṣ Nastaliq transcription	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Ḥafṣ Nastaliq transcription	NFC written words	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Ḥafṣ Nastaliq transcription	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Ḥafṣ Nastaliq transcription	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Ḥafṣ Nastaliq transcription	NFC written words	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Warsh	base letters	2	3	1	1	1	161/87	1	1	161/87	1	-74	1
+Warsh	base letters	2	31	1	1	1	4/4	1	1	4/4	1	0	1
+Warsh	base letters	3	8	1	1	1	182/52	1	1	182/52	1	-130	1
+Warsh	base letters	3	24	1	1	1	88/5	1	1	88/5	1	-83	1
+Warsh	base letters	6	21	1	1	1	11/41	1	1	11/41	1	30	1
+Warsh	base letters	6	36	1	1	1	5/45	1	1	5/45	1	40	1
+Warsh	base letters	6	39	1	1	1	16/13	1	1	16/13	1	-3	1
+Warsh	base letters	7	26	4	4	1	106/31, 107/32, 120/46, 121/47	1	4	106/31	2	-75, -74	1
+Warsh	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Warsh	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Warsh	base letters	9	66	1	1	1	74/9	1	1	74/9	1	-65	1
+Warsh	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Warsh	base letters	10	27	1	1	1	48/73	1	1	48/73	1	25	1
+Warsh	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Warsh	base letters	10	36	1	1	1	48/47	1	1	48/47	1	-1	1
+Warsh	base letters	10	67	1	1	1	48/26	1	1	48/26	1	-22	1
+Warsh	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Warsh	base letters	11	41	1	1	1	110/44	1	1	110/44	1	-66	1
+Warsh	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Warsh	base letters	15	38	7	7	1	29/71, 30/72, 34/76, 36/78, 37/79, 38/80, 40/82	1	7	29/71	7	42	1
+Warsh	base letters	15	51	2	2	1	57/31, 58/32	1	2	57/31	2	-26	1
+Warsh	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Warsh	base letters	16	30	1	1	1	55/33	1	1	55/33	1	-22	1
+Warsh	base letters	20	79	1	1	1	23/17	1	1	23/17	1	-6	1
+Warsh	base letters	21	27	1	1	1	38/73	1	1	38/73	1	35	1
+Warsh	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Warsh	base letters	21	36	1	1	1	38/47	1	1	38/47	1	9	1
+Warsh	base letters	21	67	1	1	1	38/26	1	1	38/26	1	-12	1
+Warsh	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Warsh	base letters	26	27	1	1	1	173/60	1	1	173/60	1	-113	1
+Warsh	base letters	26	28	1	1	1	1/1	1	1	1/1	1	0	1
+Warsh	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Warsh	base letters	26	44	1	1	1	147/49	1	1	147/49	1	-98	1
+Warsh	base letters	27	31	1	1	1	3/3	1	1	3/3	1	0	1
+Warsh	base letters	27	34	1	1	1	73/29	1	1	73/29	1	-44	1
+Warsh	base letters	27	36	1	1	1	73/47	1	1	73/47	1	-26	1
+Warsh	base letters	27	67	1	1	1	73/26	1	1	73/26	1	-47	1
+Warsh	base letters	34	36	1	1	1	29/47	1	1	29/47	1	18	1
+Warsh	base letters	34	67	1	1	1	29/26	1	1	29/26	1	-3	1
+Warsh	base letters	35	40	1	1	1	19/57	1	1	19/57	1	38	1
+Warsh	base letters	36	67	1	1	1	47/26	1	1	47/26	1	-21	1
+Warsh	base letters	37	52	1	1	1	27/23	1	1	27/23	1	-4	1
+Warsh	base letters	37	56	2	1	2	17/51	2	1	17/51, 43/14	1	-29, 34	1
+Warsh	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Warsh	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Warsh	base letters	38	81	1	1	1	85/27	1	1	85/27	1	-58	1
+Warsh	base letters	43	44	1	1	1	1/1	1	1	1/1	1	0	1
+Warsh	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Warsh	base letters	45	46	1	1	1	1/1	1	1	1/1	1	0	1
+Warsh	base letters	52	68	1	1	1	39/47	1	1	39/47	1	8	1
+Warsh	base letters	52	77	1	1	1	17/43	1	1	17/43	1	26	1
+Warsh	base letters	56	68	1	1	1	70/27	1	1	70/27	1	-43	1
+Warsh	base letters	56	69	3	2	1	83/43, 99/52	2	1	77/52, 83/43	1	-47, -40, -25	1
+Warsh	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Warsh	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Warsh	base letters	69	88	1	1	1	21/10	1	1	21/10	1	-11	1
+Warsh	base letters	69	101	1	1	1	20/6	1	1	20/6	1	-14	1
+Warsh	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Warsh	base letters	73	76	1	1	1	17/29	1	1	17/29	1	12	1
+Warsh	base letters	74	80	1	1	1	54/12	1	1	54/12	1	-42	1
+Warsh	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Warsh	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Warsh	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Warsh	NFC written words	2	31	1	1	1	4/4	1	1	4/4	1	0	1
+Warsh	NFC written words	3	8	1	1	1	182/52	1	1	182/52	1	-130	1
+Warsh	NFC written words	6	21	1	1	1	11/41	1	1	11/41	1	30	1
+Warsh	NFC written words	6	36	1	1	1	5/45	1	1	5/45	1	40	1
+Warsh	NFC written words	6	39	1	1	1	16/13	1	1	16/13	1	-3	1
+Warsh	NFC written words	7	26	3	3	1	106/31, 107/32, 121/47	1	3	106/31	2	-75	1
+Warsh	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Warsh	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Warsh	NFC written words	9	66	1	1	1	74/9	1	1	74/9	1	-65	1
+Warsh	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Warsh	NFC written words	10	27	1	1	1	48/73	1	1	48/73	1	25	1
+Warsh	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Warsh	NFC written words	10	36	1	1	1	48/47	1	1	48/47	1	-1	1
+Warsh	NFC written words	10	67	1	1	1	48/26	1	1	48/26	1	-22	1
+Warsh	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Warsh	NFC written words	11	41	1	1	1	110/44	1	1	110/44	1	-66	1
+Warsh	NFC written words	15	38	7	7	1	29/71, 30/72, 34/76, 36/78, 37/79, 38/80, 40/82	1	7	29/71	7	42	1
+Warsh	NFC written words	15	51	2	2	1	57/31, 58/32	1	2	57/31	2	-26	1
+Warsh	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Warsh	NFC written words	21	27	1	1	1	38/73	1	1	38/73	1	35	1
+Warsh	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Warsh	NFC written words	21	36	1	1	1	38/47	1	1	38/47	1	9	1
+Warsh	NFC written words	21	67	1	1	1	38/26	1	1	38/26	1	-12	1
+Warsh	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Warsh	NFC written words	26	27	1	1	1	173/60	1	1	173/60	1	-113	1
+Warsh	NFC written words	26	28	1	1	1	1/1	1	1	1/1	1	0	1
+Warsh	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Warsh	NFC written words	26	44	1	1	1	147/49	1	1	147/49	1	-98	1
+Warsh	NFC written words	27	31	1	1	1	3/3	1	1	3/3	1	0	1
+Warsh	NFC written words	27	34	1	1	1	73/29	1	1	73/29	1	-44	1
+Warsh	NFC written words	27	36	1	1	1	73/47	1	1	73/47	1	-26	1
+Warsh	NFC written words	27	67	1	1	1	73/26	1	1	73/26	1	-47	1
+Warsh	NFC written words	34	36	1	1	1	29/47	1	1	29/47	1	18	1
+Warsh	NFC written words	34	67	1	1	1	29/26	1	1	29/26	1	-3	1
+Warsh	NFC written words	35	40	1	1	1	19/57	1	1	19/57	1	38	1
+Warsh	NFC written words	36	67	1	1	1	47/26	1	1	47/26	1	-21	1
+Warsh	NFC written words	37	52	1	1	1	27/23	1	1	27/23	1	-4	1
+Warsh	NFC written words	37	56	1	1	1	17/51	1	1	17/51	1	34	1
+Warsh	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Warsh	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Warsh	NFC written words	43	44	1	1	1	1/1	1	1	1/1	1	0	1
+Warsh	NFC written words	45	46	1	1	1	1/1	1	1	1/1	1	0	1
+Warsh	NFC written words	52	68	1	1	1	39/47	1	1	39/47	1	8	1
+Warsh	NFC written words	56	68	1	1	1	70/27	1	1	70/27	1	-43	1
+Warsh	NFC written words	56	69	3	2	1	83/43, 99/52	2	1	77/52, 83/43	1	-47, -40, -25	1
+Warsh	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Warsh	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Warsh	NFC written words	69	88	1	1	1	21/10	1	1	21/10	1	-11	1
+Warsh	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Qālūn	base letters	2	3	1	1	1	161/87	1	1	161/87	1	-74	1
+Qālūn	base letters	2	31	1	1	1	4/4	1	1	4/4	1	0	1
+Qālūn	base letters	3	8	1	1	1	182/52	1	1	182/52	1	-130	1
+Qālūn	base letters	3	24	1	1	1	88/5	1	1	88/5	1	-83	1
+Qālūn	base letters	6	21	1	1	1	11/41	1	1	11/41	1	30	1
+Qālūn	base letters	6	36	1	1	1	5/45	1	1	5/45	1	40	1
+Qālūn	base letters	6	39	1	1	1	16/13	1	1	16/13	1	-3	1
+Qālūn	base letters	7	26	4	4	1	106/31, 107/32, 120/46, 121/47	1	4	106/31	2	-75, -74	1
+Qālūn	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Qālūn	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Qālūn	base letters	9	66	1	1	1	74/9	1	1	74/9	1	-65	1
+Qālūn	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Qālūn	base letters	10	27	1	1	1	48/73	1	1	48/73	1	25	1
+Qālūn	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Qālūn	base letters	10	36	1	1	1	48/47	1	1	48/47	1	-1	1
+Qālūn	base letters	10	67	1	1	1	48/26	1	1	48/26	1	-22	1
+Qālūn	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Qālūn	base letters	11	41	1	1	1	110/44	1	1	110/44	1	-66	1
+Qālūn	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Qālūn	base letters	15	38	7	7	1	29/71, 30/72, 34/76, 36/78, 37/79, 38/80, 40/82	1	7	29/71	7	42	1
+Qālūn	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Qālūn	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Qālūn	base letters	16	30	1	1	1	55/33	1	1	55/33	1	-22	1
+Qālūn	base letters	20	79	1	1	1	23/17	1	1	23/17	1	-6	1
+Qālūn	base letters	21	27	1	1	1	38/73	1	1	38/73	1	35	1
+Qālūn	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Qālūn	base letters	21	36	1	1	1	38/47	1	1	38/47	1	9	1
+Qālūn	base letters	21	67	1	1	1	38/26	1	1	38/26	1	-12	1
+Qālūn	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Qālūn	base letters	26	27	1	1	1	173/60	1	1	173/60	1	-113	1
+Qālūn	base letters	26	28	1	1	1	1/1	1	1	1/1	1	0	1
+Qālūn	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Qālūn	base letters	26	44	1	1	1	147/49	1	1	147/49	1	-98	1
+Qālūn	base letters	27	31	1	1	1	3/3	1	1	3/3	1	0	1
+Qālūn	base letters	27	34	1	1	1	73/29	1	1	73/29	1	-44	1
+Qālūn	base letters	27	36	1	1	1	73/47	1	1	73/47	1	-26	1
+Qālūn	base letters	27	67	1	1	1	73/26	1	1	73/26	1	-47	1
+Qālūn	base letters	34	36	1	1	1	29/47	1	1	29/47	1	18	1
+Qālūn	base letters	34	67	1	1	1	29/26	1	1	29/26	1	-3	1
+Qālūn	base letters	35	40	1	1	1	19/57	1	1	19/57	1	38	1
+Qālūn	base letters	36	67	1	1	1	47/26	1	1	47/26	1	-21	1
+Qālūn	base letters	37	52	1	1	1	27/23	1	1	27/23	1	-4	1
+Qālūn	base letters	37	56	2	1	2	17/51	2	1	17/51, 43/14	1	-29, 34	1
+Qālūn	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Qālūn	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Qālūn	base letters	38	81	1	1	1	85/27	1	1	85/27	1	-58	1
+Qālūn	base letters	43	44	1	1	1	1/1	1	1	1/1	1	0	1
+Qālūn	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Qālūn	base letters	45	46	1	1	1	1/1	1	1	1/1	1	0	1
+Qālūn	base letters	52	68	2	2	1	38/46, 39/47	1	2	38/46	2	8	1
+Qālūn	base letters	52	77	1	1	1	17/43	1	1	17/43	1	26	1
+Qālūn	base letters	56	68	1	1	1	70/27	1	1	70/27	1	-43	1
+Qālūn	base letters	56	69	3	2	1	83/43, 99/52	2	1	77/52, 83/43	1	-47, -40, -25	1
+Qālūn	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Qālūn	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Qālūn	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Qālūn	base letters	69	88	1	1	1	21/10	1	1	21/10	1	-11	1
+Qālūn	base letters	69	101	1	1	1	20/6	1	1	20/6	1	-14	1
+Qālūn	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Qālūn	base letters	73	76	1	1	1	17/29	1	1	17/29	1	12	1
+Qālūn	base letters	74	80	1	1	1	54/12	1	1	54/12	1	-42	1
+Qālūn	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Qālūn	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Qālūn	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Qālūn	NFC written words	2	31	1	1	1	4/4	1	1	4/4	1	0	1
+Qālūn	NFC written words	3	8	1	1	1	182/52	1	1	182/52	1	-130	1
+Qālūn	NFC written words	6	21	1	1	1	11/41	1	1	11/41	1	30	1
+Qālūn	NFC written words	6	36	1	1	1	5/45	1	1	5/45	1	40	1
+Qālūn	NFC written words	6	39	1	1	1	16/13	1	1	16/13	1	-3	1
+Qālūn	NFC written words	7	26	3	3	1	106/31, 107/32, 121/47	1	3	106/31	2	-75	1
+Qālūn	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Qālūn	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Qālūn	NFC written words	9	66	1	1	1	74/9	1	1	74/9	1	-65	1
+Qālūn	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Qālūn	NFC written words	10	27	1	1	1	48/73	1	1	48/73	1	25	1
+Qālūn	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Qālūn	NFC written words	10	36	1	1	1	48/47	1	1	48/47	1	-1	1
+Qālūn	NFC written words	10	67	1	1	1	48/26	1	1	48/26	1	-22	1
+Qālūn	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Qālūn	NFC written words	11	41	1	1	1	110/44	1	1	110/44	1	-66	1
+Qālūn	NFC written words	15	38	7	7	1	29/71, 30/72, 34/76, 36/78, 37/79, 38/80, 40/82	1	7	29/71	7	42	1
+Qālūn	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Qālūn	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Qālūn	NFC written words	21	27	1	1	1	38/73	1	1	38/73	1	35	1
+Qālūn	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Qālūn	NFC written words	21	36	1	1	1	38/47	1	1	38/47	1	9	1
+Qālūn	NFC written words	21	67	1	1	1	38/26	1	1	38/26	1	-12	1
+Qālūn	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Qālūn	NFC written words	26	27	1	1	1	173/60	1	1	173/60	1	-113	1
+Qālūn	NFC written words	26	28	1	1	1	1/1	1	1	1/1	1	0	1
+Qālūn	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Qālūn	NFC written words	26	44	1	1	1	147/49	1	1	147/49	1	-98	1
+Qālūn	NFC written words	27	31	1	1	1	3/3	1	1	3/3	1	0	1
+Qālūn	NFC written words	27	34	1	1	1	73/29	1	1	73/29	1	-44	1
+Qālūn	NFC written words	27	36	1	1	1	73/47	1	1	73/47	1	-26	1
+Qālūn	NFC written words	27	67	1	1	1	73/26	1	1	73/26	1	-47	1
+Qālūn	NFC written words	34	36	1	1	1	29/47	1	1	29/47	1	18	1
+Qālūn	NFC written words	34	67	1	1	1	29/26	1	1	29/26	1	-3	1
+Qālūn	NFC written words	35	40	1	1	1	19/57	1	1	19/57	1	38	1
+Qālūn	NFC written words	36	67	1	1	1	47/26	1	1	47/26	1	-21	1
+Qālūn	NFC written words	37	52	1	1	1	27/23	1	1	27/23	1	-4	1
+Qālūn	NFC written words	37	56	1	1	1	17/51	1	1	17/51	1	34	1
+Qālūn	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Qālūn	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Qālūn	NFC written words	43	44	1	1	1	1/1	1	1	1/1	1	0	1
+Qālūn	NFC written words	45	46	1	1	1	1/1	1	1	1/1	1	0	1
+Qālūn	NFC written words	52	68	2	2	1	38/46, 39/47	1	2	38/46	2	8	1
+Qālūn	NFC written words	56	68	1	1	1	70/27	1	1	70/27	1	-43	1
+Qālūn	NFC written words	56	69	3	2	1	83/43, 99/52	2	1	77/52, 83/43	1	-47, -40, -25	1
+Qālūn	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Qālūn	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Qālūn	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Qālūn	NFC written words	69	88	1	1	1	21/10	1	1	21/10	1	-11	1
+Qālūn	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Shuʿbah	base letters	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Shuʿbah	base letters	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Shuʿbah	base letters	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Shuʿbah	base letters	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Shuʿbah	base letters	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Shuʿbah	base letters	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Shuʿbah	base letters	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Shuʿbah	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Shuʿbah	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Shuʿbah	base letters	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Shuʿbah	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Shuʿbah	base letters	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Shuʿbah	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Shuʿbah	base letters	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Shuʿbah	base letters	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Shuʿbah	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Shuʿbah	base letters	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Shuʿbah	base letters	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Shuʿbah	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Shuʿbah	base letters	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Shuʿbah	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Shuʿbah	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Shuʿbah	base letters	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Shuʿbah	base letters	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Shuʿbah	base letters	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Shuʿbah	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Shuʿbah	base letters	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Shuʿbah	base letters	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Shuʿbah	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Shuʿbah	base letters	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Shuʿbah	base letters	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Shuʿbah	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Shuʿbah	base letters	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Shuʿbah	base letters	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Shuʿbah	base letters	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Shuʿbah	base letters	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Shuʿbah	base letters	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Shuʿbah	base letters	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Shuʿbah	base letters	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Shuʿbah	base letters	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Shuʿbah	base letters	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Shuʿbah	base letters	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Shuʿbah	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Shuʿbah	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Shuʿbah	base letters	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Shuʿbah	base letters	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Shuʿbah	base letters	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Shuʿbah	base letters	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Shuʿbah	base letters	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Shuʿbah	base letters	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Shuʿbah	base letters	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Shuʿbah	base letters	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Shuʿbah	base letters	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Shuʿbah	base letters	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Shuʿbah	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Shuʿbah	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Shuʿbah	base letters	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Shuʿbah	base letters	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Shuʿbah	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Shuʿbah	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Shuʿbah	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Shuʿbah	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Shuʿbah	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Shuʿbah	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Shuʿbah	NFC written words	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Shuʿbah	NFC written words	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Shuʿbah	NFC written words	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Shuʿbah	NFC written words	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Shuʿbah	NFC written words	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Shuʿbah	NFC written words	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Shuʿbah	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Shuʿbah	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Shuʿbah	NFC written words	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Shuʿbah	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Shuʿbah	NFC written words	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Shuʿbah	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Shuʿbah	NFC written words	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Shuʿbah	NFC written words	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Shuʿbah	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Shuʿbah	NFC written words	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Shuʿbah	NFC written words	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Shuʿbah	NFC written words	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Shuʿbah	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Shuʿbah	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Shuʿbah	NFC written words	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Shuʿbah	NFC written words	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Shuʿbah	NFC written words	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Shuʿbah	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Shuʿbah	NFC written words	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Shuʿbah	NFC written words	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Shuʿbah	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Shuʿbah	NFC written words	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Shuʿbah	NFC written words	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Shuʿbah	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Shuʿbah	NFC written words	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Shuʿbah	NFC written words	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Shuʿbah	NFC written words	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Shuʿbah	NFC written words	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Shuʿbah	NFC written words	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Shuʿbah	NFC written words	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Shuʿbah	NFC written words	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Shuʿbah	NFC written words	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Shuʿbah	NFC written words	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Shuʿbah	NFC written words	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Shuʿbah	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Shuʿbah	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Shuʿbah	NFC written words	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Shuʿbah	NFC written words	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Shuʿbah	NFC written words	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Shuʿbah	NFC written words	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Shuʿbah	NFC written words	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Shuʿbah	NFC written words	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Shuʿbah	NFC written words	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Shuʿbah	NFC written words	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Shuʿbah	NFC written words	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Shuʿbah	NFC written words	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Shuʿbah	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Shuʿbah	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Shuʿbah	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Shuʿbah	NFC written words	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Shuʿbah	NFC written words	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Shuʿbah	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Shuʿbah	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Shuʿbah	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Al-Dūrī from Abū ʿAmr	base letters	2	3	1	1	1	161/87	1	1	161/87	1	-74	1
+Al-Dūrī from Abū ʿAmr	base letters	2	31	1	1	1	4/4	1	1	4/4	1	0	1
+Al-Dūrī from Abū ʿAmr	base letters	3	24	1	1	1	88/5	1	1	88/5	1	-83	1
+Al-Dūrī from Abū ʿAmr	base letters	6	21	1	1	1	11/41	1	1	11/41	1	30	1
+Al-Dūrī from Abū ʿAmr	base letters	6	36	1	1	1	5/45	1	1	5/45	1	40	1
+Al-Dūrī from Abū ʿAmr	base letters	6	39	1	1	1	16/13	1	1	16/13	1	-3	1
+Al-Dūrī from Abū ʿAmr	base letters	7	26	4	4	1	106/31, 107/32, 120/46, 121/47	1	4	106/31	2	-75, -74	1
+Al-Dūrī from Abū ʿAmr	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Al-Dūrī from Abū ʿAmr	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Al-Dūrī from Abū ʿAmr	base letters	9	66	1	1	1	74/9	1	1	74/9	1	-65	1
+Al-Dūrī from Abū ʿAmr	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Al-Dūrī from Abū ʿAmr	base letters	10	27	1	1	1	48/73	1	1	48/73	1	25	1
+Al-Dūrī from Abū ʿAmr	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Al-Dūrī from Abū ʿAmr	base letters	10	36	1	1	1	48/47	1	1	48/47	1	-1	1
+Al-Dūrī from Abū ʿAmr	base letters	10	67	1	1	1	48/26	1	1	48/26	1	-22	1
+Al-Dūrī from Abū ʿAmr	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Al-Dūrī from Abū ʿAmr	base letters	11	41	1	1	1	110/44	1	1	110/44	1	-66	1
+Al-Dūrī from Abū ʿAmr	base letters	14	35	1	1	1	23/17	1	1	23/17	1	-6	1
+Al-Dūrī from Abū ʿAmr	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Al-Dūrī from Abū ʿAmr	base letters	15	38	7	7	1	29/71, 30/72, 34/76, 36/78, 37/79, 38/80, 40/82	1	7	29/71	7	42	1
+Al-Dūrī from Abū ʿAmr	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Al-Dūrī from Abū ʿAmr	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Al-Dūrī from Abū ʿAmr	base letters	16	30	1	1	1	55/33	1	1	55/33	1	-22	1
+Al-Dūrī from Abū ʿAmr	base letters	20	79	1	1	1	23/17	1	1	23/17	1	-6	1
+Al-Dūrī from Abū ʿAmr	base letters	21	27	1	1	1	38/73	1	1	38/73	1	35	1
+Al-Dūrī from Abū ʿAmr	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Al-Dūrī from Abū ʿAmr	base letters	21	36	1	1	1	38/47	1	1	38/47	1	9	1
+Al-Dūrī from Abū ʿAmr	base letters	21	67	1	1	1	38/26	1	1	38/26	1	-12	1
+Al-Dūrī from Abū ʿAmr	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Al-Dūrī from Abū ʿAmr	base letters	26	27	1	1	1	173/60	1	1	173/60	1	-113	1
+Al-Dūrī from Abū ʿAmr	base letters	26	28	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Dūrī from Abū ʿAmr	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Al-Dūrī from Abū ʿAmr	base letters	26	44	1	1	1	147/49	1	1	147/49	1	-98	1
+Al-Dūrī from Abū ʿAmr	base letters	27	31	1	1	1	3/3	1	1	3/3	1	0	1
+Al-Dūrī from Abū ʿAmr	base letters	27	34	1	1	1	73/29	1	1	73/29	1	-44	1
+Al-Dūrī from Abū ʿAmr	base letters	27	36	1	1	1	73/47	1	1	73/47	1	-26	1
+Al-Dūrī from Abū ʿAmr	base letters	27	67	1	1	1	73/26	1	1	73/26	1	-47	1
+Al-Dūrī from Abū ʿAmr	base letters	34	36	1	1	1	29/47	1	1	29/47	1	18	1
+Al-Dūrī from Abū ʿAmr	base letters	34	67	1	1	1	29/26	1	1	29/26	1	-3	1
+Al-Dūrī from Abū ʿAmr	base letters	36	67	1	1	1	47/26	1	1	47/26	1	-21	1
+Al-Dūrī from Abū ʿAmr	base letters	37	52	1	1	1	27/23	1	1	27/23	1	-4	1
+Al-Dūrī from Abū ʿAmr	base letters	37	56	2	1	2	17/51	2	1	17/51, 43/14	1	-29, 34	1
+Al-Dūrī from Abū ʿAmr	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Al-Dūrī from Abū ʿAmr	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Al-Dūrī from Abū ʿAmr	base letters	38	81	1	1	1	85/27	1	1	85/27	1	-58	1
+Al-Dūrī from Abū ʿAmr	base letters	43	44	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Dūrī from Abū ʿAmr	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Al-Dūrī from Abū ʿAmr	base letters	45	46	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Dūrī from Abū ʿAmr	base letters	52	68	2	2	1	38/46, 39/47	1	2	38/46	2	8	1
+Al-Dūrī from Abū ʿAmr	base letters	52	77	1	1	1	17/43	1	1	17/43	1	26	1
+Al-Dūrī from Abū ʿAmr	base letters	56	68	1	1	1	70/27	1	1	70/27	1	-43	1
+Al-Dūrī from Abū ʿAmr	base letters	56	69	3	2	1	83/43, 99/52	2	1	77/52, 83/43	1	-47, -40, -25	1
+Al-Dūrī from Abū ʿAmr	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Dūrī from Abū ʿAmr	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Al-Dūrī from Abū ʿAmr	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Al-Dūrī from Abū ʿAmr	base letters	69	88	1	1	1	21/10	1	1	21/10	1	-11	1
+Al-Dūrī from Abū ʿAmr	base letters	69	101	1	1	1	20/6	1	1	20/6	1	-14	1
+Al-Dūrī from Abū ʿAmr	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Al-Dūrī from Abū ʿAmr	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Al-Dūrī from Abū ʿAmr	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Al-Dūrī from Abū ʿAmr	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Al-Dūrī from Abū ʿAmr	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Al-Dūrī from Abū ʿAmr	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Al-Dūrī from Abū ʿAmr	NFC written words	2	3	1	1	1	161/87	1	1	161/87	1	-74	1
+Al-Dūrī from Abū ʿAmr	NFC written words	2	31	1	1	1	4/4	1	1	4/4	1	0	1
+Al-Dūrī from Abū ʿAmr	NFC written words	6	21	1	1	1	11/41	1	1	11/41	1	30	1
+Al-Dūrī from Abū ʿAmr	NFC written words	6	36	1	1	1	5/45	1	1	5/45	1	40	1
+Al-Dūrī from Abū ʿAmr	NFC written words	6	39	1	1	1	16/13	1	1	16/13	1	-3	1
+Al-Dūrī from Abū ʿAmr	NFC written words	7	26	4	4	1	106/31, 107/32, 120/46, 121/47	1	4	106/31	2	-75, -74	1
+Al-Dūrī from Abū ʿAmr	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Al-Dūrī from Abū ʿAmr	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Al-Dūrī from Abū ʿAmr	NFC written words	9	66	1	1	1	74/9	1	1	74/9	1	-65	1
+Al-Dūrī from Abū ʿAmr	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Al-Dūrī from Abū ʿAmr	NFC written words	10	27	1	1	1	48/73	1	1	48/73	1	25	1
+Al-Dūrī from Abū ʿAmr	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Al-Dūrī from Abū ʿAmr	NFC written words	10	36	1	1	1	48/47	1	1	48/47	1	-1	1
+Al-Dūrī from Abū ʿAmr	NFC written words	10	67	1	1	1	48/26	1	1	48/26	1	-22	1
+Al-Dūrī from Abū ʿAmr	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Al-Dūrī from Abū ʿAmr	NFC written words	14	35	1	1	1	23/17	1	1	23/17	1	-6	1
+Al-Dūrī from Abū ʿAmr	NFC written words	15	38	7	7	1	29/71, 30/72, 34/76, 36/78, 37/79, 38/80, 40/82	1	7	29/71	7	42	1
+Al-Dūrī from Abū ʿAmr	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Al-Dūrī from Abū ʿAmr	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Al-Dūrī from Abū ʿAmr	NFC written words	16	30	1	1	1	55/33	1	1	55/33	1	-22	1
+Al-Dūrī from Abū ʿAmr	NFC written words	20	79	1	1	1	23/17	1	1	23/17	1	-6	1
+Al-Dūrī from Abū ʿAmr	NFC written words	21	27	1	1	1	38/73	1	1	38/73	1	35	1
+Al-Dūrī from Abū ʿAmr	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Al-Dūrī from Abū ʿAmr	NFC written words	21	36	1	1	1	38/47	1	1	38/47	1	9	1
+Al-Dūrī from Abū ʿAmr	NFC written words	21	67	1	1	1	38/26	1	1	38/26	1	-12	1
+Al-Dūrī from Abū ʿAmr	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Al-Dūrī from Abū ʿAmr	NFC written words	26	27	1	1	1	173/60	1	1	173/60	1	-113	1
+Al-Dūrī from Abū ʿAmr	NFC written words	26	28	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Dūrī from Abū ʿAmr	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Al-Dūrī from Abū ʿAmr	NFC written words	26	44	1	1	1	147/49	1	1	147/49	1	-98	1
+Al-Dūrī from Abū ʿAmr	NFC written words	27	31	1	1	1	3/3	1	1	3/3	1	0	1
+Al-Dūrī from Abū ʿAmr	NFC written words	27	34	1	1	1	73/29	1	1	73/29	1	-44	1
+Al-Dūrī from Abū ʿAmr	NFC written words	27	36	1	1	1	73/47	1	1	73/47	1	-26	1
+Al-Dūrī from Abū ʿAmr	NFC written words	27	67	1	1	1	73/26	1	1	73/26	1	-47	1
+Al-Dūrī from Abū ʿAmr	NFC written words	34	36	1	1	1	29/47	1	1	29/47	1	18	1
+Al-Dūrī from Abū ʿAmr	NFC written words	34	67	1	1	1	29/26	1	1	29/26	1	-3	1
+Al-Dūrī from Abū ʿAmr	NFC written words	36	67	1	1	1	47/26	1	1	47/26	1	-21	1
+Al-Dūrī from Abū ʿAmr	NFC written words	37	52	1	1	1	27/23	1	1	27/23	1	-4	1
+Al-Dūrī from Abū ʿAmr	NFC written words	37	56	2	1	2	17/51	2	1	17/51, 43/14	1	-29, 34	1
+Al-Dūrī from Abū ʿAmr	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Al-Dūrī from Abū ʿAmr	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Al-Dūrī from Abū ʿAmr	NFC written words	38	81	1	1	1	85/27	1	1	85/27	1	-58	1
+Al-Dūrī from Abū ʿAmr	NFC written words	43	44	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Dūrī from Abū ʿAmr	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Al-Dūrī from Abū ʿAmr	NFC written words	45	46	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Dūrī from Abū ʿAmr	NFC written words	52	68	2	2	1	38/46, 39/47	1	2	38/46	2	8	1
+Al-Dūrī from Abū ʿAmr	NFC written words	52	77	1	1	1	17/43	1	1	17/43	1	26	1
+Al-Dūrī from Abū ʿAmr	NFC written words	56	68	1	1	1	70/27	1	1	70/27	1	-43	1
+Al-Dūrī from Abū ʿAmr	NFC written words	56	69	3	2	1	83/43, 99/52	2	1	77/52, 83/43	1	-47, -40, -25	1
+Al-Dūrī from Abū ʿAmr	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Dūrī from Abū ʿAmr	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Al-Dūrī from Abū ʿAmr	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Al-Dūrī from Abū ʿAmr	NFC written words	69	88	1	1	1	21/10	1	1	21/10	1	-11	1
+Al-Dūrī from Abū ʿAmr	NFC written words	69	101	1	1	1	20/6	1	1	20/6	1	-14	1
+Al-Dūrī from Abū ʿAmr	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Al-Dūrī from Abū ʿAmr	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Al-Dūrī from Abū ʿAmr	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Al-Sūsī	base letters	2	3	1	1	1	161/87	1	1	161/87	1	-74	1
+Al-Sūsī	base letters	2	31	1	1	1	4/4	1	1	4/4	1	0	1
+Al-Sūsī	base letters	3	24	1	1	1	88/5	1	1	88/5	1	-83	1
+Al-Sūsī	base letters	6	21	1	1	1	11/41	1	1	11/41	1	30	1
+Al-Sūsī	base letters	6	36	1	1	1	5/45	1	1	5/45	1	40	1
+Al-Sūsī	base letters	6	39	1	1	1	16/13	1	1	16/13	1	-3	1
+Al-Sūsī	base letters	7	26	4	4	1	106/31, 107/32, 120/46, 121/47	1	4	106/31	2	-75, -74	1
+Al-Sūsī	base letters	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Al-Sūsī	base letters	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Al-Sūsī	base letters	9	66	1	1	1	74/9	1	1	74/9	1	-65	1
+Al-Sūsī	base letters	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Al-Sūsī	base letters	10	27	1	1	1	48/73	1	1	48/73	1	25	1
+Al-Sūsī	base letters	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Al-Sūsī	base letters	10	36	1	1	1	48/47	1	1	48/47	1	-1	1
+Al-Sūsī	base letters	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Al-Sūsī	base letters	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Al-Sūsī	base letters	11	41	1	1	1	110/44	1	1	110/44	1	-66	1
+Al-Sūsī	base letters	14	35	1	1	1	23/17	1	1	23/17	1	-6	1
+Al-Sūsī	base letters	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Al-Sūsī	base letters	15	38	7	7	1	29/71, 30/72, 34/76, 36/78, 37/79, 38/80, 40/82	1	7	29/71	7	42	1
+Al-Sūsī	base letters	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Al-Sūsī	base letters	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Al-Sūsī	base letters	16	30	1	1	1	55/33	1	1	55/33	1	-22	1
+Al-Sūsī	base letters	20	79	1	1	1	23/17	1	1	23/17	1	-6	1
+Al-Sūsī	base letters	21	27	1	1	1	38/73	1	1	38/73	1	35	1
+Al-Sūsī	base letters	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Al-Sūsī	base letters	21	36	1	1	1	38/47	1	1	38/47	1	9	1
+Al-Sūsī	base letters	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Al-Sūsī	base letters	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Al-Sūsī	base letters	26	27	1	1	1	173/60	1	1	173/60	1	-113	1
+Al-Sūsī	base letters	26	28	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Sūsī	base letters	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Al-Sūsī	base letters	26	44	1	1	1	147/49	1	1	147/49	1	-98	1
+Al-Sūsī	base letters	27	31	1	1	1	3/3	1	1	3/3	1	0	1
+Al-Sūsī	base letters	27	34	1	1	1	73/29	1	1	73/29	1	-44	1
+Al-Sūsī	base letters	27	36	1	1	1	73/47	1	1	73/47	1	-26	1
+Al-Sūsī	base letters	27	67	1	1	1	73/25	1	1	73/25	1	-48	1
+Al-Sūsī	base letters	34	36	1	1	1	29/47	1	1	29/47	1	18	1
+Al-Sūsī	base letters	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Al-Sūsī	base letters	36	67	1	1	1	47/25	1	1	47/25	1	-22	1
+Al-Sūsī	base letters	37	52	1	1	1	27/23	1	1	27/23	1	-4	1
+Al-Sūsī	base letters	37	56	2	1	2	17/51	2	1	17/51, 43/14	1	-29, 34	1
+Al-Sūsī	base letters	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Al-Sūsī	base letters	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Al-Sūsī	base letters	38	81	1	1	1	85/27	1	1	85/27	1	-58	1
+Al-Sūsī	base letters	43	44	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Sūsī	base letters	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Al-Sūsī	base letters	45	46	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Sūsī	base letters	52	68	2	2	1	38/46, 39/47	1	2	38/46	2	8	1
+Al-Sūsī	base letters	52	77	1	1	1	17/43	1	1	17/43	1	26	1
+Al-Sūsī	base letters	56	68	1	1	1	70/27	1	1	70/27	1	-43	1
+Al-Sūsī	base letters	56	69	3	2	1	83/43, 99/52	2	1	77/52, 83/43	1	-47, -40, -25	1
+Al-Sūsī	base letters	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Sūsī	base letters	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Al-Sūsī	base letters	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Al-Sūsī	base letters	69	88	1	1	1	21/10	1	1	21/10	1	-11	1
+Al-Sūsī	base letters	69	101	1	1	1	20/6	1	1	20/6	1	-14	1
+Al-Sūsī	base letters	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Al-Sūsī	base letters	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Al-Sūsī	base letters	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Al-Sūsī	base letters	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Al-Sūsī	base letters	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Al-Sūsī	base letters	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Al-Sūsī	NFC written words	2	3	1	1	1	161/87	1	1	161/87	1	-74	1
+Al-Sūsī	NFC written words	2	31	1	1	1	4/4	1	1	4/4	1	0	1
+Al-Sūsī	NFC written words	6	21	1	1	1	11/41	1	1	11/41	1	30	1
+Al-Sūsī	NFC written words	6	36	1	1	1	5/45	1	1	5/45	1	40	1
+Al-Sūsī	NFC written words	6	39	1	1	1	16/13	1	1	16/13	1	-3	1
+Al-Sūsī	NFC written words	7	26	4	4	1	106/31, 107/32, 120/46, 121/47	1	4	106/31	2	-75, -74	1
+Al-Sūsī	NFC written words	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Al-Sūsī	NFC written words	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Al-Sūsī	NFC written words	9	66	1	1	1	74/9	1	1	74/9	1	-65	1
+Al-Sūsī	NFC written words	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Al-Sūsī	NFC written words	10	27	1	1	1	48/73	1	1	48/73	1	25	1
+Al-Sūsī	NFC written words	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Al-Sūsī	NFC written words	10	36	1	1	1	48/47	1	1	48/47	1	-1	1
+Al-Sūsī	NFC written words	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Al-Sūsī	NFC written words	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Al-Sūsī	NFC written words	11	41	1	1	1	110/44	1	1	110/44	1	-66	1
+Al-Sūsī	NFC written words	14	35	1	1	1	23/17	1	1	23/17	1	-6	1
+Al-Sūsī	NFC written words	15	38	7	7	1	29/71, 30/72, 34/76, 36/78, 37/79, 38/80, 40/82	1	7	29/71	7	42	1
+Al-Sūsī	NFC written words	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Al-Sūsī	NFC written words	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Al-Sūsī	NFC written words	16	30	1	1	1	55/33	1	1	55/33	1	-22	1
+Al-Sūsī	NFC written words	20	79	1	1	1	23/17	1	1	23/17	1	-6	1
+Al-Sūsī	NFC written words	21	27	1	1	1	38/73	1	1	38/73	1	35	1
+Al-Sūsī	NFC written words	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Al-Sūsī	NFC written words	21	36	1	1	1	38/47	1	1	38/47	1	9	1
+Al-Sūsī	NFC written words	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Al-Sūsī	NFC written words	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Al-Sūsī	NFC written words	26	27	1	1	1	173/60	1	1	173/60	1	-113	1
+Al-Sūsī	NFC written words	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Al-Sūsī	NFC written words	26	44	1	1	1	147/49	1	1	147/49	1	-98	1
+Al-Sūsī	NFC written words	27	31	1	1	1	3/3	1	1	3/3	1	0	1
+Al-Sūsī	NFC written words	27	34	1	1	1	73/29	1	1	73/29	1	-44	1
+Al-Sūsī	NFC written words	27	36	1	1	1	73/47	1	1	73/47	1	-26	1
+Al-Sūsī	NFC written words	27	67	1	1	1	73/25	1	1	73/25	1	-48	1
+Al-Sūsī	NFC written words	34	36	1	1	1	29/47	1	1	29/47	1	18	1
+Al-Sūsī	NFC written words	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Al-Sūsī	NFC written words	36	67	1	1	1	47/25	1	1	47/25	1	-22	1
+Al-Sūsī	NFC written words	37	52	1	1	1	27/23	1	1	27/23	1	-4	1
+Al-Sūsī	NFC written words	37	56	2	1	2	17/51	2	1	17/51, 43/14	1	-29, 34	1
+Al-Sūsī	NFC written words	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Al-Sūsī	NFC written words	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Al-Sūsī	NFC written words	38	81	1	1	1	85/27	1	1	85/27	1	-58	1
+Al-Sūsī	NFC written words	43	44	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Sūsī	NFC written words	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Al-Sūsī	NFC written words	52	68	2	2	1	38/46, 39/47	1	2	38/46	2	8	1
+Al-Sūsī	NFC written words	52	77	1	1	1	17/43	1	1	17/43	1	26	1
+Al-Sūsī	NFC written words	56	68	1	1	1	70/27	1	1	70/27	1	-43	1
+Al-Sūsī	NFC written words	56	69	3	2	1	83/43, 99/52	2	1	77/52, 83/43	1	-47, -40, -25	1
+Al-Sūsī	NFC written words	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Al-Sūsī	NFC written words	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Al-Sūsī	NFC written words	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Al-Sūsī	NFC written words	69	88	1	1	1	21/10	1	1	21/10	1	-11	1
+Al-Sūsī	NFC written words	69	101	1	1	1	20/6	1	1	20/6	1	-14	1
+Al-Sūsī	NFC written words	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Al-Sūsī	NFC written words	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Al-Sūsī	NFC written words	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Quranic Arabic Corpus v0.4	written Buckwalter	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Quranic Arabic Corpus v0.4	written Buckwalter	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Quranic Arabic Corpus v0.4	written Buckwalter	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Quranic Arabic Corpus v0.4	written Buckwalter	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Quranic Arabic Corpus v0.4	written Buckwalter	7	26	4	4	1	107/32, 108/33, 121/47, 122/48	1	4	107/32	2	-75, -74	1
+Quranic Arabic Corpus v0.4	written Buckwalter	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Quranic Arabic Corpus v0.4	written Buckwalter	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Quranic Arabic Corpus v0.4	written Buckwalter	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Quranic Arabic Corpus v0.4	written Buckwalter	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Quranic Arabic Corpus v0.4	written Buckwalter	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Quranic Arabic Corpus v0.4	written Buckwalter	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Quranic Arabic Corpus v0.4	written Buckwalter	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Quranic Arabic Corpus v0.4	written Buckwalter	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Quranic Arabic Corpus v0.4	written Buckwalter	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Quranic Arabic Corpus v0.4	written Buckwalter	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Quranic Arabic Corpus v0.4	written Buckwalter	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Quranic Arabic Corpus v0.4	written Buckwalter	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Quranic Arabic Corpus v0.4	written Buckwalter	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Quranic Arabic Corpus v0.4	written Buckwalter	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Quranic Arabic Corpus v0.4	written Buckwalter	20	79	1	1	1	24/17	1	1	24/17	1	-7	1
+Quranic Arabic Corpus v0.4	written Buckwalter	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Quranic Arabic Corpus v0.4	written Buckwalter	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Quranic Arabic Corpus v0.4	written Buckwalter	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Quranic Arabic Corpus v0.4	written Buckwalter	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Quranic Arabic Corpus v0.4	written Buckwalter	23	70	4	4	1	5/29, 6/30, 7/31, 8/32	1	4	5/29	4	24	1
+Quranic Arabic Corpus v0.4	written Buckwalter	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Quranic Arabic Corpus v0.4	written Buckwalter	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Quranic Arabic Corpus v0.4	written Buckwalter	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Quranic Arabic Corpus v0.4	written Buckwalter	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Quranic Arabic Corpus v0.4	written Buckwalter	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Quranic Arabic Corpus v0.4	written Buckwalter	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Quranic Arabic Corpus v0.4	written Buckwalter	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Quranic Arabic Corpus v0.4	written Buckwalter	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Quranic Arabic Corpus v0.4	written Buckwalter	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Quranic Arabic Corpus v0.4	written Buckwalter	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Quranic Arabic Corpus v0.4	written Buckwalter	37	52	1	1	1	27/25	1	1	27/25	1	-2	1
+Quranic Arabic Corpus v0.4	written Buckwalter	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Quranic Arabic Corpus v0.4	written Buckwalter	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Quranic Arabic Corpus v0.4	written Buckwalter	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Quranic Arabic Corpus v0.4	written Buckwalter	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Quranic Arabic Corpus v0.4	written Buckwalter	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Quranic Arabic Corpus v0.4	written Buckwalter	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Quranic Arabic Corpus v0.4	written Buckwalter	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Quranic Arabic Corpus v0.4	written Buckwalter	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Quranic Arabic Corpus v0.4	written Buckwalter	52	77	1	1	1	19/43	1	1	19/43	1	24	1
+Quranic Arabic Corpus v0.4	written Buckwalter	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Quranic Arabic Corpus v0.4	written Buckwalter	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Quranic Arabic Corpus v0.4	written Buckwalter	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	written Buckwalter	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Quranic Arabic Corpus v0.4	written Buckwalter	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Quranic Arabic Corpus v0.4	written Buckwalter	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Quranic Arabic Corpus v0.4	written Buckwalter	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Quranic Arabic Corpus v0.4	written Buckwalter	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Quranic Arabic Corpus v0.4	written Buckwalter	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Quranic Arabic Corpus v0.4	written Buckwalter	74	80	1	1	1	55/12	1	1	55/12	1	-43	1
+Quranic Arabic Corpus v0.4	written Buckwalter	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Quranic Arabic Corpus v0.4	written Buckwalter	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Quranic Arabic Corpus v0.4	stem lemma	1	4	1	1	1	6/68	1	1	6/68	1	62	1
+Quranic Arabic Corpus v0.4	stem lemma	1	37	2	1	2	2/182	2	1	2/182, 6/118	1	112, 180	1
+Quranic Arabic Corpus v0.4	stem lemma	2	3	3	3	1	1/1, 147/60, 162/88	1	3	1/1	1	-87, -74, 0	1
+Quranic Arabic Corpus v0.4	stem lemma	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	3	8	1	1	1	182/51	1	1	182/51	1	-131	1
+Quranic Arabic Corpus v0.4	stem lemma	3	19	1	1	1	51/36	1	1	51/36	1	-15	1
+Quranic Arabic Corpus v0.4	stem lemma	3	22	1	1	1	182/10	1	1	182/10	1	-172	1
+Quranic Arabic Corpus v0.4	stem lemma	3	24	1	1	1	89/5	1	1	89/5	1	-84	1
+Quranic Arabic Corpus v0.4	stem lemma	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	4	37	1	1	1	68/118	1	1	68/118	1	50	1
+Quranic Arabic Corpus v0.4	stem lemma	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Quranic Arabic Corpus v0.4	stem lemma	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Quranic Arabic Corpus v0.4	stem lemma	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Quranic Arabic Corpus v0.4	stem lemma	6	68	1	1	1	117/7	1	1	117/7	1	-110	1
+Quranic Arabic Corpus v0.4	stem lemma	7	15	1	1	1	15/37	1	1	15/37	1	22	1
+Quranic Arabic Corpus v0.4	stem lemma	7	26	3	3	1	120/46, 121/47, 122/48	1	3	120/46	3	-74	1
+Quranic Arabic Corpus v0.4	stem lemma	7	38	1	1	1	15/80	1	1	15/80	1	65	1
+Quranic Arabic Corpus v0.4	stem lemma	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Quranic Arabic Corpus v0.4	stem lemma	8	22	1	1	1	51/10	1	1	51/10	1	-41	1
+Quranic Arabic Corpus v0.4	stem lemma	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Quranic Arabic Corpus v0.4	stem lemma	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Quranic Arabic Corpus v0.4	stem lemma	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Quranic Arabic Corpus v0.4	stem lemma	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Quranic Arabic Corpus v0.4	stem lemma	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Quranic Arabic Corpus v0.4	stem lemma	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Quranic Arabic Corpus v0.4	stem lemma	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Quranic Arabic Corpus v0.4	stem lemma	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Quranic Arabic Corpus v0.4	stem lemma	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Quranic Arabic Corpus v0.4	stem lemma	15	26	1	1	1	12/200	1	1	12/200	1	188	1
+Quranic Arabic Corpus v0.4	stem lemma	15	38	8	8	1	29/72, 30/73, 34/77, 35/78, 36/79, 37/80, 38/81, 40/83	1	8	29/72	8	43	1
+Quranic Arabic Corpus v0.4	stem lemma	15	51	3	3	1	45/15, 57/31, 58/32	1	3	45/15	2	-26	1
+Quranic Arabic Corpus v0.4	stem lemma	16	29	2	2	1	42/59, 55/66	1	2	42/59	1	11, 17	1
+Quranic Arabic Corpus v0.4	stem lemma	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Quranic Arabic Corpus v0.4	stem lemma	16	40	1	1	1	29/76	1	1	29/76	1	47	1
+Quranic Arabic Corpus v0.4	stem lemma	17	25	1	1	1	48/9	1	1	48/9	1	-39	1
+Quranic Arabic Corpus v0.4	stem lemma	20	79	3	2	2	9/15, 24/17	1	3	9/15	1	-26, -7, 6	1
+Quranic Arabic Corpus v0.4	stem lemma	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Quranic Arabic Corpus v0.4	stem lemma	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Quranic Arabic Corpus v0.4	stem lemma	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Quranic Arabic Corpus v0.4	stem lemma	21	44	1	1	1	16/38	1	1	16/38	1	22	1
+Quranic Arabic Corpus v0.4	stem lemma	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Quranic Arabic Corpus v0.4	stem lemma	23	70	5	5	1	5/29, 6/30, 7/31, 8/32, 9/34	1	5	5/29	4	24	1
+Quranic Arabic Corpus v0.4	stem lemma	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Quranic Arabic Corpus v0.4	stem lemma	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Quranic Arabic Corpus v0.4	stem lemma	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Quranic Arabic Corpus v0.4	stem lemma	27	30	1	1	1	80/52	1	1	80/52	1	-28	1
+Quranic Arabic Corpus v0.4	stem lemma	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Quranic Arabic Corpus v0.4	stem lemma	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Quranic Arabic Corpus v0.4	stem lemma	29	30	2	2	1	1/1, 66/34	1	2	1/1	1	-32, 0	1
+Quranic Arabic Corpus v0.4	stem lemma	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Quranic Arabic Corpus v0.4	stem lemma	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Quranic Arabic Corpus v0.4	stem lemma	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma	37	52	2	1	2	27/25	1	2	27/25	1	-25, -2	1
+Quranic Arabic Corpus v0.4	stem lemma	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Quranic Arabic Corpus v0.4	stem lemma	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Quranic Arabic Corpus v0.4	stem lemma	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Quranic Arabic Corpus v0.4	stem lemma	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Quranic Arabic Corpus v0.4	stem lemma	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Quranic Arabic Corpus v0.4	stem lemma	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Quranic Arabic Corpus v0.4	stem lemma	52	77	11	2	7	11/15, 19/43	2	3	11/45, 19/43	1	4, 8, 13, 17, 23, 24, 26, 29, 34, 36, 38	1
+Quranic Arabic Corpus v0.4	stem lemma	52	83	1	1	1	11/10	1	1	11/10	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Quranic Arabic Corpus v0.4	stem lemma	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Quranic Arabic Corpus v0.4	stem lemma	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Quranic Arabic Corpus v0.4	stem lemma	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Quranic Arabic Corpus v0.4	stem lemma	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Quranic Arabic Corpus v0.4	stem lemma	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Quranic Arabic Corpus v0.4	stem lemma	69	107	1	1	1	34/3	1	1	34/3	1	-31	1
+Quranic Arabic Corpus v0.4	stem lemma	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Quranic Arabic Corpus v0.4	stem lemma	74	80	2	2	1	54/11, 55/12	1	2	54/11	2	-43	1
+Quranic Arabic Corpus v0.4	stem lemma	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Quranic Arabic Corpus v0.4	stem lemma	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Quranic Arabic Corpus v0.4	stem lemma	87	92	1	1	1	8/7	1	1	8/7	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma	91	92	1	1	1	4/1	1	1	4/1	1	-3	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	1	4	1	1	1	6/68	1	1	6/68	1	62	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	1	37	2	1	2	2/182	2	1	2/182, 6/118	1	112, 180	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	3	8	1	1	1	182/51	1	1	182/51	1	-131	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	3	22	1	1	1	182/10	1	1	182/10	1	-172	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	4	37	1	1	1	68/118	1	1	68/118	1	50	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	6	39	1	1	1	15/13	1	1	15/13	1	-2	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	6	68	1	1	1	117/7	1	1	117/7	1	-110	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	7	15	1	1	1	15/37	1	1	15/37	1	22	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	7	26	3	3	1	120/46, 121/47, 122/48	1	3	120/46	3	-74	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	7	38	1	1	1	15/80	1	1	15/80	1	65	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	8	22	1	1	1	51/10	1	1	51/10	1	-41	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	9	66	1	1	1	73/9	1	1	73/9	1	-64	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	15	26	1	1	1	12/200	1	1	12/200	1	188	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	15	38	8	8	1	29/72, 30/73, 34/77, 35/78, 36/79, 37/80, 38/81, 40/83	1	8	29/72	8	43	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	15	51	2	2	1	45/15, 57/31	1	2	45/15	1	-30, -26	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	16	29	2	2	1	42/59, 55/66	1	2	42/59	1	11, 17	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	16	40	1	1	1	29/76	1	1	29/76	1	47	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	17	25	1	1	1	48/9	1	1	48/9	1	-39	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	20	79	3	2	2	9/15, 24/17	1	3	9/15	1	-26, -7, 6	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	21	44	1	1	1	16/38	1	1	16/38	1	22	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	23	70	3	3	1	5/29, 8/32, 9/34	1	3	5/29	2	24	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	27	30	1	1	1	80/52	1	1	80/52	1	-28	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	29	30	2	2	1	1/1, 66/34	1	2	1/1	1	-32, 0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	37	52	2	1	2	27/25	1	2	27/25	1	-25, -2	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	43	70	1	1	1	83/42	1	1	83/42	1	-41	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	52	77	10	1	10	11/15	1	10	11/15	1	4, 8, 13, 17, 23, 26, 29, 34, 36, 38	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	52	83	1	1	1	11/10	1	1	11/10	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	74	80	2	2	1	54/11, 55/12	1	2	54/11	2	-43	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	87	92	1	1	1	8/7	1	1	8/7	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag	91	92	1	1	1	4/1	1	1	4/1	1	-3	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	1	37	1	1	1	2/182	1	1	2/182	1	180	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	2	3	2	2	1	1/1, 162/88	1	2	1/1	1	-74, 0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	2	29	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	2	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	2	31	2	2	1	1/1, 5/5	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	2	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	3	8	1	1	1	182/51	1	1	182/51	1	-131	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	3	29	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	3	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	3	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	3	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	6	21	1	1	1	10/41	1	1	10/41	1	31	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	6	36	1	1	1	4/46	1	1	4/46	1	42	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	7	15	1	1	1	15/37	1	1	15/37	1	22	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	7	26	2	2	1	120/46, 121/47	1	2	120/46	2	-74	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	7	38	1	1	1	15/80	1	1	15/80	1	65	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	7	68	1	1	1	183/45	1	1	183/45	1	-138	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	9	61	1	1	1	33/9	1	1	33/9	1	-24	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	10	21	1	1	1	48/38	1	1	48/38	1	-10	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	10	27	1	1	1	48/71	1	1	48/71	1	23	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	10	34	1	1	1	48/29	1	1	48/29	1	-19	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	10	36	1	1	1	48/48	1	1	48/48	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	10	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	11	40	1	1	1	96/23	1	1	96/23	1	-73	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	11	41	1	1	1	110/45	1	1	110/45	1	-65	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	14	35	1	1	1	20/17	1	1	20/17	1	-3	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	15	23	1	1	1	5/43	1	1	5/43	1	38	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	15	38	7	7	1	29/72, 30/73, 34/77, 36/79, 37/80, 38/81, 40/83	1	7	29/72	7	43	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	15	51	2	2	1	45/15, 57/31	1	2	45/15	1	-30, -26	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	16	29	1	1	1	42/59	1	1	42/59	1	17	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	16	30	1	1	1	55/34	1	1	55/34	1	-21	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	17	25	1	1	1	48/9	1	1	48/9	1	-39	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	20	79	2	2	1	9/15, 24/17	1	2	9/15	1	-7, 6	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	21	27	1	1	1	38/71	1	1	38/71	1	33	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	21	34	1	1	1	38/29	1	1	38/29	1	-9	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	21	36	1	1	1	38/48	1	1	38/48	1	10	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	21	67	1	1	1	38/25	1	1	38/25	1	-13	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	23	70	2	2	1	5/29, 8/32	1	2	5/29	2	24	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	26	27	1	1	1	173/58	1	1	173/58	1	-115	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	26	28	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	26	37	4	4	1	66/82, 171/135, 172/136, 204/176	1	4	66/82	2	-36	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	26	44	1	1	1	147/52	1	1	147/52	1	-95	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	27	31	1	1	1	3/4	1	1	3/4	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	27	34	1	1	1	71/29	1	1	71/29	1	-42	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	27	36	1	1	1	71/48	1	1	71/48	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	27	67	1	1	1	71/25	1	1	71/25	1	-46	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	29	30	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	29	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	29	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	30	31	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	30	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	31	32	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	34	36	1	1	1	29/48	1	1	29/48	1	19	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	34	67	1	1	1	29/25	1	1	29/25	1	-4	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	36	67	1	1	1	48/25	1	1	48/25	1	-23	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	37	52	2	1	2	27/25	1	2	27/25	1	-25, -2	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	37	56	2	1	2	17/48	2	1	17/48, 43/12	1	-31, 31	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	37	68	1	1	1	154/36	1	1	154/36	1	-118	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	37	77	3	1	3	80/44	1	3	80/44	1	-87, -77, -36	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	38	81	1	1	1	87/27	1	1	87/27	1	-60	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	39	45	1	1	1	1/2	1	1	1/2	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	39	46	1	1	1	1/2	1	1	1/2	1	1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	40	41	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	40	42	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	40	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	40	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	40	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	40	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	41	42	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	41	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	41	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	41	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	41	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	42	43	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	42	44	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	42	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	42	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	43	44	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	43	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	43	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	44	45	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	44	46	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	45	46	2	2	1	1/1, 2/2	1	2	1/1	2	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	52	68	2	2	1	40/46, 41/47	1	2	40/46	2	6	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	52	77	10	1	10	11/15	1	10	11/15	1	4, 8, 13, 17, 23, 26, 29, 34, 36, 38	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	52	83	1	1	1	11/10	1	1	11/10	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	56	68	1	1	1	67/27	1	1	67/27	1	-40	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	56	69	3	2	1	80/43, 96/52	2	1	74/52, 80/43	1	-44, -37, -22	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	59	61	1	1	1	1/1	1	1	1/1	1	0	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	68	83	1	1	1	15/13	1	1	15/13	1	-2	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	69	81	1	1	1	40/19	1	1	40/19	1	-21	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	69	88	1	1	1	22/10	1	1	22/10	1	-12	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	69	101	1	1	1	21/7	1	1	21/7	1	-14	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	73	76	1	1	1	19/29	1	1	19/29	1	10	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	74	80	2	2	1	54/11, 55/12	1	2	54/11	2	-43	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	77	83	10	1	10	15/10	1	10	15/10	1	-39, -37, -35, -30, -27, -24, -18, -14, -9, -5	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	79	80	1	1	1	33/32	1	1	33/32	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	82	83	1	1	1	13/22	1	1	13/22	1	9	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	87	92	1	1	1	8/7	1	1	8/7	1	-1	1
+Quranic Arabic Corpus v0.4	stem lemma with tag and features	91	92	1	1	1	4/1	1	1	4/1	1	-3	1

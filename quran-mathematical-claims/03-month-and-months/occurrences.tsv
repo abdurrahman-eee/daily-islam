@@ -1,0 +1,59 @@
+rule	source	chapter	verse	word	form	lemma
+Singular shahr	Corpus v0.4	2	185	1	$ahoru	$ahor
+Singular shahr	Corpus v0.4	2	185	16	{l$~ahora	$ahor
+Singular shahr	Corpus v0.4	2	194	1	{l$~ahoru	$ahor
+Singular shahr	Corpus v0.4	2	194	3	bi{l$~ahori	$ahor
+Singular shahr	Corpus v0.4	2	217	3	{l$~ahori	$ahor
+Singular shahr	Corpus v0.4	5	2	9	{l$~ahora	$ahor
+Singular shahr	Corpus v0.4	5	97	8	wa{l$~ahora	$ahor
+Singular shahr	Corpus v0.4	9	36	8	$ahorFA	$ahor
+Singular shahr	Corpus v0.4	34	12	4	$ahorN	$ahor
+Singular shahr	Corpus v0.4	34	12	6	$ahorN	$ahor
+Singular shahr	Corpus v0.4	46	15	13	$ahorFA	$ahor
+Singular shahr	Corpus v0.4	97	3	6	$ahorK	$ahor
+Dual shahr	Corpus v0.4	4	92	52	$ahorayoni	$ahor
+Dual shahr	Corpus v0.4	58	4	5	$ahorayoni	$ahor
+Plural shahr	Corpus v0.4	2	197	2	>a$ohurN	$ahor
+Plural shahr	Corpus v0.4	2	226	7	>a$ohurK	$ahor
+Plural shahr	Corpus v0.4	2	234	9	>a$ohurK	$ahor
+Plural shahr	Corpus v0.4	9	2	5	>a$ohurK	$ahor
+Plural shahr	Corpus v0.4	9	5	3	{lo>a$ohuru	$ahor
+Plural shahr	Corpus v0.4	9	36	3	{l$~uhuwri	$ahor
+Plural shahr	Corpus v0.4	65	4	11	>a$ohurK	$ahor
+All shahr forms	Corpus v0.4	2	185	1	$ahoru	$ahor
+All shahr forms	Corpus v0.4	2	185	16	{l$~ahora	$ahor
+All shahr forms	Corpus v0.4	2	194	1	{l$~ahoru	$ahor
+All shahr forms	Corpus v0.4	2	194	3	bi{l$~ahori	$ahor
+All shahr forms	Corpus v0.4	2	197	2	>a$ohurN	$ahor
+All shahr forms	Corpus v0.4	2	217	3	{l$~ahori	$ahor
+All shahr forms	Corpus v0.4	2	226	7	>a$ohurK	$ahor
+All shahr forms	Corpus v0.4	2	234	9	>a$ohurK	$ahor
+All shahr forms	Corpus v0.4	4	92	52	$ahorayoni	$ahor
+All shahr forms	Corpus v0.4	5	2	9	{l$~ahora	$ahor
+All shahr forms	Corpus v0.4	5	97	8	wa{l$~ahora	$ahor
+All shahr forms	Corpus v0.4	9	2	5	>a$ohurK	$ahor
+All shahr forms	Corpus v0.4	9	5	3	{lo>a$ohuru	$ahor
+All shahr forms	Corpus v0.4	9	36	3	{l$~uhuwri	$ahor
+All shahr forms	Corpus v0.4	9	36	8	$ahorFA	$ahor
+All shahr forms	Corpus v0.4	34	12	4	$ahorN	$ahor
+All shahr forms	Corpus v0.4	34	12	6	$ahorN	$ahor
+All shahr forms	Corpus v0.4	46	15	13	$ahorFA	$ahor
+All shahr forms	Corpus v0.4	58	4	5	$ahorayoni	$ahor
+All shahr forms	Corpus v0.4	65	4	11	>a$ohurK	$ahor
+All shahr forms	Corpus v0.4	97	3	6	$ahorK	$ahor
+Uthmani standalone شهر / الشهر	Uthmani	2	185	1	شهر	
+Uthmani standalone شهر / الشهر	Uthmani	2	185	16	الشهر	
+Uthmani standalone شهر / الشهر	Uthmani	2	194	1	الشهر	
+Uthmani standalone شهر / الشهر	Uthmani	2	217	3	الشهر	
+Uthmani standalone شهر / الشهر	Uthmani	5	2	9	الشهر	
+Uthmani standalone شهر / الشهر	Uthmani	34	12	4	شهر	
+Uthmani standalone شهر / الشهر	Uthmani	34	12	6	شهر	
+Uthmani standalone شهر / الشهر	Uthmani	97	3	6	شهر	
+Simple Plain standalone شهر / الشهر	Simple Plain	2	185	1	شهر	
+Simple Plain standalone شهر / الشهر	Simple Plain	2	185	16	الشهر	
+Simple Plain standalone شهر / الشهر	Simple Plain	2	194	1	الشهر	
+Simple Plain standalone شهر / الشهر	Simple Plain	2	217	3	الشهر	
+Simple Plain standalone شهر / الشهر	Simple Plain	5	2	10	الشهر	
+Simple Plain standalone شهر / الشهر	Simple Plain	34	12	4	شهر	
+Simple Plain standalone شهر / الشهر	Simple Plain	34	12	6	شهر	
+Simple Plain standalone شهر / الشهر	Simple Plain	97	3	6	شهر	

@@ -1,0 +1,124 @@
+rule	source	chapter	verse	word	form	lemma
+Zakāh noun lemma	Corpus v0.4	2	43	4	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	2	83	22	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	2	110	4	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	2	177	35	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	2	277	9	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	4	77	12	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	4	162	18	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	5	12	20	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	5	55	11	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	7	156	26	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	9	5	20	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	9	11	6	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	9	18	13	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	9	71	14	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	18	81	7	zakaw`pF	zakaw`p
+Zakāh noun lemma	Corpus v0.4	19	13	4	wazakaw`pF	zakaw`p
+Zakāh noun lemma	Corpus v0.4	19	31	8	wa{lz~akaw`pi	zakaw`p
+Zakāh noun lemma	Corpus v0.4	19	55	5	wa{lz~akaw`pi	zakaw`p
+Zakāh noun lemma	Corpus v0.4	21	73	12	{lz~akaw`pi	zakaw`p
+Zakāh noun lemma	Corpus v0.4	22	41	9	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	22	78	36	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	23	4	3	lilz~akaw`pi	zakaw`p
+Zakāh noun lemma	Corpus v0.4	24	37	13	{lz~akaw`pi	zakaw`p
+Zakāh noun lemma	Corpus v0.4	24	56	4	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	27	3	5	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	30	39	16	zakaw`pK	zakaw`p
+Zakāh noun lemma	Corpus v0.4	31	4	5	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	33	33	12	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	41	7	4	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	58	13	17	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	73	20	56	{lz~akaw`pa	zakaw`p
+Zakāh noun lemma	Corpus v0.4	98	5	13	{lz~akaw`pa	zakaw`p
+All forms from blessing root B-R-K	Corpus v0.4	3	96	8	mubaArakFA	mubaArak
+All forms from blessing root B-R-K	Corpus v0.4	6	92	4	mubaArakN	mubaArak
+All forms from blessing root B-R-K	Corpus v0.4	6	155	4	mubaArakN	mubaArak
+All forms from blessing root B-R-K	Corpus v0.4	7	54	29	tabaAraka	tabaAraka
+All forms from blessing root B-R-K	Corpus v0.4	7	96	9	baraka`tK	baraka`t
+All forms from blessing root B-R-K	Corpus v0.4	7	137	10	ba`rakonaA	ba`raka
+All forms from blessing root B-R-K	Corpus v0.4	11	48	6	wabaraka`tK	baraka`t
+All forms from blessing root B-R-K	Corpus v0.4	11	73	8	wabaraka`tuhu,	baraka`t
+All forms from blessing root B-R-K	Corpus v0.4	17	1	13	ba`rakonaA	ba`raka
+All forms from blessing root B-R-K	Corpus v0.4	19	31	2	mubaArakFA	mubaArak
+All forms from blessing root B-R-K	Corpus v0.4	21	50	3	m~ubaArakN	mubaArak
+All forms from blessing root B-R-K	Corpus v0.4	21	71	6	ba`rakonaA	ba`raka
+All forms from blessing root B-R-K	Corpus v0.4	21	81	9	ba`rakonaA	ba`raka
+All forms from blessing root B-R-K	Corpus v0.4	23	14	18	fatabaAraka	tabaAraka
+All forms from blessing root B-R-K	Corpus v0.4	23	29	5	m~ubaArakFA	mubaArak
+All forms from blessing root B-R-K	Corpus v0.4	24	35	20	m~uba`rakapK	m~uba`rakap
+All forms from blessing root B-R-K	Corpus v0.4	24	61	68	muba`rakapF	m~uba`rakap
+All forms from blessing root B-R-K	Corpus v0.4	25	1	1	tabaAraka	tabaAraka
+All forms from blessing root B-R-K	Corpus v0.4	25	10	1	tabaAraka	tabaAraka
+All forms from blessing root B-R-K	Corpus v0.4	25	61	1	tabaAraka	tabaAraka
+All forms from blessing root B-R-K	Corpus v0.4	27	8	5	buwrika	ba`raka
+All forms from blessing root B-R-K	Corpus v0.4	28	30	10	{lomuba`rakapi	m~uba`rakap
+All forms from blessing root B-R-K	Corpus v0.4	34	18	6	ba`rakonaA	ba`raka
+All forms from blessing root B-R-K	Corpus v0.4	37	113	1	waba`rakonaA	ba`raka
+All forms from blessing root B-R-K	Corpus v0.4	38	29	4	muba`rakN	mubaArak
+All forms from blessing root B-R-K	Corpus v0.4	40	64	18	fatabaAraka	tabaAraka
+All forms from blessing root B-R-K	Corpus v0.4	41	10	6	waba`raka	ba`raka
+All forms from blessing root B-R-K	Corpus v0.4	43	85	1	watabaAraka	tabaAraka
+All forms from blessing root B-R-K	Corpus v0.4	44	3	5	m~uba`rakapK	m~uba`rakap
+All forms from blessing root B-R-K	Corpus v0.4	50	9	5	m~uba`rakFA	mubaArak
+All forms from blessing root B-R-K	Corpus v0.4	55	78	1	taba`raka	tabaAraka
+All forms from blessing root B-R-K	Corpus v0.4	67	1	1	taba`raka	tabaAraka
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	43	4	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	83	22	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	110	4	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	129	12	wayuzak~iyhimo	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	151	9	wayuzak~iykumo	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	174	26	yuzak~iyhimo	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	177	35	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	232	26	>azokaY`	>azokaY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	2	277	9	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	3	77	24	yuzak~iyhimo	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	3	164	15	wayuzak~iyhimo	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	4	49	5	yuzak~uwna	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	4	49	9	yuzak~iY	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	4	77	12	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	4	162	18	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	5	12	20	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	5	55	11	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	7	156	26	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	9	5	20	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	9	11	6	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	9	18	13	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	9	71	14	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	9	103	6	watuzak~iyhim	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	18	19	29	>azokaY`	>azokaY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	18	74	10	zakiy~apF[	zakiy~ap
+All forms from the zakāh root Z-K-W	Corpus v0.4	18	81	7	zakaw`pF	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	19	13	4	wazakaw`pF	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	19	19	9	zakiy~FA	zakiy~
+All forms from the zakāh root Z-K-W	Corpus v0.4	19	31	8	wa{lz~akaw`pi	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	19	55	5	wa{lz~akaw`pi	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	20	76	12	tazak~aY`	tazak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	21	73	12	{lz~akaw`pi	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	22	41	9	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	22	78	36	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	23	4	3	lilz~akaw`pi	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	24	21	22	zakaY`	zakaY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	24	21	29	yuzak~iY	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	24	28	17	>azokaY`	>azokaY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	24	30	9	>azokaY`	>azokaY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	24	37	13	{lz~akaw`pi	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	24	56	4	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	27	3	5	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	30	39	16	zakaw`pK	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	31	4	5	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	33	33	12	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	35	18	28	tazak~aY`	tazak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	35	18	30	yatazak~aY`	tazak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	41	7	4	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	53	32	26	tuzak~uw^A@	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	58	13	17	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	62	2	11	wayuzak~iyhimo	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	73	20	56	{lz~akaw`pa	zakaw`p
+All forms from the zakāh root Z-K-W	Corpus v0.4	79	18	6	tazak~aY`	tazak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	80	3	4	yaz~ak~aY`^	tazak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	80	7	4	yaz~ak~aY`	tazak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	87	14	4	tazak~aY`	tazak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	91	9	4	zak~aY`haA	zak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	92	18	4	yatazak~aY`	tazak~aY`
+All forms from the zakāh root Z-K-W	Corpus v0.4	98	5	13	{lz~akaw`pa	zakaw`p

@@ -1,0 +1,28 @@
+rule	source	chapter	verse	word	form	lemma
+Definite plural al-abrār	Corpus v0.4	3	193	20	{lo>aboraAri	bar~
+Definite plural al-abrār	Corpus v0.4	3	198	21	l~ilo>aboraAri	bar~
+Definite plural al-abrār	Corpus v0.4	76	5	2	{lo>aboraAra	bar~
+Definite plural al-abrār	Corpus v0.4	82	13	2	{lo>aboraAra	bar~
+Definite plural al-abrār	Corpus v0.4	83	18	4	{lo>aboraAri	bar~
+Definite plural al-abrār	Corpus v0.4	83	22	2	{lo>aboraAra	bar~
+Definite al-fujjār across noun and adjective tags	Corpus v0.4	38	28	13	ka{lofuj~aAri	fuj~aAr
+Definite al-fujjār across noun and adjective tags	Corpus v0.4	80	42	4	{lofajarapu	fuj~aAr
+Definite al-fujjār across noun and adjective tags	Corpus v0.4	82	14	2	{lofuj~aAra	fuj~aAr
+Definite al-fujjār across noun and adjective tags	Corpus v0.4	83	7	4	{lofuj~aAri	fuj~aAr
+Definite fujjār written stem, excluding the distinct fajarah spelling	Corpus v0.4	38	28	13	ka{lofuj~aAri	fuj~aAr
+Definite fujjār written stem, excluding the distinct fajarah spelling	Corpus v0.4	82	14	2	{lofuj~aAra	fuj~aAr
+Definite fujjār written stem, excluding the distinct fajarah spelling	Corpus v0.4	83	7	4	{lofuj~aAri	fuj~aAr
+Uthmani standalone الأبرار	Uthmani	3	193	20	الأبرار	
+Uthmani standalone الأبرار	Uthmani	76	5	2	الأبرار	
+Uthmani standalone الأبرار	Uthmani	82	13	2	الأبرار	
+Uthmani standalone الأبرار	Uthmani	83	18	4	الأبرار	
+Uthmani standalone الأبرار	Uthmani	83	22	2	الأبرار	
+Simple Plain standalone الأبرار	Simple Plain	3	193	20	الأبرار	
+Simple Plain standalone الأبرار	Simple Plain	76	5	2	الأبرار	
+Simple Plain standalone الأبرار	Simple Plain	82	13	2	الأبرار	
+Simple Plain standalone الأبرار	Simple Plain	83	18	4	الأبرار	
+Simple Plain standalone الأبرار	Simple Plain	83	22	2	الأبرار	
+Uthmani standalone الفجار	Uthmani	82	14	2	الفجار	
+Uthmani standalone الفجار	Uthmani	83	7	4	الفجار	
+Simple Plain standalone الفجار	Simple Plain	82	14	2	الفجار	
+Simple Plain standalone الفجار	Simple Plain	83	7	4	الفجار	

@@ -1,0 +1,958 @@
+rule	source	chapter	verse	word	form	lemma
+Masculine-plural muʾmin	Corpus v0.4	2	8	11	bimu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	2	91	30	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	2	93	27	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	2	97	18	lilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	2	223	16	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	2	248	30	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	2	278	13	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	2	285	8	wa{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	28	3	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	28	8	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	49	45	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	68	13	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	110	21	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	121	6	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	122	12	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	124	3	lilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	139	9	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	152	40	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	160	18	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	164	5	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	166	9	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	171	11	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	175	11	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	3	179	5	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	84	10	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	95	5	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	103	18	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	115	13	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	139	7	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	141	24	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	141	35	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	144	10	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	146	12	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	146	16	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	162	6	wa{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	4	162	19	wa{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	5	11	23	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	5	23	21	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	5	43	15	bi{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	5	54	17	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	5	57	23	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	5	88	12	mu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	5	112	21	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	6	27	16	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	6	118	10	mu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	7	2	13	lilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	7	72	13	mu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	7	75	23	mu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	7	85	37	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	7	132	12	bimu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	7	143	41	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	1	18	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	2	2	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	4	3	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	5	10	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	17	14	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	19	24	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	62	12	wabi{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	64	8	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	65	4	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	8	74	13	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	13	20	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	14	11	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	16	19	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	26	8	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	51	14	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	61	15	lilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	62	12	mu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	71	1	wa{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	72	3	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	79	5	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	105	7	wa{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	107	8	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	111	5	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	112	16	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	122	3	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	9	128	12	bi{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	10	57	14	l~ilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	10	78	16	bimu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	10	87	16	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	10	99	15	mu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	10	103	10	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	10	104	26	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	11	53	15	bimu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	11	86	7	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	11	120	17	lilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	12	103	6	bimu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	14	11	29	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	14	41	5	walilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	15	77	5	l~ilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	15	88	15	lilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	17	9	9	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	17	82	8	l~ilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	18	2	8	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	21	88	8	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	23	1	3	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	23	38	12	bimu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	2	26	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	3	18	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	12	5	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	17	9	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	30	2	l~ilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	31	76	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	47	15	bi{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	51	4	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	24	62	2	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	3	6	mu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	8	8	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	51	11	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	67	8	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	102	7	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	103	8	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	114	4	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	118	9	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	121	8	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	139	10	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	158	10	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	174	8	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	190	8	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	199	6	mu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	26	215	6	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	27	2	3	lilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	27	15	15	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	27	77	4	l~ilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	28	10	17	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	28	47	18	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	29	44	10	l~ilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	30	4	12	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	30	47	18	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	6	3	bi{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	6	17	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	11	3	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	22	3	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	23	2	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	25	11	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	35	4	wa{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	37	36	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	43	12	bi{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	47	2	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	50	43	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	58	3	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	59	7	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	33	73	10	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	34	20	10	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	34	31	32	mu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	34	41	13	m~u&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	37	29	5	mu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	37	81	4	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	37	111	4	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	37	122	4	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	37	132	4	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	44	12	6	mu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	45	3	6	l~ilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	47	19	9	walilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	48	4	7	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	48	5	2	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	48	12	7	wa{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	48	18	5	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	48	20	15	l~ilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	48	25	15	m~u&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	48	26	16	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	49	9	4	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	49	10	2	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	49	15	2	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	51	35	6	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	51	55	5	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	57	8	15	m~u&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	57	12	3	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	58	10	17	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	59	2	37	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	60	11	21	mu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	61	13	9	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	63	8	13	walilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	64	13	9	{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	66	4	17	{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	71	28	9	walilomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	74	31	27	wa{lomu&ominuwna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	85	7	5	bi{lomu&ominiyna	mu&omin
+Masculine-plural muʾmin	Corpus v0.4	85	10	4	{lomu&ominiyna	mu&omin
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	19	19	bi{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	24	13	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	34	13	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	89	26	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	90	25	waliloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	98	12	l~iloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	104	10	waliloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	109	11	kuf~aArFA	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	161	6	kuf~aArN	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	191	25	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	250	15	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	254	19	wa{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	264	38	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	2	286	49	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	3	28	4	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	3	32	11	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	3	91	6	kuf~aArN	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	3	100	14	ka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	3	131	5	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	3	141	6	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	3	147	19	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	18	19	kuf~aArN	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	37	13	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	101	19	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	102	60	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	139	3	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	140	30	wa{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	141	16	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	141	33	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	144	6	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	151	3	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	151	6	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	4	161	11	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	5	44	41	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	5	54	20	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	5	57	17	wa{lokuf~aAra	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	5	67	24	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	5	68	30	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	5	102	9	ka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	6	89	17	bika`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	6	122	21	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	6	130	27	ka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	7	37	37	ka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	7	45	10	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	7	50	20	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	7	76	8	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	7	93	15	ka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	7	101	23	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	8	7	23	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	8	14	4	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	8	18	6	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	2	14	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	26	18	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	32	15	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	37	31	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	49	15	bi{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	55	17	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	68	5	wa{lokuf~aAra	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	73	4	{lokuf~aAra	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	85	16	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	120	35	{lokuf~aAra	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	123	8	{lokuf~aAri	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	9	125	12	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	10	2	22	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	10	86	5	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	11	19	11	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	11	42	19	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	12	37	26	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	12	87	20	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	13	14	24	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	13	35	18	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	13	42	15	{lokuf~a`ru	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	14	2	11	l~iloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	16	27	21	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	16	83	7	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	16	107	13	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	17	8	10	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	18	100	4	l~iloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	18	102	13	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	19	83	7	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	21	36	17	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	22	44	6	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	23	117	18	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	25	26	8	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	25	52	3	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	26	19	7	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	27	43	12	ka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	28	48	26	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	28	82	26	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	28	86	15	l~iloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	29	47	19	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	29	54	6	bi{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	29	68	17	l~iloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	30	8	22	laka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	30	13	9	ka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	30	45	11	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	32	10	14	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	33	1	7	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	33	8	6	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	33	48	3	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	33	64	4	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	34	34	14	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	35	39	13	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	35	39	21	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	36	70	8	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	38	4	7	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	38	74	6	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	39	32	15	l~iloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	39	59	10	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	39	71	34	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	40	14	8	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	40	25	16	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	40	50	13	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	40	74	17	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	40	85	17	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	41	7	8	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	41	14	23	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	42	26	9	wa{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	43	24	14	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	43	30	9	ka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	46	6	9	ka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	47	10	15	waliloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	47	11	8	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	47	34	11	kuf~aArN	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	48	13	8	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	48	29	8	{lokuf~aAri	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	48	29	44	{lokuf~aAra	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	50	2	8	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	54	8	5	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	54	43	1	>akuf~aArukumo	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	57	20	17	{lokuf~aAra	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	58	4	24	waliloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	58	5	16	waliloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	60	10	18	{lokuf~aAri	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	60	11	7	{lokuf~aAri	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	60	13	16	{lokuf~aAru	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	61	8	11	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	66	9	4	{lokuf~aAra	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	67	20	12	{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	67	28	12	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	69	50	4	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	70	2	1	l~iloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	71	26	9	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	74	10	2	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	74	31	33	wa{loka`firuwna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	76	4	3	liloka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	80	42	3	{lokafarapu	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	83	34	5	{lokuf~aAri	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	83	36	3	{lokuf~aAru	kaAfir
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	86	17	2	{loka`firiyna	ka`firuwn
+Masculine-plural kāfir and kāfirūn	Corpus v0.4	109	1	3	{loka`firuwna	ka`firuwn
+All muʾmin lemma tokens	Corpus v0.4	2	8	11	bimu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	2	91	30	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	2	93	27	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	2	97	18	lilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	2	221	19	m~u&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	2	223	16	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	2	248	30	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	2	278	13	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	2	285	8	wa{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	28	3	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	28	8	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	49	45	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	68	13	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	110	21	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	121	6	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	122	12	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	124	3	lilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	139	9	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	152	40	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	160	18	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	164	5	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	166	9	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	171	11	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	175	11	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	3	179	5	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	84	10	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	92	3	limu&ominK	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	92	6	mu&ominFA	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	92	11	mu&ominFA	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	92	30	mu&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	93	3	mu&ominFA	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	94	17	mu&ominFA	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	95	5	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	103	18	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	115	13	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	124	10	mu&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	139	7	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	141	24	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	141	35	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	144	10	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	146	12	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	146	16	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	162	6	wa{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	4	162	19	wa{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	5	11	23	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	5	23	21	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	5	43	15	bi{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	5	54	17	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	5	57	23	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	5	88	12	mu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	5	112	21	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	6	27	16	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	6	118	10	mu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	7	2	13	lilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	7	72	13	mu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	7	75	23	mu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	7	85	37	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	7	132	12	bimu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	7	143	41	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	1	18	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	2	2	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	4	3	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	5	10	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	17	14	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	19	24	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	62	12	wabi{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	64	8	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	65	4	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	8	74	13	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	10	4	mu&ominK	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	13	20	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	14	11	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	16	19	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	26	8	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	51	14	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	61	15	lilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	62	12	mu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	71	1	wa{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	72	3	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	79	5	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	105	7	wa{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	107	8	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	111	5	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	112	16	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	122	3	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	9	128	12	bi{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	10	57	14	l~ilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	10	78	16	bimu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	10	87	16	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	10	99	15	mu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	10	103	10	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	10	104	26	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	11	53	15	bimu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	11	86	7	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	11	120	17	lilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	12	17	14	bimu&ominK	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	12	103	6	bimu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	14	11	29	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	14	41	5	walilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	15	77	5	l~ilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	15	88	15	lilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	16	97	9	mu&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	17	9	9	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	17	19	8	mu&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	17	82	8	l~ilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	18	2	8	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	18	80	5	mu&ominayoni	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	20	75	3	mu&ominFA	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	20	112	6	mu&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	21	88	8	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	21	94	6	mu&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	23	1	3	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	23	38	12	bimu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	2	26	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	3	18	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	12	5	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	17	9	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	30	2	l~ilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	31	76	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	47	15	bi{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	51	4	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	24	62	2	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	3	6	mu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	8	8	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	51	11	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	67	8	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	102	7	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	103	8	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	114	4	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	118	9	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	121	8	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	139	10	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	158	10	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	174	8	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	190	8	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	199	6	mu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	26	215	6	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	27	2	3	lilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	27	15	15	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	27	77	4	l~ilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	28	10	17	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	28	47	18	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	29	44	10	l~ilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	30	4	12	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	30	47	18	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	32	18	3	mu&ominFA	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	6	3	bi{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	6	17	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	11	3	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	22	3	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	23	2	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	25	11	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	35	4	wa{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	36	3	limu&ominK	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	37	36	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	43	12	bi{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	47	2	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	50	43	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	58	3	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	59	7	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	33	73	10	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	34	20	10	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	34	31	32	mu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	34	41	13	m~u&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	37	29	5	mu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	37	81	4	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	37	111	4	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	37	122	4	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	37	132	4	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	40	28	3	m~u&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	40	40	16	mu&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	44	12	6	mu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	45	3	6	l~ilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	47	19	9	walilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	48	4	7	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	48	5	2	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	48	12	7	wa{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	48	18	5	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	48	20	15	l~ilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	48	25	15	m~u&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	48	26	16	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	49	9	4	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	49	10	2	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	49	15	2	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	51	35	6	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	51	55	5	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	57	8	15	m~u&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	57	12	3	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	58	10	17	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	59	2	37	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	59	23	11	{lomu&ominu	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	60	11	21	mu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	61	13	9	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	63	8	13	walilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	64	2	7	m~u&ominN	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	64	13	9	{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	66	4	17	{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	71	28	8	mu&ominFA	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	71	28	9	walilomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	74	31	27	wa{lomu&ominuwna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	85	7	5	bi{lomu&ominiyna	mu&omin
+All muʾmin lemma tokens	Corpus v0.4	85	10	4	{lomu&ominiyna	mu&omin
+All kāfir and kāfirūn tokens	Corpus v0.4	2	19	19	bi{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	24	13	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	34	13	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	41	10	kaAfirK]	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	2	89	26	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	90	25	waliloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	98	12	l~iloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	104	10	waliloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	109	11	kuf~aArFA	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	2	161	6	kuf~aArN	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	2	191	25	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	217	45	kaAfirN	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	2	250	15	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	254	19	wa{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	264	38	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	2	286	49	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	3	28	4	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	3	32	11	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	3	91	6	kuf~aArN	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	3	100	14	ka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	3	131	5	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	3	141	6	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	3	147	19	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	18	19	kuf~aArN	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	4	37	13	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	101	19	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	102	60	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	139	3	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	140	30	wa{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	141	16	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	141	33	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	144	6	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	151	3	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	151	6	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	4	161	11	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	5	44	41	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	5	54	20	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	5	57	17	wa{lokuf~aAra	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	5	67	24	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	5	68	30	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	5	102	9	ka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	6	89	17	bika`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	6	122	21	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	6	130	27	ka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	7	37	37	ka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	7	45	10	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	7	50	20	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	7	76	8	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	7	93	15	ka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	7	101	23	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	8	7	23	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	8	14	4	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	8	18	6	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	9	2	14	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	9	26	18	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	9	32	15	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	9	37	31	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	9	49	15	bi{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	9	55	17	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	9	68	5	wa{lokuf~aAra	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	9	73	4	{lokuf~aAra	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	9	85	16	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	9	120	35	{lokuf~aAra	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	9	123	8	{lokuf~aAri	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	9	125	12	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	10	2	22	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	10	86	5	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	11	19	11	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	11	42	19	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	12	37	26	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	12	87	20	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	13	14	24	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	13	35	18	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	13	42	15	{lokuf~a`ru	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	14	2	11	l~iloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	16	27	21	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	16	83	7	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	16	107	13	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	17	8	10	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	18	100	4	l~iloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	18	102	13	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	19	83	7	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	21	36	17	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	22	44	6	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	23	117	18	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	25	26	8	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	25	52	3	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	25	55	11	{lokaAfiru	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	26	19	7	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	27	43	12	ka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	28	48	26	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	28	82	26	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	28	86	15	l~iloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	29	47	19	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	29	54	6	bi{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	29	68	17	l~iloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	30	8	22	laka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	30	13	9	ka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	30	45	11	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	32	10	14	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	33	1	7	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	33	8	6	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	33	48	3	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	33	64	4	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	34	34	14	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	35	39	13	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	35	39	21	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	36	70	8	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	38	4	7	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	38	74	6	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	39	32	15	l~iloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	39	59	10	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	39	71	34	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	40	14	8	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	40	25	16	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	40	50	13	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	40	74	17	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	40	85	17	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	41	7	8	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	41	14	23	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	42	26	9	wa{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	43	24	14	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	43	30	9	ka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	46	6	9	ka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	47	10	15	waliloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	47	11	8	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	47	34	11	kuf~aArN	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	48	13	8	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	48	29	8	{lokuf~aAri	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	48	29	44	{lokuf~aAra	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	50	2	8	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	54	8	5	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	54	43	1	>akuf~aArukumo	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	57	20	17	{lokuf~aAra	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	58	4	24	waliloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	58	5	16	waliloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	60	10	18	{lokuf~aAri	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	60	11	7	{lokuf~aAri	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	60	13	16	{lokuf~aAru	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	61	8	11	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	64	2	5	kaAfirN	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	66	9	4	{lokuf~aAra	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	67	20	12	{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	67	28	12	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	69	50	4	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	70	2	1	l~iloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	71	26	9	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	74	10	2	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	74	31	33	wa{loka`firuwna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	76	4	3	liloka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	78	40	12	{lokaAfiru	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	80	42	3	{lokafarapu	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	83	34	5	{lokuf~aAri	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	83	36	3	{lokuf~aAru	kaAfir
+All kāfir and kāfirūn tokens	Corpus v0.4	86	17	2	{loka`firiyna	ka`firuwn
+All kāfir and kāfirūn tokens	Corpus v0.4	109	1	3	{loka`firuwna	ka`firuwn
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	2	223	16	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	28	3	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	28	8	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	68	13	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	110	21	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	121	6	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	122	12	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	152	40	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	160	18	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	164	5	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	166	9	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	171	11	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	3	179	5	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	84	10	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	95	5	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	103	18	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	115	13	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	139	7	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	141	24	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	141	35	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	144	10	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	146	12	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	4	146	16	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	5	11	23	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	5	54	17	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	6	27	16	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	7	143	41	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	8	2	2	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	8	4	3	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	8	5	10	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	8	17	14	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	8	19	24	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	8	64	8	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	8	65	4	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	8	74	13	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	16	19	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	26	8	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	51	14	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	72	3	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	79	5	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	107	8	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	111	5	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	112	16	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	9	122	3	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	10	87	16	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	10	103	10	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	10	104	26	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	14	11	29	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	17	9	9	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	18	2	8	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	21	88	8	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	23	1	3	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	24	2	26	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	24	3	18	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	24	12	5	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	24	31	76	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	24	51	4	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	24	62	2	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	26	51	11	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	26	102	7	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	26	114	4	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	26	118	9	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	26	215	6	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	27	15	15	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	28	10	17	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	28	47	18	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	30	4	12	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	30	47	18	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	6	17	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	11	3	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	22	3	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	23	2	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	25	11	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	37	36	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	47	2	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	50	43	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	58	3	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	59	7	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	33	73	10	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	34	20	10	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	37	81	4	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	37	111	4	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	37	122	4	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	37	132	4	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	48	4	7	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	48	5	2	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	48	18	5	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	48	26	16	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	49	9	4	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	49	10	2	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	49	15	2	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	51	35	6	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	51	55	5	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	57	12	3	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	58	10	17	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	59	2	37	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	61	13	9	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	64	13	9	المؤمنون	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	66	4	17	المؤمنين	
+Uthmani standalone المؤمنون / المؤمنين	Uthmani	85	10	4	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	2	223	16	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	28	3	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	28	8	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	68	13	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	110	21	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	121	6	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	122	12	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	152	40	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	160	18	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	164	5	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	166	9	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	171	11	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	3	179	5	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	84	10	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	95	5	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	103	18	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	115	13	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	139	7	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	141	24	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	141	35	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	144	11	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	146	12	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	4	146	16	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	5	11	24	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	5	54	18	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	6	27	17	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	7	143	41	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	8	2	2	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	8	4	3	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	8	5	10	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	8	17	14	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	8	19	24	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	8	64	9	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	8	65	5	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	8	74	13	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	16	19	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	26	8	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	51	14	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	72	3	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	79	5	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	107	8	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	111	5	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	112	16	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	9	122	3	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	10	87	16	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	10	103	10	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	10	104	27	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	14	11	29	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	17	9	9	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	18	2	8	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	21	88	8	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	23	1	3	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	24	2	26	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	24	3	18	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	24	12	5	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	24	31	76	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	24	51	4	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	24	62	2	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	26	51	11	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	26	102	7	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	26	114	4	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	26	118	9	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	26	215	6	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	27	15	15	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	28	10	17	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	28	47	18	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	30	4	12	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	30	47	18	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	6	17	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	11	3	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	22	3	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	23	2	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	25	11	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	37	36	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	47	2	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	50	44	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	58	3	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	59	8	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	33	73	10	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	34	20	10	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	37	81	4	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	37	111	4	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	37	122	4	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	37	132	4	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	48	4	7	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	48	5	2	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	48	18	5	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	48	26	16	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	49	9	4	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	49	10	2	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	49	15	2	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	51	35	6	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	51	55	5	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	57	12	3	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	58	10	17	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	59	2	37	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	61	13	9	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	64	13	9	المؤمنون	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	66	4	17	المؤمنين	
+Simple Plain standalone المؤمنون / المؤمنين	Simple Plain	85	10	4	المؤمنين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	2	34	13	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	2	89	26	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	2	191	25	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	2	250	15	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	2	264	39	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	2	286	49	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	3	28	4	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	3	32	11	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	3	141	6	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	3	147	19	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	4	101	19	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	4	139	3	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	4	144	7	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	4	151	3	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	5	44	41	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	5	54	21	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	5	67	25	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	5	68	31	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	7	50	20	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	7	101	23	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	8	7	23	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	8	18	6	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	9	2	14	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	9	26	18	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	9	32	15	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	9	37	31	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	10	2	22	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	10	86	5	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	11	42	20	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	12	87	21	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	13	14	24	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	13	35	18	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	16	27	21	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	16	83	7	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	16	107	13	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	19	83	7	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	23	117	18	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	25	26	8	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	25	52	3	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	26	19	7	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	28	82	26	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	29	47	19	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	30	45	11	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	33	1	8	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	33	48	3	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	33	64	4	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	35	39	13	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	35	39	21	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	36	70	8	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	38	4	7	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	38	74	6	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	39	59	10	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	39	71	34	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	40	14	8	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	40	25	16	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	40	50	13	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	40	74	17	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	40	85	17	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	47	11	8	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	50	2	8	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	54	8	5	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	61	8	11	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	67	20	12	الكافرون	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	67	28	12	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	69	50	4	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	71	26	9	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	74	10	2	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	86	17	2	الكافرين	
+Simple Plain standalone الكافرون / الكافرين	Simple Plain	109	1	4	الكافرون	

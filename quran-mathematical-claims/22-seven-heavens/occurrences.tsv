@@ -1,0 +1,15 @@
+rule	source	chapter	verse	word	form	lemma
+Numeral positions	Corpus v0.4	2	29	14	saboEa	saboE
+Numeral positions	Corpus v0.4	17	44	4	{ls~aboEu	saboE
+Numeral positions	Corpus v0.4	23	86	5	{ls~aboEi	saboE
+Numeral positions	Corpus v0.4	41	12	2	saboEa	saboE
+Numeral positions	Corpus v0.4	65	12	4	saboEa	saboE
+Numeral positions	Corpus v0.4	67	3	3	saboEa	saboE
+Numeral positions	Corpus v0.4	71	15	6	saboEa	saboE
+Plural heavens noun positions	Corpus v0.4	2	29	15	sama`wa`tK	samaA^'
+Plural heavens noun positions	Corpus v0.4	17	44	3	{ls~ama`wa`tu	samaA^'
+Plural heavens noun positions	Corpus v0.4	23	86	4	{ls~ama`wa`ti	samaA^'
+Plural heavens noun positions	Corpus v0.4	41	12	3	sama`waAtK	samaA^'
+Plural heavens noun positions	Corpus v0.4	65	12	5	sama`wa`tK	samaA^'
+Plural heavens noun positions	Corpus v0.4	67	3	4	sama`wa`tK	samaA^'
+Plural heavens noun positions	Corpus v0.4	71	15	7	sama`wa`tK	samaA^'

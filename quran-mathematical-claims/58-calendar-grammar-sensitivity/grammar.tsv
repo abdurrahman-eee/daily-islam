@@ -1,0 +1,497 @@
+chapter	verse	corpus_word	category	pos	case	corpus_number	definite_article	prefixes	suffixes	uthmani_base_spelling	simple_plain_base_spelling	corpus_form
+1	4	2	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+2	8	7	day singular without pronoun	N	GEN	M	True	wa:CONJ + bi:P + {lo:DET		وباليوم	وباليوم	wabi{loyawomi
+2	48	2	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+2	62	11	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+2	80	6	day plural	N	ACC	MP	False			أياما	أياما	>ay~aAmFA
+2	85	39	day singular without pronoun	T	ACC	M	False	wa:REM		ويوم	ويوم	wayawoma
+2	113	26	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+2	123	2	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+2	126	17	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+2	174	23	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+2	177	14	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+2	184	1	day plural	T	ACC	MP	False			أياما	أياما	>ay~aAmFA
+2	184	12	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+2	185	1	month singular	N	NOM	M	False			شهر	شهر	$ahoru
+2	185	16	month singular	N	ACC	M	True	{l:DET		الشهر	الشهر	{l$~ahora
+2	185	26	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+2	194	1	month singular	N	NOM	M	True	{l:DET		الشهر	الشهر	{l$~ahoru
+2	194	3	month singular	N	GEN	M	True	bi:P + {l:DET		بالشهر	بالشهر	bi{l$~ahori
+2	196	50	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+2	197	2	month plural	N	NOM	MP	False			أشهر	أشهر	>a$ohurN
+2	203	4	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+2	203	9	day dual	N	GEN	MD	False			يومين	يومين	yawomayoni
+2	212	13	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+2	217	3	month singular	N	GEN	M	True	{l:DET		الشهر	الشهر	{l$~ahori
+2	226	7	month plural	N	GEN	MP	False			أشهر	أشهر	>a$ohurK
+2	228	20	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+2	232	23	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+2	234	9	month plural	N	GEN	MP	False			أشهر	أشهر	>a$ohurK
+2	249	40	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+2	254	11	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+2	259	28	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+2	259	31	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+2	264	17	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+2	281	2	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+3	9	5	day singular without pronoun	N	GEN	M	False	li:P		ليوم	ليوم	liyawomK
+3	24	8	day plural	T	ACC	FP	False			أياما	أياما	>ay~aAmFA
+3	25	4	day singular without pronoun	N	GEN	M	False	li:P		ليوم	ليوم	liyawomK
+3	30	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+3	41	12	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+3	55	20	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+3	77	21	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+3	106	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+3	114	3	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+3	140	10	day plural	N	NOM	MP	True	{lo:DET		الأيام	الأيام	{lo>ay~aAmu
+3	155	5	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+3	161	11	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+3	166	3	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+3	167	20	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+3	180	21	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+3	185	8	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+3	194	9	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+4	38	10	day singular without pronoun	N	GEN	M	True	bi:P + {lo:DET		باليوم	باليوم	bi{loyawomi
+4	39	6	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+4	42	1	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+4	59	23	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+4	87	8	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+4	92	52	month dual	N	GEN	MD	False			شهرين	شهرين	$ahorayoni
+4	109	12	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+4	136	23	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+4	141	28	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+4	159	10	day singular without pronoun	T	ACC	M	False	wa:REM		ويوم	ويوم	wayawoma
+4	162	21	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+5	2	9	month singular	N	ACC	M	True	{l:DET		الشهر	الشهر	{l$~ahora
+5	3	31	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+5	3	40	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+5	5	1	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+5	14	18	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+5	36	17	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+5	64	32	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+5	69	11	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+5	89	31	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+5	97	8	month singular	N	ACC	M	True	wa:CONJ + {l:DET		والشهر	والشهر	wa{l$~ahora
+5	109	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+5	119	4	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+6	12	15	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+6	15	8	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+6	16	4	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+6	22	1	day singular without pronoun	T	ACC	M	False	wa:REM		ويوم	ويوم	wayawoma
+6	73	7	day singular without pronoun	T	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+6	73	15	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+6	93	35	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+6	128	1	day singular without pronoun	T	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+6	130	13	day singular with pronoun	N	GEN	M	False		kumo:PRON	يومكم	يومكم	yawomikumo
+6	141	24	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+6	158	15	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+7	8	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+7	14	4	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+7	32	20	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+7	51	9	day singular without pronoun	T	ACC	M	True	fa:REM + {lo:DET		فاليوم	فاليوم	fa{loyawoma
+7	51	14	day singular with pronoun	N	GEN	M	False		himo:PRON	يومهم	يومهم	yawomihimo
+7	53	5	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+7	54	10	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+7	59	19	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+7	163	15	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+7	163	18	day singular without pronoun	T	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+7	167	7	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+7	172	20	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+8	16	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+8	41	24	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+8	41	26	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+8	48	10	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+9	2	5	month plural	N	GEN	MP	False			أشهر	أشهر	>a$ohurK
+9	3	7	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+9	5	3	month plural	N	NOM	MP	True	{lo:DET		الأشهر	الأشهر	{lo>a$ohuru
+9	18	8	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+9	19	10	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+9	25	7	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+9	29	7	day singular without pronoun	N	GEN	M	True	bi:P + {lo:DET		باليوم	باليوم	bi{loyawomi
+9	35	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+9	36	3	month plural	N	GEN	MP	True	{l:DET		الشهور	الشهور	{l$~uhuwri
+9	36	8	month singular	N	ACC	M	False			شهرا	شهرا	$ahorFA
+9	36	12	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+9	44	6	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+9	45	7	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+9	77	6	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+9	99	6	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+9	108	11	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+10	3	10	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+10	15	38	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+10	28	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+10	45	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+10	60	8	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+10	92	1	day singular without pronoun	N	ACC	M	True	fa:REM + {lo:DET		فاليوم	فاليوم	fa{loyawoma
+10	93	19	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+10	102	5	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmi
+11	3	24	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+11	7	8	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+11	8	12	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+11	26	10	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+11	43	11	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+11	60	6	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+11	65	7	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+11	66	13	that-day compound	T			False			يومئذ	يومئذ	yawomi}i*K
+11	77	12	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+11	84	25	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+11	98	3	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+11	99	5	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+11	103	10	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+11	103	15	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+11	105	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+12	54	11	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+12	92	5	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+14	5	13	day plural	N	GEN	MP	False	bi:P		بأيىم	بأيام	bi>ay~aY`mi
+14	18	11	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+14	31	16	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+14	41	6	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+14	42	10	day singular without pronoun	N	GEN	M	False	li:P		ليوم	ليوم	liyawomK
+14	44	3	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+14	48	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+14	49	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+15	35	5	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+15	36	5	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+15	38	2	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+16	25	4	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+16	27	2	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+16	27	18	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+16	63	14	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+16	80	14	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+16	80	16	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+16	84	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+16	87	4	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+16	89	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+16	92	27	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+16	111	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+16	124	12	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+17	13	9	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+17	14	5	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+17	52	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+17	58	8	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+17	62	10	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+17	71	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+17	97	15	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+18	19	12	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+18	19	15	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+18	47	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+18	52	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+18	99	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+18	100	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+18	105	12	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+19	15	3	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+19	15	5	day singular without pronoun	T	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+19	15	7	day singular without pronoun	T	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+19	26	17	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+19	33	3	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+19	33	5	day singular without pronoun	T	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+19	33	7	day singular without pronoun	T	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+19	37	10	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+19	38	4	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+19	38	8	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+19	39	2	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+19	85	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+19	95	3	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+20	59	3	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+20	64	8	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+20	100	6	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+20	101	5	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+20	102	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+20	102	7	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+20	104	12	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+20	108	1	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+20	109	1	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+20	124	10	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+20	126	7	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+21	47	4	day singular without pronoun	N	GEN	M	False	li:P		ليوم	ليوم	liyawomi
+21	103	8	day singular with pronoun	N	NOM	M	False		kumu:PRON	يومكم	يومكم	yawomukumu
+21	104	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+22	2	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+22	9	12	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+22	17	15	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+22	28	8	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+22	47	8	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+22	55	15	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+22	56	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+22	69	4	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+23	16	3	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+23	65	3	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+23	100	15	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+23	101	8	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+23	111	3	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+23	113	3	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+23	113	6	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+24	2	20	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+24	24	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+24	25	1	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+24	37	15	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+24	64	13	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+25	14	3	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+25	17	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+25	22	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+25	22	6	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+25	24	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+25	25	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+25	26	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+25	26	6	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+25	27	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+25	59	9	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+25	69	4	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+26	38	4	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+26	82	7	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+26	87	3	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+26	88	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+26	135	5	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+26	155	8	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+26	156	6	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+26	189	4	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+26	189	9	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+27	83	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+27	87	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+27	89	10	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+28	41	6	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+28	42	6	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+28	61	14	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+28	62	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+28	65	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+28	66	4	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+28	71	10	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+28	72	10	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+28	74	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+29	13	7	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+29	25	14	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+29	36	10	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+29	55	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+30	4	10	that-day compound	T			False	wa:CONJ		ويومئذ	ويومئذ	wayawoma}i*K
+30	12	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+30	14	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+30	14	4	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+30	43	9	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+30	43	15	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+30	55	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+30	56	12	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+30	56	15	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+30	57	1	that-day compound	T			False	fa:REM		فيومئذ	فيومئذ	fayawoma}i*K
+31	33	6	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+32	4	10	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+32	5	11	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+32	14	5	day singular with pronoun	N	GEN	M	False		kumo:PRON	يومكم	يومكم	yawomikumo
+32	25	6	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+32	29	2	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+33	21	13	day singular without pronoun	N	ACC	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawoma
+33	44	2	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+33	66	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+34	12	4	month singular	N	NOM	M	False			شهر	شهر	$ahorN
+34	12	6	month singular	N	NOM	M	False			شهر	شهر	$ahorN
+34	18	16	day plural	N	ACC	MP	False	wa:CONJ		وأياما	وأياما	wa>ay~aAmFA
+34	30	4	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+34	40	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+34	42	1	day singular without pronoun	N	ACC	M	True	fa:REM + {lo:DET		فاليوم	فاليوم	fa{loyawoma
+35	14	11	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+36	54	1	day singular without pronoun	N	ACC	M	True	fa:REM + {lo:DET		فاليوم	فاليوم	fa{loyawoma
+36	55	4	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+36	59	2	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+36	64	2	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+36	65	1	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+37	20	4	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+37	21	2	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+37	26	3	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+37	33	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+37	144	5	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+38	16	7	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+38	26	29	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+38	53	4	day singular without pronoun	N	GEN	M	False	li:P		ليوم	ليوم	liyawomi
+38	78	5	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+38	79	5	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+38	81	2	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+39	13	8	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+39	15	13	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+39	24	6	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+39	31	3	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+39	47	16	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+39	60	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+39	67	9	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+39	71	25	day singular with pronoun	N	GEN	M	False		kumo:PRON	يومكم	يومكم	yawomikumo
+40	9	6	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+40	15	15	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+40	16	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+40	16	12	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+40	17	1	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+40	17	9	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+40	18	2	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+40	27	12	day singular without pronoun	N	GEN	M	False	bi:P		بيوم	بيوم	biyawomi
+40	29	4	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+40	30	9	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+40	32	5	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+40	33	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+40	46	6	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+40	49	11	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+40	51	9	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+40	52	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+41	9	8	day dual	N	GEN	MD	False			يومين	يومين	yawomayoni
+41	10	13	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+41	12	5	day dual	N	GEN	MD	False			يومين	يومين	yawomayoni
+41	16	6	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+41	19	1	day singular without pronoun	T	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+41	40	18	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+41	47	19	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+42	7	12	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+42	45	20	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+42	47	7	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+42	47	17	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+43	39	3	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+43	65	10	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+43	67	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K]
+43	68	5	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+43	83	6	day singular with pronoun	N	ACC	M	False		humu:PRON	يومهم	يومهم	yawomahumu
+44	10	2	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+44	16	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+44	40	2	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+44	41	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+45	14	8	day plural	N	ACC	MP	False			أيام	أيام	>ay~aAma
+45	17	19	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+45	26	9	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+45	27	5	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+45	27	8	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+45	28	10	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+45	34	2	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+45	34	7	day singular with pronoun	N	GEN	M	False		kumo:PRON	يومكم	يومكم	yawomikumo
+45	35	10	day singular without pronoun	T	ACC	M	True	fa:REM + {lo:DET		فاليوم	فاليوم	fa{loyawoma
+46	5	13	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+46	15	13	month singular	N	ACC	M	False			شهرا	شهرا	$ahorFA
+46	20	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+46	20	14	day singular without pronoun	N	ACC	M	True	fa:REM + {lo:DET		فاليوم	فاليوم	fa{loyawoma
+46	21	24	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+46	34	1	day singular without pronoun	N	ACC	M	False	wa:CONJ		ويوم	ويوم	wayawoma
+46	35	12	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+50	20	5	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+50	22	11	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+50	30	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+50	34	4	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+50	38	9	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+50	41	2	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+50	42	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+50	42	6	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+50	44	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+51	12	3	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+51	13	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+51	60	5	day singular with pronoun	N	GEN	M	False		himu:PRON	يومهم	يومهم	yawomihimu
+52	9	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+52	11	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+52	13	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+52	45	4	day singular with pronoun	N	ACC	M	False		humu:PRON	يومهم	يومهم	yawomahumu
+52	46	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+54	6	3	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+54	8	7	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+54	19	7	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+54	48	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+55	29	7	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+55	39	1	that-day compound	T			False	fa:REM		فيومئذ	فيومئذ	fayawoma}i*K
+56	50	4	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+56	56	3	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+57	4	8	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+57	12	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+57	12	11	day singular without pronoun	N	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+57	13	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+57	15	1	day singular without pronoun	N	ACC	M	True	fa:REM + {lo:DET		فاليوم	فاليوم	fa{loyawoma
+58	4	5	month dual	N	GEN	MD	False			شهرين	شهرين	$ahorayoni
+58	6	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+58	7	41	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+58	18	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+58	22	6	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+60	3	6	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+60	6	11	day singular without pronoun	N	ACC	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawoma
+62	9	8	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+64	9	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+64	9	3	day singular without pronoun	N	GEN	M	False	li:P		ليوم	ليوم	liyawomi
+64	9	6	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+65	2	23	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+65	4	11	month plural	N	GEN	MP	False			أشهر	أشهر	>a$ohurK
+66	7	6	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+66	8	21	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+68	24	4	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+68	39	7	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomi
+68	42	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+69	7	6	day plural	N	GEN	MP	False			أيام	أيام	>ay~aAmK
+69	15	1	that-day compound	T			False	fa:RSLT		فيومئذ	فيومئذ	fayawoma}i*K
+69	16	4	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+69	17	8	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+69	18	1	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+69	24	7	day plural	N	GEN	MP	True	{lo:DET		الأيام	الأيام	{lo>ay~aAmi
+69	35	3	day singular without pronoun	T	ACC	M	True	{lo:DET		اليوم	اليوم	{loyawoma
+70	4	6	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+70	8	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+70	11	8	that-day compound	T			False			يومئذ	يومئذ	yawomi}i*K]
+70	26	3	day singular without pronoun	N	GEN	M	False	bi:P		بيوم	بيوم	biyawomi
+70	42	6	day singular with pronoun	N	ACC	M	False		humu:PRON	يومهم	يومهم	yawomahumu
+70	43	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+70	44	6	day singular without pronoun	N	NOM	M	True	{lo:DET		اليوم	اليوم	{loyawomu
+73	14	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+73	17	5	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+74	9	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+74	9	3	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomN
+74	46	3	day singular without pronoun	N	GEN	M	False	bi:P		بيوم	بيوم	biyawomi
+75	1	3	day singular without pronoun	N	GEN	M	False	bi:P		بيوم	بيوم	biyawomi
+75	6	3	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+75	10	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+75	12	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+75	13	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K]
+75	22	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+75	24	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K]
+75	30	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+76	7	4	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+76	10	5	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+76	11	5	day singular without pronoun	N	GEN	M	True	{lo:DET		اليوم	اليوم	{loyawomi
+76	27	7	day singular without pronoun	N	ACC	M	False			يوما	يوما	yawomFA
+77	12	2	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+77	13	1	day singular without pronoun	N	GEN	M	False	li:P		ليوم	ليوم	liyawomi
+77	14	4	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+77	15	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	19	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	24	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	28	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	34	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	35	2	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+77	37	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	38	2	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+77	40	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	45	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	47	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+77	49	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+78	17	2	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+78	18	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+78	38	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+78	39	2	day singular without pronoun	N	NOM	M	True	{lo:DET		اليوم	اليوم	{loyawomu
+78	40	5	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+79	6	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+79	8	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+79	35	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+79	46	2	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+80	34	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+80	37	4	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+80	38	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+80	40	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+82	15	2	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+82	17	4	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+82	18	5	day singular without pronoun	N	NOM	M	False			يوم	يوم	yawomu
+82	19	1	day singular without pronoun	N	ACC	M	False			يوم	يوم	yawoma
+82	19	8	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+83	5	1	day singular without pronoun	N	GEN	M	False	li:P		ليوم	ليوم	liyawomK
+83	6	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+83	10	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+83	11	3	day singular without pronoun	N	GEN	M	False	bi:P		بيوم	بيوم	biyawomi
+83	15	5	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+83	34	1	day singular without pronoun	T	ACC	M	True	fa:REM + {lo:DET		فاليوم	فاليوم	fa{loyawoma
+85	2	1	day singular without pronoun	N	GEN	M	True	wa:CONJ + {lo:DET		واليوم	واليوم	wa{loyawomi
+86	9	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+88	2	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+88	8	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+89	23	2	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K]
+89	23	4	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+89	25	1	that-day compound	T			False	fa:REM		فيومئذ	فيومئذ	fayawoma}i*K
+90	14	4	day singular without pronoun	N	GEN	M	False			يوم	يوم	yawomK
+97	3	6	month singular	N	GEN	M	False			شهر	شهر	$ahorK
+99	4	1	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+99	6	1	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+100	11	4	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K
+101	4	1	day singular without pronoun	T	ACC	M	False			يوم	يوم	yawoma
+102	8	3	that-day compound	T			False			يومئذ	يومئذ	yawoma}i*K

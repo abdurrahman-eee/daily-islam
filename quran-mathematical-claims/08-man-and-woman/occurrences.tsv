@@ -1,0 +1,220 @@
+rule	source	chapter	verse	word	form	lemma
+Man, noun lemma	Corpus v0.4	2	282	59	rajulayoni	rajul
+Man, noun lemma	Corpus v0.4	2	282	60	farajulN	rajul
+Man, noun lemma	Corpus v0.4	4	12	52	rajulN	rajul
+Man, noun lemma	Corpus v0.4	5	23	2	rajulaAni	rajul
+Man, noun lemma	Corpus v0.4	6	9	5	rajulFA	rajul
+Man, noun lemma	Corpus v0.4	7	63	8	rajulK	rajul
+Man, noun lemma	Corpus v0.4	7	69	8	rajulK	rajul
+Man, noun lemma	Corpus v0.4	7	155	5	rajulFA	rajul
+Man, noun lemma	Corpus v0.4	10	2	7	rajulK	rajul
+Man, noun lemma	Corpus v0.4	11	78	25	rajulN	rajul
+Man, noun lemma	Corpus v0.4	16	76	4	r~ajulayoni	rajul
+Man, noun lemma	Corpus v0.4	17	47	18	rajulFA	rajul
+Man, noun lemma	Corpus v0.4	18	32	4	r~ajulayoni	rajul
+Man, noun lemma	Corpus v0.4	18	37	16	rajulFA	rajul
+Man, noun lemma	Corpus v0.4	23	25	4	rajulN[	rajul
+Man, noun lemma	Corpus v0.4	23	38	4	rajulN	rajul
+Man, noun lemma	Corpus v0.4	25	8	16	rajulFA	rajul
+Man, noun lemma	Corpus v0.4	28	15	10	rajulayoni	rajul
+Man, noun lemma	Corpus v0.4	28	20	2	rajulN	rajul
+Man, noun lemma	Corpus v0.4	33	4	4	lirajulK	rajul
+Man, noun lemma	Corpus v0.4	34	7	7	rajulK	rajul
+Man, noun lemma	Corpus v0.4	34	43	10	rajulN	rajul
+Man, noun lemma	Corpus v0.4	36	20	5	rajulN	rajul
+Man, noun lemma	Corpus v0.4	39	29	4	r~ajulFA	rajul
+Man, noun lemma	Corpus v0.4	39	29	8	warajulFA	rajul
+Man, noun lemma	Corpus v0.4	39	29	10	l~irajulK	rajul
+Man, noun lemma	Corpus v0.4	40	28	2	rajulN	rajul
+Man, noun lemma	Corpus v0.4	40	28	10	rajulFA	rajul
+Man, noun lemma	Corpus v0.4	43	31	7	rajulK	rajul
+Man, grammatical singular	Corpus v0.4	2	282	60	farajulN	rajul
+Man, grammatical singular	Corpus v0.4	4	12	52	rajulN	rajul
+Man, grammatical singular	Corpus v0.4	6	9	5	rajulFA	rajul
+Man, grammatical singular	Corpus v0.4	7	63	8	rajulK	rajul
+Man, grammatical singular	Corpus v0.4	7	69	8	rajulK	rajul
+Man, grammatical singular	Corpus v0.4	7	155	5	rajulFA	rajul
+Man, grammatical singular	Corpus v0.4	10	2	7	rajulK	rajul
+Man, grammatical singular	Corpus v0.4	11	78	25	rajulN	rajul
+Man, grammatical singular	Corpus v0.4	17	47	18	rajulFA	rajul
+Man, grammatical singular	Corpus v0.4	18	37	16	rajulFA	rajul
+Man, grammatical singular	Corpus v0.4	23	25	4	rajulN[	rajul
+Man, grammatical singular	Corpus v0.4	23	38	4	rajulN	rajul
+Man, grammatical singular	Corpus v0.4	25	8	16	rajulFA	rajul
+Man, grammatical singular	Corpus v0.4	28	20	2	rajulN	rajul
+Man, grammatical singular	Corpus v0.4	33	4	4	lirajulK	rajul
+Man, grammatical singular	Corpus v0.4	34	7	7	rajulK	rajul
+Man, grammatical singular	Corpus v0.4	34	43	10	rajulN	rajul
+Man, grammatical singular	Corpus v0.4	36	20	5	rajulN	rajul
+Man, grammatical singular	Corpus v0.4	39	29	4	r~ajulFA	rajul
+Man, grammatical singular	Corpus v0.4	39	29	8	warajulFA	rajul
+Man, grammatical singular	Corpus v0.4	39	29	10	l~irajulK	rajul
+Man, grammatical singular	Corpus v0.4	40	28	2	rajulN	rajul
+Man, grammatical singular	Corpus v0.4	40	28	10	rajulFA	rajul
+Man, grammatical singular	Corpus v0.4	43	31	7	rajulK	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	2	282	59	rajulayoni	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	2	282	60	farajulN	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	4	12	52	rajulN	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	5	23	2	rajulaAni	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	6	9	5	rajulFA	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	7	63	8	rajulK	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	7	69	8	rajulK	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	7	155	5	rajulFA	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	10	2	7	rajulK	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	11	78	25	rajulN	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	16	76	4	r~ajulayoni	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	17	47	18	rajulFA	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	18	32	4	r~ajulayoni	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	18	37	16	rajulFA	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	23	25	4	rajulN[	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	23	38	4	rajulN	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	25	8	16	rajulFA	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	28	15	10	rajulayoni	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	28	20	2	rajulN	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	33	4	4	lirajulK	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	34	7	7	rajulK	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	34	43	10	rajulN	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	36	20	5	rajulN	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	39	29	4	r~ajulFA	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	39	29	8	warajulFA	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	39	29	10	l~irajulK	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	40	28	2	rajulN	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	40	28	10	rajulFA	rajul
+Man, without possessive pronoun suffix	Corpus v0.4	43	31	7	rajulK	rajul
+Woman, noun lemma	Corpus v0.4	2	282	61	wa{mora>ataAni	{mora>at
+Woman, noun lemma	Corpus v0.4	3	35	3	{mora>atu	{mora>at
+Woman, noun lemma	Corpus v0.4	3	40	10	wa{mora>atiY	{mora>at
+Woman, noun lemma	Corpus v0.4	4	12	56	{mora>apN	{mora>at
+Woman, noun lemma	Corpus v0.4	4	128	2	{mora>apN	{mora>at
+Woman, noun lemma	Corpus v0.4	7	83	4	{mora>atahu,	{mora>at
+Woman, noun lemma	Corpus v0.4	11	71	1	wa{mora>atuhu,	{mora>at
+Woman, noun lemma	Corpus v0.4	11	81	19	{mora>ataka	{mora>at
+Woman, noun lemma	Corpus v0.4	12	21	6	li{mora>atihi.^	{mora>at
+Woman, noun lemma	Corpus v0.4	12	30	5	{mora>atu	{mora>at
+Woman, noun lemma	Corpus v0.4	12	51	18	{mora>atu	{mora>at
+Woman, noun lemma	Corpus v0.4	15	60	2	{mora>atahu,	{mora>at
+Woman, noun lemma	Corpus v0.4	19	5	7	{mora>atiY	{mora>at
+Woman, noun lemma	Corpus v0.4	19	8	8	{mora>atiY	{mora>at
+Woman, noun lemma	Corpus v0.4	27	23	3	{mora>apF	{mora>at
+Woman, noun lemma	Corpus v0.4	27	57	4	{mora>atahu,	{mora>at
+Woman, noun lemma	Corpus v0.4	28	9	2	{mora>atu	{mora>at
+Woman, noun lemma	Corpus v0.4	28	23	14	{mora>atayoni	{mora>at
+Woman, noun lemma	Corpus v0.4	29	32	13	{mora>atahu,	{mora>at
+Woman, noun lemma	Corpus v0.4	29	33	20	{mora>ataka	{mora>at
+Woman, noun lemma	Corpus v0.4	33	50	28	wa{mora>apF	{mora>at
+Woman, noun lemma	Corpus v0.4	51	29	2	{mora>atuhu,	{mora>at
+Woman, noun lemma	Corpus v0.4	66	10	6	{mora>ata	{mora>at
+Woman, noun lemma	Corpus v0.4	66	10	8	wa{mora>ata	{mora>at
+Woman, noun lemma	Corpus v0.4	66	11	6	{mora>ata	{mora>at
+Woman, noun lemma	Corpus v0.4	111	4	1	wa{mora>atuhu,	{mora>at
+Woman, grammatical singular	Corpus v0.4	3	35	3	{mora>atu	{mora>at
+Woman, grammatical singular	Corpus v0.4	3	40	10	wa{mora>atiY	{mora>at
+Woman, grammatical singular	Corpus v0.4	4	12	56	{mora>apN	{mora>at
+Woman, grammatical singular	Corpus v0.4	4	128	2	{mora>apN	{mora>at
+Woman, grammatical singular	Corpus v0.4	7	83	4	{mora>atahu,	{mora>at
+Woman, grammatical singular	Corpus v0.4	11	71	1	wa{mora>atuhu,	{mora>at
+Woman, grammatical singular	Corpus v0.4	11	81	19	{mora>ataka	{mora>at
+Woman, grammatical singular	Corpus v0.4	12	21	6	li{mora>atihi.^	{mora>at
+Woman, grammatical singular	Corpus v0.4	12	30	5	{mora>atu	{mora>at
+Woman, grammatical singular	Corpus v0.4	12	51	18	{mora>atu	{mora>at
+Woman, grammatical singular	Corpus v0.4	15	60	2	{mora>atahu,	{mora>at
+Woman, grammatical singular	Corpus v0.4	19	5	7	{mora>atiY	{mora>at
+Woman, grammatical singular	Corpus v0.4	19	8	8	{mora>atiY	{mora>at
+Woman, grammatical singular	Corpus v0.4	27	23	3	{mora>apF	{mora>at
+Woman, grammatical singular	Corpus v0.4	27	57	4	{mora>atahu,	{mora>at
+Woman, grammatical singular	Corpus v0.4	28	9	2	{mora>atu	{mora>at
+Woman, grammatical singular	Corpus v0.4	29	32	13	{mora>atahu,	{mora>at
+Woman, grammatical singular	Corpus v0.4	29	33	20	{mora>ataka	{mora>at
+Woman, grammatical singular	Corpus v0.4	33	50	28	wa{mora>apF	{mora>at
+Woman, grammatical singular	Corpus v0.4	51	29	2	{mora>atuhu,	{mora>at
+Woman, grammatical singular	Corpus v0.4	66	10	6	{mora>ata	{mora>at
+Woman, grammatical singular	Corpus v0.4	66	10	8	wa{mora>ata	{mora>at
+Woman, grammatical singular	Corpus v0.4	66	11	6	{mora>ata	{mora>at
+Woman, grammatical singular	Corpus v0.4	111	4	1	wa{mora>atuhu,	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	2	282	61	wa{mora>ataAni	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	3	35	3	{mora>atu	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	4	12	56	{mora>apN	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	4	128	2	{mora>apN	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	12	30	5	{mora>atu	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	12	51	18	{mora>atu	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	27	23	3	{mora>apF	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	28	9	2	{mora>atu	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	28	23	14	{mora>atayoni	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	33	50	28	wa{mora>apF	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	66	10	6	{mora>ata	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	66	10	8	wa{mora>ata	{mora>at
+Woman, without possessive pronoun suffix	Corpus v0.4	66	11	6	{mora>ata	{mora>at
+Male, dhakar lemma	Corpus v0.4	3	36	13	{l*~akaru	*akar
+Male, dhakar lemma	Corpus v0.4	3	195	11	*akarK	*akar
+Male, dhakar lemma	Corpus v0.4	4	11	5	lil*~akari	*akar
+Male, dhakar lemma	Corpus v0.4	4	124	6	*akarK	*akar
+Male, dhakar lemma	Corpus v0.4	4	176	38	falil*~akari	*akar
+Male, dhakar lemma	Corpus v0.4	6	139	8	l~i*ukuwrinaA	*akar
+Male, dhakar lemma	Corpus v0.4	6	143	10	'aA^l*~akarayoni	*akar
+Male, dhakar lemma	Corpus v0.4	6	144	8	'aA^l*~akarayoni	*akar
+Male, dhakar lemma	Corpus v0.4	16	97	5	*akarK	*akar
+Male, dhakar lemma	Corpus v0.4	26	165	2	{l*~ukoraAna	*akar
+Male, dhakar lemma	Corpus v0.4	40	40	12	*akarK	*akar
+Male, dhakar lemma	Corpus v0.4	42	49	15	{l*~ukuwra	*akar
+Male, dhakar lemma	Corpus v0.4	42	50	3	*ukoraAnFA	*akar
+Male, dhakar lemma	Corpus v0.4	49	13	6	*akarK	*akar
+Male, dhakar lemma	Corpus v0.4	53	21	2	{l*~akaru	*akar
+Male, dhakar lemma	Corpus v0.4	53	45	4	{l*~akara	*akar
+Male, dhakar lemma	Corpus v0.4	75	39	4	{l*~akara	*akar
+Male, dhakar lemma	Corpus v0.4	92	3	3	{l*~akara	*akar
+Female, unthā lemma	Corpus v0.4	2	178	13	wa{lo>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	2	178	14	bi{lo>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	3	36	7	>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	3	36	14	ka{lo>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	3	195	13	>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	4	117	6	<ina`vFA	>unvaY`
+Female, unthā lemma	Corpus v0.4	4	124	8	>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	13	8	6	>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	16	58	4	bi{lo>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	16	97	7	>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	17	40	7	<ina`vFA	>unvaY`
+Female, unthā lemma	Corpus v0.4	35	11	14	>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	37	150	4	<ina`vFA	>unvaY`
+Female, unthā lemma	Corpus v0.4	40	40	14	>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	41	47	14	>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	42	49	11	<ina`vFA	>unvaY`
+Female, unthā lemma	Corpus v0.4	42	50	4	wa<ina`vFA	>unvaY`
+Female, unthā lemma	Corpus v0.4	43	19	7	<ina`vFA	>unvaY`
+Female, unthā lemma	Corpus v0.4	49	13	7	wa>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	53	21	4	{lo>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	53	27	9	{lo>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	53	45	5	wa{lo>unvaY`	>unvaY`
+Female, unthā lemma	Corpus v0.4	75	39	5	wa{lo>unvaY`^	>unvaY`
+Female, unthā lemma	Corpus v0.4	92	3	4	wa{lo>unvaY`^	>unvaY`
+Uthmani standalone رجل	Uthmani	4	12	52	رجل	
+Uthmani standalone رجل	Uthmani	7	63	8	رجل	
+Uthmani standalone رجل	Uthmani	7	69	8	رجل	
+Uthmani standalone رجل	Uthmani	10	2	7	رجل	
+Uthmani standalone رجل	Uthmani	11	78	25	رجل	
+Uthmani standalone رجل	Uthmani	23	25	4	رجل	
+Uthmani standalone رجل	Uthmani	23	38	4	رجل	
+Uthmani standalone رجل	Uthmani	28	20	2	رجل	
+Uthmani standalone رجل	Uthmani	34	7	7	رجل	
+Uthmani standalone رجل	Uthmani	34	43	10	رجل	
+Uthmani standalone رجل	Uthmani	36	20	5	رجل	
+Uthmani standalone رجل	Uthmani	40	28	2	رجل	
+Uthmani standalone رجل	Uthmani	43	31	7	رجل	
+Simple Plain standalone رجل	Simple Plain	4	12	52	رجل	
+Simple Plain standalone رجل	Simple Plain	7	63	8	رجل	
+Simple Plain standalone رجل	Simple Plain	7	69	8	رجل	
+Simple Plain standalone رجل	Simple Plain	10	2	7	رجل	
+Simple Plain standalone رجل	Simple Plain	11	78	26	رجل	
+Simple Plain standalone رجل	Simple Plain	23	25	4	رجل	
+Simple Plain standalone رجل	Simple Plain	23	38	4	رجل	
+Simple Plain standalone رجل	Simple Plain	28	20	2	رجل	
+Simple Plain standalone رجل	Simple Plain	34	7	7	رجل	
+Simple Plain standalone رجل	Simple Plain	34	43	10	رجل	
+Simple Plain standalone رجل	Simple Plain	36	20	5	رجل	
+Simple Plain standalone رجل	Simple Plain	40	28	2	رجل	
+Simple Plain standalone رجل	Simple Plain	43	31	7	رجل	
+Uthmani standalone امرأة	Uthmani	4	12	56	امرأة	
+Uthmani standalone امرأة	Uthmani	4	128	2	امرأة	
+Uthmani standalone امرأة	Uthmani	27	23	3	امرأة	
+Simple Plain standalone امرأة	Simple Plain	4	12	56	امرأة	
+Simple Plain standalone امرأة	Simple Plain	4	128	2	امرأة	
+Simple Plain standalone امرأة	Simple Plain	27	23	3	امرأة	

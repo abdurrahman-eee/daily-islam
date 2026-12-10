@@ -1,0 +1,22 @@
+material	process	endpoint_selection	unit_and_rounding	target	first_verse	last_verse	boundary_rule	verse_count	error
+Silver	melting	same material	Celsius floor or nearest	961, 962	3:14	9:34	exclude both	961	0
+Silver	melting	same material	Celsius floor or nearest	961, 962	3:14	9:34	ordinal difference	962	0
+Silver	melting	same material	Celsius floor or nearest	961, 962	3:14	9:34	include both	963	1
+Silver	melting	same material or selected thermal lemma	Celsius floor or nearest	961, 962	3:14	9:34	exclude both	961	0
+Silver	melting	same material or selected thermal lemma	Celsius floor or nearest	961, 962	3:14	9:34	ordinal difference	962	0
+Silver	melting	same material or selected thermal lemma	Celsius floor or nearest	961, 962	3:14	9:34	include both	963	1
+Silver	melting	same material or selected thermal lemma	Celsius floor or nearest	961, 962	3:14	9:35	exclude both	962	0
+Silver	melting	same material or selected thermal lemma	Celsius floor or nearest	961, 962	3:14	9:35	ordinal difference	963	1
+Iron	melting	same material	Celsius floor or nearest	1538	17:50	34:10	ordinal difference	1537	1
+Iron	melting	same material	Celsius floor or nearest	1538	17:50	34:10	include both	1538	0
+Iron	boiling	same material	Celsius floor or nearest	2862	18:96	57:25	exclude both	2863	1
+Iron	melting	same material or selected thermal lemma	Celsius floor or nearest	1538	17:50	34:10	ordinal difference	1537	1
+Iron	melting	same material or selected thermal lemma	Celsius floor or nearest	1538	17:50	34:10	include both	1538	0
+Iron	melting	same material or selected thermal lemma	Kelvin nearest	1811	18:96	38:76	ordinal difference	1810	1
+Iron	melting	same material or selected thermal lemma	Kelvin nearest	1811	18:96	38:76	include both	1811	0
+Iron	boiling	same material or selected thermal lemma	Celsius floor or nearest	2862	18:96	57:25	exclude both	2863	1
+Gold	melting	same material or selected thermal lemma	Celsius floor or nearest	1064	3:14	10:8	exclude both	1064	0
+Gold	melting	same material or selected thermal lemma	Celsius floor or nearest	1064	3:14	10:8	ordinal difference	1065	1
+Gold	melting	same material or selected thermal lemma	Celsius floor or nearest	1064	22:23	35:21	ordinal difference	1063	1
+Gold	melting	same material or selected thermal lemma	Celsius floor or nearest	1064	22:23	35:21	include both	1064	0
+Gold	melting	same material or selected thermal lemma	Celsius floor or nearest	1064	43:53	71:25	exclude both	1065	1

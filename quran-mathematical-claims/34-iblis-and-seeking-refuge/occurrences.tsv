@@ -1,0 +1,69 @@
+rule	source	chapter	verse	word	form	lemma
+Iblīs proper name	Corpus v0.4	2	34	8	<iboliysa	<iboliys
+Iblīs proper name	Corpus v0.4	7	11	12	<iboliysa	<iboliys
+Iblīs proper name	Corpus v0.4	15	31	2	<iboliysa	<iboliys
+Iblīs proper name	Corpus v0.4	15	32	2	ya`^<iboliysu	<iboliys
+Iblīs proper name	Corpus v0.4	17	61	8	<iboliysa	<iboliys
+Iblīs proper name	Corpus v0.4	18	50	8	<iboliysa	<iboliys
+Iblīs proper name	Corpus v0.4	20	116	8	<iboliysa	<iboliys
+Iblīs proper name	Corpus v0.4	26	95	2	<iboliysa	<iboliys
+Iblīs proper name	Corpus v0.4	34	20	4	<iboliysu	<iboliys
+Iblīs proper name	Corpus v0.4	38	74	2	<iboliysa	<iboliys
+Iblīs proper name	Corpus v0.4	38	75	2	ya`^<iboliysu	<iboliys
+Aʿūdhu, first person singular imperfect	Corpus v0.4	2	67	15	>aEuw*u	Eu*o
+Aʿūdhu, first person singular imperfect	Corpus v0.4	11	47	4	>aEuw*u	Eu*o
+Aʿūdhu, first person singular imperfect	Corpus v0.4	19	18	3	>aEuw*u	Eu*o
+Aʿūdhu, first person singular imperfect	Corpus v0.4	23	97	3	>aEuw*u	Eu*o
+Aʿūdhu, first person singular imperfect	Corpus v0.4	23	98	1	wa>aEuw*u	Eu*o
+Aʿūdhu, first person singular imperfect	Corpus v0.4	113	1	2	>aEuw*u	Eu*o
+Aʿūdhu, first person singular imperfect	Corpus v0.4	114	1	2	>aEuw*u	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	2	67	15	>aEuw*u	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	11	47	4	>aEuw*u	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	19	18	3	>aEuw*u	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	23	97	3	>aEuw*u	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	23	98	1	wa>aEuw*u	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	40	27	4	Eu*otu	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	44	20	2	Eu*otu	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	113	1	2	>aEuw*u	Eu*o
+Form-I refuge verb, first person singular across tenses	Corpus v0.4	114	1	2	>aEuw*u	Eu*o
+First person singular across form I and form IV	Corpus v0.4	2	67	15	>aEuw*u	Eu*o
+First person singular across form I and form IV	Corpus v0.4	3	36	19	>uEiy*uhaA	>uEiy*u
+First person singular across form I and form IV	Corpus v0.4	11	47	4	>aEuw*u	Eu*o
+First person singular across form I and form IV	Corpus v0.4	19	18	3	>aEuw*u	Eu*o
+First person singular across form I and form IV	Corpus v0.4	23	97	3	>aEuw*u	Eu*o
+First person singular across form I and form IV	Corpus v0.4	23	98	1	wa>aEuw*u	Eu*o
+First person singular across form I and form IV	Corpus v0.4	40	27	4	Eu*otu	Eu*o
+First person singular across form I and form IV	Corpus v0.4	44	20	2	Eu*otu	Eu*o
+First person singular across form I and form IV	Corpus v0.4	113	1	2	>aEuw*u	Eu*o
+First person singular across form I and form IV	Corpus v0.4	114	1	2	>aEuw*u	Eu*o
+All tokens from the refuge root	Corpus v0.4	2	67	15	>aEuw*u	Eu*o
+All tokens from the refuge root	Corpus v0.4	3	36	19	>uEiy*uhaA	>uEiy*u
+All tokens from the refuge root	Corpus v0.4	7	200	6	fa{sotaEi*o	{sotaEi*o
+All tokens from the refuge root	Corpus v0.4	11	47	4	>aEuw*u	Eu*o
+All tokens from the refuge root	Corpus v0.4	12	23	14	maEaA*a	maEaA*
+All tokens from the refuge root	Corpus v0.4	12	79	2	maEaA*a	maEaA*
+All tokens from the refuge root	Corpus v0.4	16	98	4	fa{sotaEi*o	{sotaEi*o
+All tokens from the refuge root	Corpus v0.4	19	18	3	>aEuw*u	Eu*o
+All tokens from the refuge root	Corpus v0.4	23	97	3	>aEuw*u	Eu*o
+All tokens from the refuge root	Corpus v0.4	23	98	1	wa>aEuw*u	Eu*o
+All tokens from the refuge root	Corpus v0.4	40	27	4	Eu*otu	Eu*o
+All tokens from the refuge root	Corpus v0.4	40	56	18	fa{sotaEi*o	{sotaEi*o
+All tokens from the refuge root	Corpus v0.4	41	36	6	fa{sotaEi*o	{sotaEi*o
+All tokens from the refuge root	Corpus v0.4	44	20	2	Eu*otu	Eu*o
+All tokens from the refuge root	Corpus v0.4	72	6	6	yaEuw*uwna	Eu*o
+All tokens from the refuge root	Corpus v0.4	113	1	2	>aEuw*u	Eu*o
+All tokens from the refuge root	Corpus v0.4	114	1	2	>aEuw*u	Eu*o
+Uthmani standalone أعوذ / وأعوذ	Uthmani	2	67	15	أعوذ	
+Uthmani standalone أعوذ / وأعوذ	Uthmani	11	47	4	أعوذ	
+Uthmani standalone أعوذ / وأعوذ	Uthmani	19	18	3	أعوذ	
+Uthmani standalone أعوذ / وأعوذ	Uthmani	23	97	3	أعوذ	
+Uthmani standalone أعوذ / وأعوذ	Uthmani	23	98	1	وأعوذ	
+Uthmani standalone أعوذ / وأعوذ	Uthmani	113	1	2	أعوذ	
+Uthmani standalone أعوذ / وأعوذ	Uthmani	114	1	2	أعوذ	
+Simple Plain standalone أعوذ / وأعوذ	Simple Plain	2	67	15	أعوذ	
+Simple Plain standalone أعوذ / وأعوذ	Simple Plain	11	47	4	أعوذ	
+Simple Plain standalone أعوذ / وأعوذ	Simple Plain	19	18	3	أعوذ	
+Simple Plain standalone أعوذ / وأعوذ	Simple Plain	23	97	3	أعوذ	
+Simple Plain standalone أعوذ / وأعوذ	Simple Plain	23	98	1	وأعوذ	
+Simple Plain standalone أعوذ / وأعوذ	Simple Plain	113	1	2	أعوذ	
+Simple Plain standalone أعوذ / وأعوذ	Simple Plain	114	1	2	أعوذ	

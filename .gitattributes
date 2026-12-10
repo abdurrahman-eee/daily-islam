@@ -1,0 +1,5 @@
+# Keep upstream snapshot bytes stable for the verifiers' SHA-256 checks.
+quran-land-sea/sources/*.txt -text
+quran-mathematical-claims/**/sources/*.txt -text
+quran-mathematical-claims/**/sources/*.csv -text
+quran-mathematical-claims/**/sources/*.json -text

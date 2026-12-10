@@ -1,0 +1,55 @@
+group	chapter	verse	first_word	second_word	coverage	direct_relations
+people of garden	2	82	6	7	same graph	poss
+people of garden	7	42	11	12	same graph	poss
+people of garden	7	44	2	3	same graph	poss
+people of garden	7	46	10	11	same graph	poss
+people of garden	7	50	4	5	same graph	poss
+people of garden	10	26	12	13	verse not annotated	
+people of garden	11	23	10	11	verse not annotated	
+people of garden	25	24	1	2	verse not annotated	
+people of garden	36	55	2	3	verse not annotated	
+people of garden	46	14	2	3	verse not annotated	
+people of garden	46	16	12	13	verse not annotated	
+people of garden	59	20	5	6	same graph	poss
+people of garden	59	20	7	8	same graph	poss
+people of garden	68	17	5	6	same graph	poss
+people of fire	2	39	6	7	same graph	poss
+people of fire	2	81	9	10	same graph	poss
+people of fire	2	217	53	54	same graph	poss
+people of fire	2	257	20	21	same graph	poss
+people of fire	2	275	41	42	same graph	poss
+people of fire	3	116	14	15	same graph	poss
+people of fire	5	29	9	10	same graph	poss
+people of fire	7	36	7	8	same graph	poss
+people of fire	7	44	4	5	same graph	poss
+people of fire	7	47	5	6	same graph	poss
+people of fire	7	50	2	3	same graph	poss
+people of fire	10	27	23	24	verse not annotated	
+people of fire	13	5	21	22	verse not annotated	
+people of fire	39	8	33	34	verse not annotated	
+people of fire	40	6	9	10	verse not annotated	
+people of fire	40	43	21	22	verse not annotated	
+people of fire	58	17	11	12	verse not annotated	
+people of fire	59	20	3	4	same graph	poss
+people of fire	64	10	6	7	same graph	poss
+people of fire	74	31	3	4	same graph	poss
+people of blaze	2	119	9	10	same graph	poss
+people of blaze	5	10	6	7	same graph	poss
+people of blaze	5	86	6	7	same graph	poss
+people of blaze	9	113	19	20	verse not annotated	
+people of blaze	22	51	7	8	verse not annotated	
+people of blaze	57	19	19	20	verse not annotated	
+seven heavens	2	29	14	15	same graph	poss
+seven heavens	17	44	3	4	verse not annotated	
+seven heavens	23	86	4	5	verse not annotated	
+seven heavens	41	12	2	3	verse not annotated	
+seven heavens	65	12	4	5	same graph	poss
+seven heavens	67	3	3	4	same graph	poss
+seven heavens	71	15	6	7	same graph	poss
+land and sea	6	59	11	12	same graph	conj
+land and sea	6	63	6	7	same graph	conj
+land and sea	6	97	10	11	same graph	conj
+land and sea	10	22	5	6	verse not annotated	
+land and sea	17	70	7	8	verse not annotated	
+land and sea	27	63	5	6	verse not annotated	
+land and sea	30	41	4	5	verse not annotated	

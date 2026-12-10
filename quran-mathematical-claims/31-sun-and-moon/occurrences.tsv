@@ -1,0 +1,111 @@
+rule	source	chapter	verse	word	form	lemma
+Shams, all sun lemma tokens	Corpus v0.4	2	258	29	bi{l$~amosi	$amos
+Shams, all sun lemma tokens	Corpus v0.4	6	78	3	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	6	96	6	wa{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	7	54	20	wa{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	10	5	4	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	12	4	11	wa{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	13	2	13	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	14	33	3	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	16	12	5	wa{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	17	78	4	{l$~amosi	$amos
+Shams, all sun lemma tokens	Corpus v0.4	18	17	2	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	18	86	5	{l$~amosi	$amos
+Shams, all sun lemma tokens	Corpus v0.4	18	90	5	{l$~amosi	$amos
+Shams, all sun lemma tokens	Corpus v0.4	20	130	10	{l$~amosi	$amos
+Shams, all sun lemma tokens	Corpus v0.4	21	33	6	wa{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	22	18	13	wa{l$~amosu	$amos
+Shams, all sun lemma tokens	Corpus v0.4	25	45	14	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	27	24	4	lil$~amosi	$amos
+Shams, all sun lemma tokens	Corpus v0.4	29	61	8	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	31	29	14	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	35	13	10	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	36	38	1	wa{l$~amosu	$amos
+Shams, all sun lemma tokens	Corpus v0.4	36	40	2	{l$~amosu	$amos
+Shams, all sun lemma tokens	Corpus v0.4	39	5	14	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	41	37	5	wa{l$~amosu	$amos
+Shams, all sun lemma tokens	Corpus v0.4	41	37	9	lil$~amosi	$amos
+Shams, all sun lemma tokens	Corpus v0.4	50	39	10	{l$~amosi	$amos
+Shams, all sun lemma tokens	Corpus v0.4	55	5	1	{l$~amosu	$amos
+Shams, all sun lemma tokens	Corpus v0.4	71	16	6	{l$~amosa	$amos
+Shams, all sun lemma tokens	Corpus v0.4	75	9	2	{l$~amosu	$amos
+Shams, all sun lemma tokens	Corpus v0.4	76	13	8	$amosFA	$amos
+Shams, all sun lemma tokens	Corpus v0.4	81	1	2	{l$~amosu	$amos
+Shams, all sun lemma tokens	Corpus v0.4	91	1	1	wa{l$~amosi	$amos
+Qamar, all moon lemma tokens	Corpus v0.4	6	77	3	{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	6	96	7	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	7	54	21	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	10	5	6	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	12	4	12	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	13	2	14	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	14	33	4	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	16	12	6	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	21	33	7	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	22	18	14	wa{loqamaru	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	25	61	10	waqamarFA	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	29	61	9	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	31	29	15	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	35	13	11	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	36	39	1	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	36	40	7	{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	39	5	15	wa{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	41	37	6	wa{loqamaru	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	41	37	11	liloqamari	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	54	1	4	{loqamaru	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	55	5	2	wa{loqamaru	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	71	16	2	{loqamara	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	74	32	2	wa{loqamari	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	75	8	2	{loqamaru	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	75	9	3	wa{loqamaru	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	84	18	1	wa{loqamari	qamar
+Qamar, all moon lemma tokens	Corpus v0.4	91	2	1	wa{loqamari	qamar
+Uthmani standalone الشمس	Uthmani	6	78	3	الشمس	
+Uthmani standalone الشمس	Uthmani	10	5	4	الشمس	
+Uthmani standalone الشمس	Uthmani	13	2	13	الشمس	
+Uthmani standalone الشمس	Uthmani	14	33	3	الشمس	
+Uthmani standalone الشمس	Uthmani	17	78	4	الشمس	
+Uthmani standalone الشمس	Uthmani	18	17	2	الشمس	
+Uthmani standalone الشمس	Uthmani	18	86	5	الشمس	
+Uthmani standalone الشمس	Uthmani	18	90	5	الشمس	
+Uthmani standalone الشمس	Uthmani	20	130	10	الشمس	
+Uthmani standalone الشمس	Uthmani	25	45	14	الشمس	
+Uthmani standalone الشمس	Uthmani	29	61	8	الشمس	
+Uthmani standalone الشمس	Uthmani	31	29	14	الشمس	
+Uthmani standalone الشمس	Uthmani	35	13	10	الشمس	
+Uthmani standalone الشمس	Uthmani	36	40	2	الشمس	
+Uthmani standalone الشمس	Uthmani	39	5	14	الشمس	
+Uthmani standalone الشمس	Uthmani	50	39	10	الشمس	
+Uthmani standalone الشمس	Uthmani	55	5	1	الشمس	
+Uthmani standalone الشمس	Uthmani	71	16	6	الشمس	
+Uthmani standalone الشمس	Uthmani	75	9	2	الشمس	
+Uthmani standalone الشمس	Uthmani	81	1	2	الشمس	
+Simple Plain standalone الشمس	Simple Plain	6	78	3	الشمس	
+Simple Plain standalone الشمس	Simple Plain	10	5	4	الشمس	
+Simple Plain standalone الشمس	Simple Plain	13	2	13	الشمس	
+Simple Plain standalone الشمس	Simple Plain	14	33	3	الشمس	
+Simple Plain standalone الشمس	Simple Plain	17	78	4	الشمس	
+Simple Plain standalone الشمس	Simple Plain	18	17	2	الشمس	
+Simple Plain standalone الشمس	Simple Plain	18	86	5	الشمس	
+Simple Plain standalone الشمس	Simple Plain	18	90	5	الشمس	
+Simple Plain standalone الشمس	Simple Plain	20	130	10	الشمس	
+Simple Plain standalone الشمس	Simple Plain	25	45	14	الشمس	
+Simple Plain standalone الشمس	Simple Plain	29	61	8	الشمس	
+Simple Plain standalone الشمس	Simple Plain	31	29	14	الشمس	
+Simple Plain standalone الشمس	Simple Plain	35	13	10	الشمس	
+Simple Plain standalone الشمس	Simple Plain	36	40	2	الشمس	
+Simple Plain standalone الشمس	Simple Plain	39	5	14	الشمس	
+Simple Plain standalone الشمس	Simple Plain	50	39	10	الشمس	
+Simple Plain standalone الشمس	Simple Plain	55	5	1	الشمس	
+Simple Plain standalone الشمس	Simple Plain	71	16	6	الشمس	
+Simple Plain standalone الشمس	Simple Plain	75	9	2	الشمس	
+Simple Plain standalone الشمس	Simple Plain	81	1	2	الشمس	
+Uthmani standalone القمر	Uthmani	6	77	3	القمر	
+Uthmani standalone القمر	Uthmani	36	40	7	القمر	
+Uthmani standalone القمر	Uthmani	54	1	4	القمر	
+Uthmani standalone القمر	Uthmani	71	16	2	القمر	
+Uthmani standalone القمر	Uthmani	75	8	2	القمر	
+Simple Plain standalone القمر	Simple Plain	6	77	3	القمر	
+Simple Plain standalone القمر	Simple Plain	36	40	7	القمر	
+Simple Plain standalone القمر	Simple Plain	54	1	4	القمر	
+Simple Plain standalone القمر	Simple Plain	71	16	2	القمر	
+Simple Plain standalone القمر	Simple Plain	75	8	2	القمر	

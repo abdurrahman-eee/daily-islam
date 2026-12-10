@@ -1,0 +1,741 @@
+rule	source	chapter	verse	word	form	lemma
+Garden/Paradise jannah lemma	Corpus v0.4	2	25	8	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	2	35	6	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	2	82	7	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	2	111	4	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	2	214	5	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	2	221	32	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	2	265	12	jan~apK]	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	2	266	6	jan~apN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	3	15	10	jan~a`tN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	3	133	6	wajan~apK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	3	136	6	wajan~a`tN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	3	142	5	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	3	185	15	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	3	195	31	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	3	198	6	jan~a`tN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	4	13	9	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	4	57	6	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	4	122	6	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	4	124	13	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	5	12	32	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	5	65	11	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	5	72	27	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	5	85	5	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	5	119	9	jan~a`tN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	6	99	25	wajan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	6	141	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	19	5	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	22	14	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	27	10	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	40	14	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	42	12	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	43	32	{lojan~apu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	44	3	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	46	11	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	49	9	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	7	50	5	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	9	21	6	wajan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	9	72	5	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	9	72	15	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	9	89	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	9	100	16	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	9	111	10	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	10	9	14	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	10	26	13	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	11	23	11	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	11	108	5	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	13	4	5	wajan~a`tN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	13	23	1	jan~a`tu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	13	35	2	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	14	23	6	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	15	45	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	16	31	1	jan~a`tu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	16	32	9	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	17	91	4	jan~apN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	18	31	3	jan~a`tu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	18	32	7	jan~atayoni	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	18	33	2	{lojan~atayoni	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	18	35	2	jan~atahu,	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	18	39	4	jan~ataka	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	18	40	7	jan~atika	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	18	107	8	jan~a`tu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	19	60	9	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	19	61	1	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	19	63	2	{lojan~apu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	20	76	1	jan~a`tu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	20	117	11	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	20	121	11	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	22	14	8	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	22	23	8	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	22	56	11	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	23	19	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	25	8	8	jan~apN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	25	10	10	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	25	15	5	jan~apu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	25	24	2	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	26	57	3	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	26	85	4	jan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	26	90	2	{lojan~apu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	26	134	1	wajan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	26	147	2	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	29	58	7	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	31	8	7	jan~a`tu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	32	19	7	jan~a`tu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	34	15	7	jan~ataAni	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	34	16	7	bijan~atayohimo	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	34	16	8	jan~atayoni	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	35	33	1	jan~a`tu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	36	26	3	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	36	34	3	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	36	55	3	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	37	43	2	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	38	50	1	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	39	73	6	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	39	74	11	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	40	8	3	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	40	40	19	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	41	30	16	bi{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	42	7	19	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	42	22	15	{lojan~aAti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	43	70	2	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	43	72	2	{lojan~apu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	44	25	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	44	52	2	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	46	14	3	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	46	16	13	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	47	6	2	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	47	12	8	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	47	15	2	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	48	5	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	48	17	18	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	50	9	8	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	50	31	2	{lojan~apu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	51	15	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	52	17	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	53	15	2	jan~apu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	54	54	4	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	55	46	5	jan~ataAni	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	55	54	8	{lojan~atayoni	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	55	62	3	jan~ataAni	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	56	12	2	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	56	89	3	wajan~atu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	57	12	12	jan~a`tN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	57	21	6	wajan~apK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	58	22	31	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	59	20	6	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	59	20	8	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	61	12	5	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	61	12	13	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	64	9	17	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	65	11	22	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	66	8	16	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	66	11	16	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	68	17	6	{lojan~api	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	68	34	5	jan~a`ti	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	69	22	2	jan~apK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	70	35	3	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	70	38	7	jan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	71	12	6	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	74	40	2	jan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	76	12	4	jan~apF	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	78	16	1	wajan~a`tK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	79	41	2	{lojan~apa	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	81	13	2	{lojan~apu	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	85	11	7	jan~a`tN	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	88	10	2	jan~apK	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	89	30	2	jan~atiY	jan~ap
+Garden/Paradise jannah lemma	Corpus v0.4	98	8	4	jan~a`tu	jan~ap
+Definite jannah lemma	Corpus v0.4	2	35	6	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	2	82	7	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	2	111	4	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	2	214	5	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	2	221	32	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	3	142	5	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	3	185	15	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	4	124	13	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	5	72	27	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	7	19	5	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	7	22	14	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	7	27	10	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	7	40	14	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	7	42	12	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	7	43	32	{lojan~apu	jan~ap
+Definite jannah lemma	Corpus v0.4	7	44	3	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	7	46	11	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	7	49	9	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	7	50	5	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	9	111	10	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	10	26	13	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	11	23	11	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	11	108	5	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	13	35	2	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	16	32	9	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	18	33	2	{lojan~atayoni	jan~ap
+Definite jannah lemma	Corpus v0.4	19	60	9	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	19	63	2	{lojan~apu	jan~ap
+Definite jannah lemma	Corpus v0.4	20	117	11	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	20	121	11	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	25	24	2	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	26	90	2	{lojan~apu	jan~ap
+Definite jannah lemma	Corpus v0.4	29	58	7	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	36	26	3	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	36	55	3	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	39	73	6	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	39	74	11	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	40	40	19	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	41	30	16	bi{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	42	7	19	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	42	22	15	{lojan~aAti	jan~ap
+Definite jannah lemma	Corpus v0.4	43	70	2	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	43	72	2	{lojan~apu	jan~ap
+Definite jannah lemma	Corpus v0.4	46	14	3	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	46	16	13	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	47	6	2	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	47	15	2	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	50	31	2	{lojan~apu	jan~ap
+Definite jannah lemma	Corpus v0.4	55	54	8	{lojan~atayoni	jan~ap
+Definite jannah lemma	Corpus v0.4	59	20	6	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	59	20	8	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	66	11	16	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	68	17	6	{lojan~api	jan~ap
+Definite jannah lemma	Corpus v0.4	79	41	2	{lojan~apa	jan~ap
+Definite jannah lemma	Corpus v0.4	81	13	2	{lojan~apu	jan~ap
+Fire nār lemma	Corpus v0.4	2	17	5	naArFA	naAr
+Fire nār lemma	Corpus v0.4	2	24	7	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	2	39	7	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	80	4	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	2	81	10	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	126	28	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	167	23	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	174	19	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	2	175	11	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	201	14	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	217	54	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	221	28	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	257	21	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	2	266	27	naArN	naAr
+Fire nār lemma	Corpus v0.4	2	275	42	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	3	10	16	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	3	16	11	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	3	24	6	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	3	103	25	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	3	116	15	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	3	131	2	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	3	151	16	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	3	183	14	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	3	185	13	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	3	191	21	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	3	192	5	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	4	10	11	naArFA	naAr
+Fire nār lemma	Corpus v0.4	4	14	8	naArFA	naAr
+Fire nār lemma	Corpus v0.4	4	30	8	naArFA	naAr
+Fire nār lemma	Corpus v0.4	4	56	7	naArFA	naAr
+Fire nār lemma	Corpus v0.4	4	145	7	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	5	29	10	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	5	37	5	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	5	64	36	naArFA	naAr
+Fire nār lemma	Corpus v0.4	5	72	29	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	6	27	6	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	6	128	24	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	7	12	14	n~aArK	naAr
+Fire nār lemma	Corpus v0.4	7	36	8	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	7	38	13	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	7	38	34	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	7	44	5	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	7	47	6	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	7	50	3	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	8	14	6	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	9	17	16	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	9	35	5	naAri	naAr
+Fire nār lemma	Corpus v0.4	9	63	10	naAra	naAr
+Fire nār lemma	Corpus v0.4	9	68	6	naAra	naAr
+Fire nār lemma	Corpus v0.4	9	81	21	naAru	naAr
+Fire nār lemma	Corpus v0.4	9	109	21	naAri	naAr
+Fire nār lemma	Corpus v0.4	10	8	3	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	10	27	24	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	11	16	8	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	11	17	24	fa{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	11	98	6	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	11	106	5	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	11	113	7	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	13	5	22	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	13	17	16	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	13	35	19	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	14	30	12	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	14	50	6	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	15	27	6	n~aAri	naAr
+Fire nār lemma	Corpus v0.4	16	62	15	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	18	29	14	naArFA	naAr
+Fire nār lemma	Corpus v0.4	18	53	3	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	18	96	14	naArFA	naAr
+Fire nār lemma	Corpus v0.4	20	10	3	naArFA	naAr
+Fire nār lemma	Corpus v0.4	20	10	9	naArFA	naAr
+Fire nār lemma	Corpus v0.4	20	10	17	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	21	39	10	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	21	69	2	ya`naAru	naAr
+Fire nār lemma	Corpus v0.4	22	19	12	n~aArK	naAr
+Fire nār lemma	Corpus v0.4	22	72	23	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	23	104	3	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	24	35	32	naArN	naAr
+Fire nār lemma	Corpus v0.4	24	57	9	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	27	7	7	naArFA	naAr
+Fire nār lemma	Corpus v0.4	27	8	8	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	27	90	7	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	28	29	11	naArFA	naAr
+Fire nār lemma	Corpus v0.4	28	29	17	naArFA	naAr
+Fire nār lemma	Corpus v0.4	28	29	25	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	28	41	5	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	29	24	14	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	29	25	23	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	32	20	5	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	32	20	17	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	33	66	5	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	34	42	14	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	35	36	4	naAru	naAr
+Fire nār lemma	Corpus v0.4	36	80	7	naArFA	naAr
+Fire nār lemma	Corpus v0.4	38	27	16	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	38	59	10	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	38	61	11	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	38	64	6	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	38	76	7	n~aArK	naAr
+Fire nār lemma	Corpus v0.4	39	8	34	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	39	16	6	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	39	19	10	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	40	6	10	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	40	41	9	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	40	43	22	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	40	46	1	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	40	47	4	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	40	47	19	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	40	49	4	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	40	72	5	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	41	19	6	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	41	24	3	fa{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	41	28	5	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	41	40	12	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	45	34	10	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	46	20	6	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	46	34	6	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	47	12	20	wa{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	47	15	39	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	51	13	4	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	52	13	4	naAri	naAr
+Fire nār lemma	Corpus v0.4	52	14	2	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	54	48	4	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	55	15	6	n~aArK	naAr
+Fire nār lemma	Corpus v0.4	55	35	5	n~aArK	naAr
+Fire nār lemma	Corpus v0.4	56	71	2	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	57	15	11	{ln~aAru	naAr
+Fire nār lemma	Corpus v0.4	58	17	12	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	59	3	14	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	59	17	5	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	59	20	4	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	64	10	7	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	66	6	7	naArFA	naAr
+Fire nār lemma	Corpus v0.4	66	10	25	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	71	25	5	naArFA	naAr
+Fire nār lemma	Corpus v0.4	72	23	12	naAra	naAr
+Fire nār lemma	Corpus v0.4	74	31	4	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	85	5	1	{ln~aAri	naAr
+Fire nār lemma	Corpus v0.4	87	12	3	{ln~aAra	naAr
+Fire nār lemma	Corpus v0.4	88	4	2	naArFA	naAr
+Fire nār lemma	Corpus v0.4	90	20	2	naArN	naAr
+Fire nār lemma	Corpus v0.4	92	14	2	naArFA	naAr
+Fire nār lemma	Corpus v0.4	98	6	9	naAri	naAr
+Fire nār lemma	Corpus v0.4	101	11	1	naArN	naAr
+Fire nār lemma	Corpus v0.4	104	6	1	naAru	naAr
+Fire nār lemma	Corpus v0.4	111	3	2	naArFA	naAr
+Hell proper name Jahannam	Corpus v0.4	2	206	10	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	3	12	7	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	3	162	11	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	3	197	5	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	4	55	10	bijahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	4	93	6	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	4	97	25	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	4	115	18	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	4	121	3	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	4	140	32	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	4	169	3	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	7	18	10	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	7	41	3	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	7	179	3	lijahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	8	16	18	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	8	36	20	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	8	37	15	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	9	35	6	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	9	49	13	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	9	63	11	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	9	68	7	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	9	73	9	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	9	81	22	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	9	95	14	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	9	109	22	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	11	119	11	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	13	18	25	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	14	16	3	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	14	29	1	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	15	43	2	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	16	29	3	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	17	8	9	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	17	18	15	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	17	39	16	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	17	63	7	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	17	97	23	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	18	100	2	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	18	102	12	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	18	106	3	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	19	68	7	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	19	86	4	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	20	74	8	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	21	29	10	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	21	98	8	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	23	103	9	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	25	34	6	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	25	65	7	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	29	54	4	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	29	68	15	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	32	13	12	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	35	36	5	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	36	63	2	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	38	56	1	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	38	85	2	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	39	32	13	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	39	60	12	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	39	71	5	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	39	72	4	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	40	49	6	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	40	60	12	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	40	76	3	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	43	74	5	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	45	10	3	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	48	6	19	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	50	24	3	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	50	30	3	lijahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	52	13	5	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	55	43	2	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	58	8	35	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	66	9	9	jahan~amu	jahan~am
+Hell proper name Jahannam	Corpus v0.4	67	6	5	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	72	15	4	lijahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	72	23	13	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	78	21	2	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	85	10	11	jahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	89	23	3	bijahan~ama	jahan~am
+Hell proper name Jahannam	Corpus v0.4	98	6	10	jahan~ama	jahan~am
+Uthmani standalone الجنة	Uthmani	2	35	6	الجنة	
+Uthmani standalone الجنة	Uthmani	2	82	7	الجنة	
+Uthmani standalone الجنة	Uthmani	2	111	4	الجنة	
+Uthmani standalone الجنة	Uthmani	2	214	5	الجنة	
+Uthmani standalone الجنة	Uthmani	2	221	32	الجنة	
+Uthmani standalone الجنة	Uthmani	3	142	5	الجنة	
+Uthmani standalone الجنة	Uthmani	3	185	15	الجنة	
+Uthmani standalone الجنة	Uthmani	4	124	13	الجنة	
+Uthmani standalone الجنة	Uthmani	5	72	27	الجنة	
+Uthmani standalone الجنة	Uthmani	7	19	5	الجنة	
+Uthmani standalone الجنة	Uthmani	7	22	14	الجنة	
+Uthmani standalone الجنة	Uthmani	7	27	10	الجنة	
+Uthmani standalone الجنة	Uthmani	7	40	14	الجنة	
+Uthmani standalone الجنة	Uthmani	7	42	12	الجنة	
+Uthmani standalone الجنة	Uthmani	7	43	32	الجنة	
+Uthmani standalone الجنة	Uthmani	7	44	3	الجنة	
+Uthmani standalone الجنة	Uthmani	7	46	11	الجنة	
+Uthmani standalone الجنة	Uthmani	7	49	9	الجنة	
+Uthmani standalone الجنة	Uthmani	7	50	5	الجنة	
+Uthmani standalone الجنة	Uthmani	9	111	10	الجنة	
+Uthmani standalone الجنة	Uthmani	10	26	13	الجنة	
+Uthmani standalone الجنة	Uthmani	11	23	11	الجنة	
+Uthmani standalone الجنة	Uthmani	11	108	5	الجنة	
+Uthmani standalone الجنة	Uthmani	11	119	13	الجنة	
+Uthmani standalone الجنة	Uthmani	13	35	2	الجنة	
+Uthmani standalone الجنة	Uthmani	16	32	9	الجنة	
+Uthmani standalone الجنة	Uthmani	19	60	9	الجنة	
+Uthmani standalone الجنة	Uthmani	19	63	2	الجنة	
+Uthmani standalone الجنة	Uthmani	20	117	11	الجنة	
+Uthmani standalone الجنة	Uthmani	20	121	11	الجنة	
+Uthmani standalone الجنة	Uthmani	25	24	2	الجنة	
+Uthmani standalone الجنة	Uthmani	26	90	2	الجنة	
+Uthmani standalone الجنة	Uthmani	29	58	7	الجنة	
+Uthmani standalone الجنة	Uthmani	32	13	14	الجنة	
+Uthmani standalone الجنة	Uthmani	36	26	3	الجنة	
+Uthmani standalone الجنة	Uthmani	36	55	3	الجنة	
+Uthmani standalone الجنة	Uthmani	37	158	4	الجنة	
+Uthmani standalone الجنة	Uthmani	37	158	8	الجنة	
+Uthmani standalone الجنة	Uthmani	39	73	6	الجنة	
+Uthmani standalone الجنة	Uthmani	39	74	11	الجنة	
+Uthmani standalone الجنة	Uthmani	40	40	19	الجنة	
+Uthmani standalone الجنة	Uthmani	42	7	19	الجنة	
+Uthmani standalone الجنة	Uthmani	43	70	2	الجنة	
+Uthmani standalone الجنة	Uthmani	43	72	2	الجنة	
+Uthmani standalone الجنة	Uthmani	46	14	3	الجنة	
+Uthmani standalone الجنة	Uthmani	46	16	13	الجنة	
+Uthmani standalone الجنة	Uthmani	47	6	2	الجنة	
+Uthmani standalone الجنة	Uthmani	47	15	2	الجنة	
+Uthmani standalone الجنة	Uthmani	50	31	2	الجنة	
+Uthmani standalone الجنة	Uthmani	59	20	6	الجنة	
+Uthmani standalone الجنة	Uthmani	59	20	8	الجنة	
+Uthmani standalone الجنة	Uthmani	66	11	16	الجنة	
+Uthmani standalone الجنة	Uthmani	68	17	6	الجنة	
+Uthmani standalone الجنة	Uthmani	79	41	2	الجنة	
+Uthmani standalone الجنة	Uthmani	81	13	2	الجنة	
+Uthmani standalone الجنة	Uthmani	114	6	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	2	35	7	الجنة	
+Simple Plain standalone الجنة	Simple Plain	2	82	7	الجنة	
+Simple Plain standalone الجنة	Simple Plain	2	111	4	الجنة	
+Simple Plain standalone الجنة	Simple Plain	2	214	5	الجنة	
+Simple Plain standalone الجنة	Simple Plain	2	221	32	الجنة	
+Simple Plain standalone الجنة	Simple Plain	3	142	5	الجنة	
+Simple Plain standalone الجنة	Simple Plain	3	185	15	الجنة	
+Simple Plain standalone الجنة	Simple Plain	4	124	13	الجنة	
+Simple Plain standalone الجنة	Simple Plain	5	72	28	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	19	6	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	22	14	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	27	11	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	40	14	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	42	12	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	43	32	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	44	3	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	46	11	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	49	9	الجنة	
+Simple Plain standalone الجنة	Simple Plain	7	50	5	الجنة	
+Simple Plain standalone الجنة	Simple Plain	9	111	10	الجنة	
+Simple Plain standalone الجنة	Simple Plain	10	26	13	الجنة	
+Simple Plain standalone الجنة	Simple Plain	11	23	11	الجنة	
+Simple Plain standalone الجنة	Simple Plain	11	108	5	الجنة	
+Simple Plain standalone الجنة	Simple Plain	11	119	13	الجنة	
+Simple Plain standalone الجنة	Simple Plain	13	35	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	16	32	9	الجنة	
+Simple Plain standalone الجنة	Simple Plain	19	60	9	الجنة	
+Simple Plain standalone الجنة	Simple Plain	19	63	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	20	117	12	الجنة	
+Simple Plain standalone الجنة	Simple Plain	20	121	11	الجنة	
+Simple Plain standalone الجنة	Simple Plain	25	24	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	26	90	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	29	58	7	الجنة	
+Simple Plain standalone الجنة	Simple Plain	32	13	14	الجنة	
+Simple Plain standalone الجنة	Simple Plain	36	26	3	الجنة	
+Simple Plain standalone الجنة	Simple Plain	36	55	3	الجنة	
+Simple Plain standalone الجنة	Simple Plain	37	158	4	الجنة	
+Simple Plain standalone الجنة	Simple Plain	37	158	8	الجنة	
+Simple Plain standalone الجنة	Simple Plain	39	73	6	الجنة	
+Simple Plain standalone الجنة	Simple Plain	39	74	11	الجنة	
+Simple Plain standalone الجنة	Simple Plain	40	40	19	الجنة	
+Simple Plain standalone الجنة	Simple Plain	42	7	19	الجنة	
+Simple Plain standalone الجنة	Simple Plain	43	70	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	43	72	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	46	14	3	الجنة	
+Simple Plain standalone الجنة	Simple Plain	46	16	13	الجنة	
+Simple Plain standalone الجنة	Simple Plain	47	6	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	47	15	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	50	31	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	59	20	6	الجنة	
+Simple Plain standalone الجنة	Simple Plain	59	20	8	الجنة	
+Simple Plain standalone الجنة	Simple Plain	66	11	16	الجنة	
+Simple Plain standalone الجنة	Simple Plain	68	17	6	الجنة	
+Simple Plain standalone الجنة	Simple Plain	79	41	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	81	13	2	الجنة	
+Simple Plain standalone الجنة	Simple Plain	114	6	2	الجنة	
+Uthmani standalone النار	Uthmani	2	24	7	النار	
+Uthmani standalone النار	Uthmani	2	39	7	النار	
+Uthmani standalone النار	Uthmani	2	80	4	النار	
+Uthmani standalone النار	Uthmani	2	81	10	النار	
+Uthmani standalone النار	Uthmani	2	126	28	النار	
+Uthmani standalone النار	Uthmani	2	167	23	النار	
+Uthmani standalone النار	Uthmani	2	174	19	النار	
+Uthmani standalone النار	Uthmani	2	175	11	النار	
+Uthmani standalone النار	Uthmani	2	201	14	النار	
+Uthmani standalone النار	Uthmani	2	217	54	النار	
+Uthmani standalone النار	Uthmani	2	221	28	النار	
+Uthmani standalone النار	Uthmani	2	257	21	النار	
+Uthmani standalone النار	Uthmani	2	275	42	النار	
+Uthmani standalone النار	Uthmani	3	10	16	النار	
+Uthmani standalone النار	Uthmani	3	16	11	النار	
+Uthmani standalone النار	Uthmani	3	24	6	النار	
+Uthmani standalone النار	Uthmani	3	103	25	النار	
+Uthmani standalone النار	Uthmani	3	116	15	النار	
+Uthmani standalone النار	Uthmani	3	131	2	النار	
+Uthmani standalone النار	Uthmani	3	151	16	النار	
+Uthmani standalone النار	Uthmani	3	183	14	النار	
+Uthmani standalone النار	Uthmani	3	185	13	النار	
+Uthmani standalone النار	Uthmani	3	191	21	النار	
+Uthmani standalone النار	Uthmani	3	192	5	النار	
+Uthmani standalone النار	Uthmani	4	145	7	النار	
+Uthmani standalone النار	Uthmani	5	29	10	النار	
+Uthmani standalone النار	Uthmani	5	37	5	النار	
+Uthmani standalone النار	Uthmani	5	72	29	النار	
+Uthmani standalone النار	Uthmani	6	27	6	النار	
+Uthmani standalone النار	Uthmani	6	128	24	النار	
+Uthmani standalone النار	Uthmani	7	36	8	النار	
+Uthmani standalone النار	Uthmani	7	38	13	النار	
+Uthmani standalone النار	Uthmani	7	38	34	النار	
+Uthmani standalone النار	Uthmani	7	44	5	النار	
+Uthmani standalone النار	Uthmani	7	47	6	النار	
+Uthmani standalone النار	Uthmani	7	50	3	النار	
+Uthmani standalone النار	Uthmani	8	14	6	النار	
+Uthmani standalone النار	Uthmani	9	17	16	النار	
+Uthmani standalone النار	Uthmani	10	8	3	النار	
+Uthmani standalone النار	Uthmani	10	27	24	النار	
+Uthmani standalone النار	Uthmani	11	16	8	النار	
+Uthmani standalone النار	Uthmani	11	98	6	النار	
+Uthmani standalone النار	Uthmani	11	106	5	النار	
+Uthmani standalone النار	Uthmani	11	113	7	النار	
+Uthmani standalone النار	Uthmani	13	5	22	النار	
+Uthmani standalone النار	Uthmani	13	17	16	النار	
+Uthmani standalone النار	Uthmani	13	35	19	النار	
+Uthmani standalone النار	Uthmani	14	30	12	النار	
+Uthmani standalone النار	Uthmani	14	50	6	النار	
+Uthmani standalone النار	Uthmani	16	62	15	النار	
+Uthmani standalone النار	Uthmani	18	53	3	النار	
+Uthmani standalone النار	Uthmani	20	10	17	النار	
+Uthmani standalone النار	Uthmani	21	39	10	النار	
+Uthmani standalone النار	Uthmani	22	72	23	النار	
+Uthmani standalone النار	Uthmani	23	104	3	النار	
+Uthmani standalone النار	Uthmani	24	57	9	النار	
+Uthmani standalone النار	Uthmani	27	8	8	النار	
+Uthmani standalone النار	Uthmani	27	90	7	النار	
+Uthmani standalone النار	Uthmani	28	29	25	النار	
+Uthmani standalone النار	Uthmani	28	41	5	النار	
+Uthmani standalone النار	Uthmani	29	24	14	النار	
+Uthmani standalone النار	Uthmani	29	25	23	النار	
+Uthmani standalone النار	Uthmani	32	20	5	النار	
+Uthmani standalone النار	Uthmani	32	20	17	النار	
+Uthmani standalone النار	Uthmani	33	66	5	النار	
+Uthmani standalone النار	Uthmani	34	42	14	النار	
+Uthmani standalone النار	Uthmani	38	27	16	النار	
+Uthmani standalone النار	Uthmani	38	59	10	النار	
+Uthmani standalone النار	Uthmani	38	61	11	النار	
+Uthmani standalone النار	Uthmani	38	64	6	النار	
+Uthmani standalone النار	Uthmani	39	8	34	النار	
+Uthmani standalone النار	Uthmani	39	16	6	النار	
+Uthmani standalone النار	Uthmani	39	19	10	النار	
+Uthmani standalone النار	Uthmani	40	6	10	النار	
+Uthmani standalone النار	Uthmani	40	41	9	النار	
+Uthmani standalone النار	Uthmani	40	43	22	النار	
+Uthmani standalone النار	Uthmani	40	46	1	النار	
+Uthmani standalone النار	Uthmani	40	47	4	النار	
+Uthmani standalone النار	Uthmani	40	47	19	النار	
+Uthmani standalone النار	Uthmani	40	49	4	النار	
+Uthmani standalone النار	Uthmani	40	72	5	النار	
+Uthmani standalone النار	Uthmani	41	19	6	النار	
+Uthmani standalone النار	Uthmani	41	28	5	النار	
+Uthmani standalone النار	Uthmani	41	40	12	النار	
+Uthmani standalone النار	Uthmani	45	34	10	النار	
+Uthmani standalone النار	Uthmani	46	20	6	النار	
+Uthmani standalone النار	Uthmani	46	34	6	النار	
+Uthmani standalone النار	Uthmani	47	15	39	النار	
+Uthmani standalone النار	Uthmani	51	13	4	النار	
+Uthmani standalone النار	Uthmani	52	14	2	النار	
+Uthmani standalone النار	Uthmani	54	48	4	النار	
+Uthmani standalone النار	Uthmani	56	71	2	النار	
+Uthmani standalone النار	Uthmani	57	15	11	النار	
+Uthmani standalone النار	Uthmani	58	17	12	النار	
+Uthmani standalone النار	Uthmani	59	3	14	النار	
+Uthmani standalone النار	Uthmani	59	17	5	النار	
+Uthmani standalone النار	Uthmani	59	20	4	النار	
+Uthmani standalone النار	Uthmani	64	10	7	النار	
+Uthmani standalone النار	Uthmani	66	10	25	النار	
+Uthmani standalone النار	Uthmani	74	31	4	النار	
+Uthmani standalone النار	Uthmani	85	5	1	النار	
+Uthmani standalone النار	Uthmani	87	12	3	النار	
+Simple Plain standalone النار	Simple Plain	2	24	7	النار	
+Simple Plain standalone النار	Simple Plain	2	39	7	النار	
+Simple Plain standalone النار	Simple Plain	2	80	4	النار	
+Simple Plain standalone النار	Simple Plain	2	81	10	النار	
+Simple Plain standalone النار	Simple Plain	2	126	28	النار	
+Simple Plain standalone النار	Simple Plain	2	167	23	النار	
+Simple Plain standalone النار	Simple Plain	2	174	19	النار	
+Simple Plain standalone النار	Simple Plain	2	175	11	النار	
+Simple Plain standalone النار	Simple Plain	2	201	14	النار	
+Simple Plain standalone النار	Simple Plain	2	217	54	النار	
+Simple Plain standalone النار	Simple Plain	2	221	28	النار	
+Simple Plain standalone النار	Simple Plain	2	257	21	النار	
+Simple Plain standalone النار	Simple Plain	2	275	42	النار	
+Simple Plain standalone النار	Simple Plain	3	10	16	النار	
+Simple Plain standalone النار	Simple Plain	3	16	11	النار	
+Simple Plain standalone النار	Simple Plain	3	24	6	النار	
+Simple Plain standalone النار	Simple Plain	3	103	25	النار	
+Simple Plain standalone النار	Simple Plain	3	116	15	النار	
+Simple Plain standalone النار	Simple Plain	3	131	2	النار	
+Simple Plain standalone النار	Simple Plain	3	151	16	النار	
+Simple Plain standalone النار	Simple Plain	3	183	14	النار	
+Simple Plain standalone النار	Simple Plain	3	185	13	النار	
+Simple Plain standalone النار	Simple Plain	3	191	21	النار	
+Simple Plain standalone النار	Simple Plain	3	192	5	النار	
+Simple Plain standalone النار	Simple Plain	4	145	7	النار	
+Simple Plain standalone النار	Simple Plain	5	29	10	النار	
+Simple Plain standalone النار	Simple Plain	5	37	5	النار	
+Simple Plain standalone النار	Simple Plain	5	72	30	النار	
+Simple Plain standalone النار	Simple Plain	6	27	6	النار	
+Simple Plain standalone النار	Simple Plain	6	128	25	النار	
+Simple Plain standalone النار	Simple Plain	7	36	8	النار	
+Simple Plain standalone النار	Simple Plain	7	38	13	النار	
+Simple Plain standalone النار	Simple Plain	7	38	34	النار	
+Simple Plain standalone النار	Simple Plain	7	44	5	النار	
+Simple Plain standalone النار	Simple Plain	7	47	6	النار	
+Simple Plain standalone النار	Simple Plain	7	50	3	النار	
+Simple Plain standalone النار	Simple Plain	8	14	6	النار	
+Simple Plain standalone النار	Simple Plain	9	17	16	النار	
+Simple Plain standalone النار	Simple Plain	10	8	3	النار	
+Simple Plain standalone النار	Simple Plain	10	27	24	النار	
+Simple Plain standalone النار	Simple Plain	11	16	8	النار	
+Simple Plain standalone النار	Simple Plain	11	98	6	النار	
+Simple Plain standalone النار	Simple Plain	11	106	5	النار	
+Simple Plain standalone النار	Simple Plain	11	113	7	النار	
+Simple Plain standalone النار	Simple Plain	13	5	22	النار	
+Simple Plain standalone النار	Simple Plain	13	17	16	النار	
+Simple Plain standalone النار	Simple Plain	13	35	19	النار	
+Simple Plain standalone النار	Simple Plain	14	30	12	النار	
+Simple Plain standalone النار	Simple Plain	14	50	6	النار	
+Simple Plain standalone النار	Simple Plain	16	62	15	النار	
+Simple Plain standalone النار	Simple Plain	18	53	3	النار	
+Simple Plain standalone النار	Simple Plain	20	10	17	النار	
+Simple Plain standalone النار	Simple Plain	21	39	10	النار	
+Simple Plain standalone النار	Simple Plain	22	72	23	النار	
+Simple Plain standalone النار	Simple Plain	23	104	3	النار	
+Simple Plain standalone النار	Simple Plain	24	57	9	النار	
+Simple Plain standalone النار	Simple Plain	27	8	8	النار	
+Simple Plain standalone النار	Simple Plain	27	90	7	النار	
+Simple Plain standalone النار	Simple Plain	28	29	25	النار	
+Simple Plain standalone النار	Simple Plain	28	41	5	النار	
+Simple Plain standalone النار	Simple Plain	29	24	14	النار	
+Simple Plain standalone النار	Simple Plain	29	25	23	النار	
+Simple Plain standalone النار	Simple Plain	32	20	5	النار	
+Simple Plain standalone النار	Simple Plain	32	20	17	النار	
+Simple Plain standalone النار	Simple Plain	33	66	5	النار	
+Simple Plain standalone النار	Simple Plain	34	42	14	النار	
+Simple Plain standalone النار	Simple Plain	38	27	16	النار	
+Simple Plain standalone النار	Simple Plain	38	59	10	النار	
+Simple Plain standalone النار	Simple Plain	38	61	11	النار	
+Simple Plain standalone النار	Simple Plain	38	64	6	النار	
+Simple Plain standalone النار	Simple Plain	39	8	34	النار	
+Simple Plain standalone النار	Simple Plain	39	16	6	النار	
+Simple Plain standalone النار	Simple Plain	39	19	10	النار	
+Simple Plain standalone النار	Simple Plain	40	6	10	النار	
+Simple Plain standalone النار	Simple Plain	40	41	10	النار	
+Simple Plain standalone النار	Simple Plain	40	43	22	النار	
+Simple Plain standalone النار	Simple Plain	40	46	1	النار	
+Simple Plain standalone النار	Simple Plain	40	47	4	النار	
+Simple Plain standalone النار	Simple Plain	40	47	19	النار	
+Simple Plain standalone النار	Simple Plain	40	49	4	النار	
+Simple Plain standalone النار	Simple Plain	40	72	5	النار	
+Simple Plain standalone النار	Simple Plain	41	19	6	النار	
+Simple Plain standalone النار	Simple Plain	41	28	5	النار	
+Simple Plain standalone النار	Simple Plain	41	40	12	النار	
+Simple Plain standalone النار	Simple Plain	45	34	10	النار	
+Simple Plain standalone النار	Simple Plain	46	20	6	النار	
+Simple Plain standalone النار	Simple Plain	46	34	6	النار	
+Simple Plain standalone النار	Simple Plain	47	15	39	النار	
+Simple Plain standalone النار	Simple Plain	51	13	4	النار	
+Simple Plain standalone النار	Simple Plain	52	14	2	النار	
+Simple Plain standalone النار	Simple Plain	54	48	4	النار	
+Simple Plain standalone النار	Simple Plain	56	71	2	النار	
+Simple Plain standalone النار	Simple Plain	57	15	11	النار	
+Simple Plain standalone النار	Simple Plain	58	17	12	النار	
+Simple Plain standalone النار	Simple Plain	59	3	14	النار	
+Simple Plain standalone النار	Simple Plain	59	17	5	النار	
+Simple Plain standalone النار	Simple Plain	59	20	4	النار	
+Simple Plain standalone النار	Simple Plain	64	10	7	النار	
+Simple Plain standalone النار	Simple Plain	66	10	25	النار	
+Simple Plain standalone النار	Simple Plain	74	31	4	النار	
+Simple Plain standalone النار	Simple Plain	85	5	1	النار	
+Simple Plain standalone النار	Simple Plain	87	12	3	النار	

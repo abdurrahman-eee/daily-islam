@@ -1,0 +1,114 @@
+rule	source	chapter	verse	word	form	lemma
+Adam proper name	Corpus v0.4	2	31	2	'aAdama	A^dam
+Adam proper name	Corpus v0.4	2	33	2	ya`^_#aAdamu	A^dam
+Adam proper name	Corpus v0.4	2	34	5	li'aAdama	A^dam
+Adam proper name	Corpus v0.4	2	35	2	ya`^_#aAdamu	A^dam
+Adam proper name	Corpus v0.4	2	37	2	'aAdamu	A^dam
+Adam proper name	Corpus v0.4	3	33	4	'aAdama	A^dam
+Adam proper name	Corpus v0.4	3	59	7	'aAdama	A^dam
+Adam proper name	Corpus v0.4	5	27	5	'aAdama	A^dam
+Adam proper name	Corpus v0.4	7	11	9	li'aAdama	A^dam
+Adam proper name	Corpus v0.4	7	19	1	waya`^_#aAdamu	A^dam
+Adam proper name	Corpus v0.4	7	26	2	'aAdama	A^dam
+Adam proper name	Corpus v0.4	7	27	2	'aAdama	A^dam
+Adam proper name	Corpus v0.4	7	31	2	'aAdama	A^dam
+Adam proper name	Corpus v0.4	7	35	2	'aAdama	A^dam
+Adam proper name	Corpus v0.4	7	172	6	'aAdama	A^dam
+Adam proper name	Corpus v0.4	17	61	5	li'aAdama	A^dam
+Adam proper name	Corpus v0.4	17	70	4	'aAdama	A^dam
+Adam proper name	Corpus v0.4	18	50	5	li'aAdama	A^dam
+Adam proper name	Corpus v0.4	19	58	10	'aAdama	A^dam
+Adam proper name	Corpus v0.4	20	115	4	'aAdama	A^dam
+Adam proper name	Corpus v0.4	20	116	5	li'aAdama	A^dam
+Adam proper name	Corpus v0.4	20	117	2	ya`^_#aAdamu	A^dam
+Adam proper name	Corpus v0.4	20	120	5	ya`^_#aAdamu	A^dam
+Adam proper name	Corpus v0.4	20	121	13	'aAdamu	A^dam
+Adam proper name	Corpus v0.4	36	60	5	'aAdama	A^dam
+Jesus proper name	Corpus v0.4	2	87	10	EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	2	136	18	waEiysaY`	EiysaY
+Jesus proper name	Corpus v0.4	2	253	15	EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	3	45	12	EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	3	52	3	EiysaY`	EiysaY
+Jesus proper name	Corpus v0.4	3	55	4	ya`EiysaY`^	EiysaY
+Jesus proper name	Corpus v0.4	3	59	3	EiysaY`	EiysaY
+Jesus proper name	Corpus v0.4	3	84	18	waEiysaY`	EiysaY
+Jesus proper name	Corpus v0.4	4	157	5	EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	4	163	18	waEiysaY`	EiysaY
+Jesus proper name	Corpus v0.4	4	171	15	EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	5	46	4	biEiysaY	EiysaY
+Jesus proper name	Corpus v0.4	5	78	10	waEiysaY	EiysaY
+Jesus proper name	Corpus v0.4	5	110	4	ya`EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	5	112	4	ya`EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	5	114	2	EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	5	116	4	ya`EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	6	85	3	waEiysaY`	EiysaY
+Jesus proper name	Corpus v0.4	19	34	2	EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	33	7	11	waEiysaY	EiysaY
+Jesus proper name	Corpus v0.4	42	13	17	waEiysaY`^	EiysaY
+Jesus proper name	Corpus v0.4	43	63	3	EiysaY`	EiysaY
+Jesus proper name	Corpus v0.4	57	27	7	biEiysaY	EiysaY
+Jesus proper name	Corpus v0.4	61	6	3	EiysaY	EiysaY
+Jesus proper name	Corpus v0.4	61	14	9	EiysaY	EiysaY
+Uthmani standalone آدم / ءادم / ادم	Uthmani	2	31	2	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	2	37	2	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	3	33	4	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	3	59	7	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	5	27	5	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	7	26	2	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	7	27	2	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	7	31	2	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	7	35	2	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	7	172	6	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	17	70	4	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	19	58	10	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	20	115	4	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	20	121	13	ءادم	
+Uthmani standalone آدم / ءادم / ادم	Uthmani	36	60	5	ءادم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	2	31	2	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	2	33	3	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	2	35	3	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	2	37	2	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	3	33	4	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	3	59	7	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	5	27	5	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	7	19	2	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	7	26	3	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	7	27	3	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	7	31	3	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	7	35	3	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	7	172	6	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	17	70	4	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	19	58	10	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	20	115	4	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	20	117	3	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	20	120	6	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	20	121	13	آدم	
+Simple Plain standalone آدم / ءادم / ادم	Simple Plain	36	60	6	آدم	
+Uthmani standalone عيسى	Uthmani	2	87	10	عيسى	
+Uthmani standalone عيسى	Uthmani	2	253	15	عيسى	
+Uthmani standalone عيسى	Uthmani	3	45	12	عيسى	
+Uthmani standalone عيسى	Uthmani	3	52	3	عيسى	
+Uthmani standalone عيسى	Uthmani	3	59	3	عيسى	
+Uthmani standalone عيسى	Uthmani	4	157	5	عيسى	
+Uthmani standalone عيسى	Uthmani	4	171	15	عيسى	
+Uthmani standalone عيسى	Uthmani	5	114	2	عيسى	
+Uthmani standalone عيسى	Uthmani	19	34	2	عيسى	
+Uthmani standalone عيسى	Uthmani	43	63	3	عيسى	
+Uthmani standalone عيسى	Uthmani	61	6	3	عيسى	
+Uthmani standalone عيسى	Uthmani	61	14	9	عيسى	
+Simple Plain standalone عيسى	Simple Plain	2	87	10	عيسى	
+Simple Plain standalone عيسى	Simple Plain	2	253	15	عيسى	
+Simple Plain standalone عيسى	Simple Plain	3	45	13	عيسى	
+Simple Plain standalone عيسى	Simple Plain	3	52	3	عيسى	
+Simple Plain standalone عيسى	Simple Plain	3	55	5	عيسى	
+Simple Plain standalone عيسى	Simple Plain	3	59	3	عيسى	
+Simple Plain standalone عيسى	Simple Plain	4	157	5	عيسى	
+Simple Plain standalone عيسى	Simple Plain	4	171	16	عيسى	
+Simple Plain standalone عيسى	Simple Plain	5	110	5	عيسى	
+Simple Plain standalone عيسى	Simple Plain	5	112	5	عيسى	
+Simple Plain standalone عيسى	Simple Plain	5	114	2	عيسى	
+Simple Plain standalone عيسى	Simple Plain	5	116	5	عيسى	
+Simple Plain standalone عيسى	Simple Plain	19	34	2	عيسى	
+Simple Plain standalone عيسى	Simple Plain	43	63	3	عيسى	
+Simple Plain standalone عيسى	Simple Plain	61	6	3	عيسى	
+Simple Plain standalone عيسى	Simple Plain	61	14	10	عيسى	

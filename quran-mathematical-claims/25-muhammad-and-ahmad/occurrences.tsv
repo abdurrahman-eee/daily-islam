@@ -1,0 +1,16 @@
+rule	source	chapter	verse	word	form	lemma
+Muḥammad proper name	Corpus v0.4	3	144	2	muHam~adN	muHam~ad
+Muḥammad proper name	Corpus v0.4	33	40	3	muHam~adN	muHam~ad
+Muḥammad proper name	Corpus v0.4	47	2	9	muHam~adK	muHam~ad
+Muḥammad proper name	Corpus v0.4	48	29	1	m~uHam~adN	muHam~ad
+Aḥmad proper name	Corpus v0.4	61	6	24	>aHomadu	>aHomad
+Uthmani standalone محمد	Uthmani	3	144	2	محمد	
+Uthmani standalone محمد	Uthmani	33	40	3	محمد	
+Uthmani standalone محمد	Uthmani	47	2	9	محمد	
+Uthmani standalone محمد	Uthmani	48	29	1	محمد	
+Simple Plain standalone محمد	Simple Plain	3	144	2	محمد	
+Simple Plain standalone محمد	Simple Plain	33	40	3	محمد	
+Simple Plain standalone محمد	Simple Plain	47	2	9	محمد	
+Simple Plain standalone محمد	Simple Plain	48	29	1	محمد	
+Uthmani standalone أحمد	Uthmani	61	6	24	أحمد	
+Simple Plain standalone أحمد	Simple Plain	61	6	25	أحمد	

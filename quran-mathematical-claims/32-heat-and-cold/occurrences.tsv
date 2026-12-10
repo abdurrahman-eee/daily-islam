@@ -1,0 +1,39 @@
+rule	source	chapter	verse	word	form	lemma
+Heat, ḥarr lemma	Corpus v0.4	9	81	19	{loHar~i	Har~
+Heat, ḥarr lemma	Corpus v0.4	9	81	24	Har~FA	Har~
+Heat, ḥarr lemma	Corpus v0.4	16	81	16	{loHar~a	Har~
+Heat, ḥarr and ḥarūr	Corpus v0.4	9	81	19	{loHar~i	Har~
+Heat, ḥarr and ḥarūr	Corpus v0.4	9	81	24	Har~FA	Har~
+Heat, ḥarr and ḥarūr	Corpus v0.4	16	81	16	{loHar~a	Har~
+Heat, ḥarr and ḥarūr	Corpus v0.4	35	21	4	{loHaruwru	Haruwr
+Cold, bard lemma	Corpus v0.4	21	69	4	barodFA	barod
+Cold, bard lemma	Corpus v0.4	78	24	4	barodFA	barod
+Cold, bard and bārid	Corpus v0.4	21	69	4	barodFA	barod
+Cold, bard and bārid	Corpus v0.4	38	42	5	baAridN	baArid
+Cold, bard and bārid	Corpus v0.4	56	44	2	baAridK	baArid
+Cold, bard and bārid	Corpus v0.4	78	24	4	barodFA	barod
+Cold-side words including barad (hail)	Corpus v0.4	21	69	4	barodFA	barod
+Cold-side words including barad (hail)	Corpus v0.4	24	43	25	baradK	barad
+Cold-side words including barad (hail)	Corpus v0.4	38	42	5	baAridN	baArid
+Cold-side words including barad (hail)	Corpus v0.4	56	44	2	baAridK	baArid
+Cold-side words including barad (hail)	Corpus v0.4	78	24	4	barodFA	barod
+All annotations of the Ḥ-R-R root	Corpus v0.4	2	178	9	{loHur~u	Hur~
+All annotations of the Ḥ-R-R root	Corpus v0.4	2	178	10	bi{loHur~i	Hur~
+All annotations of the Ḥ-R-R root	Corpus v0.4	3	35	12	muHar~arFA	muHar~ar
+All annotations of the Ḥ-R-R root	Corpus v0.4	4	92	13	fataHoriyru	taHoriyr
+All annotations of the Ḥ-R-R root	Corpus v0.4	4	92	31	fataHoriyru	taHoriyr
+All annotations of the Ḥ-R-R root	Corpus v0.4	4	92	45	wataHoriyru	taHoriyr
+All annotations of the Ḥ-R-R root	Corpus v0.4	5	89	24	taHoriyru	taHoriyr
+All annotations of the Ḥ-R-R root	Corpus v0.4	9	81	19	{loHar~i	Har~
+All annotations of the Ḥ-R-R root	Corpus v0.4	9	81	24	Har~FA	Har~
+All annotations of the Ḥ-R-R root	Corpus v0.4	16	81	16	{loHar~a	Har~
+All annotations of the Ḥ-R-R root	Corpus v0.4	22	23	22	HariyrN	Hariyr
+All annotations of the Ḥ-R-R root	Corpus v0.4	35	21	4	{loHaruwru	Haruwr
+All annotations of the Ḥ-R-R root	Corpus v0.4	35	33	13	HariyrN	Hariyr
+All annotations of the Ḥ-R-R root	Corpus v0.4	58	3	9	fataHoriyru	taHoriyr
+All annotations of the Ḥ-R-R root	Corpus v0.4	76	12	5	waHariyrFA	Hariyr
+All annotations of the B-R-D root	Corpus v0.4	21	69	4	barodFA	barod
+All annotations of the B-R-D root	Corpus v0.4	24	43	25	baradK	barad
+All annotations of the B-R-D root	Corpus v0.4	38	42	5	baAridN	baArid
+All annotations of the B-R-D root	Corpus v0.4	56	44	2	baAridK	baArid
+All annotations of the B-R-D root	Corpus v0.4	78	24	4	barodFA	barod

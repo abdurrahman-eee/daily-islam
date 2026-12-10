@@ -1,0 +1,37 @@
+category	pos	case	corpus_number	definite_article	attached_prefix	attached_suffix	tokens
+day dual	N	GEN	MD	False	False	False	3
+day plural	N	ACC	MP	False	False	False	2
+day plural	N	ACC	MP	False	True	False	1
+day plural	N	GEN	MP	False	False	False	19
+day plural	N	GEN	MP	False	True	False	1
+day plural	N	GEN	MP	True	True	False	1
+day plural	N	NOM	MP	True	True	False	1
+day plural	T	ACC	FP	False	False	False	1
+day plural	T	ACC	MP	False	False	False	1
+day singular with pronoun	N	ACC	M	False	False	True	3
+day singular with pronoun	N	GEN	M	False	False	True	6
+day singular with pronoun	N	NOM	M	False	False	True	1
+day singular without pronoun	N	ACC	M	False	False	False	99
+day singular without pronoun	N	ACC	M	False	True	False	33
+day singular without pronoun	N	ACC	M	True	True	False	31
+day singular without pronoun	N	GEN	M	False	False	False	59
+day singular without pronoun	N	GEN	M	False	True	False	13
+day singular without pronoun	N	GEN	M	True	True	False	25
+day singular without pronoun	N	NOM	M	False	False	False	25
+day singular without pronoun	N	NOM	M	True	True	False	2
+day singular without pronoun	T	ACC	M	False	False	False	50
+day singular without pronoun	T	ACC	M	False	True	False	11
+day singular without pronoun	T	ACC	M	True	True	False	17
+month dual	N	GEN	MD	False	False	False	2
+month plural	N	GEN	MP	False	False	False	4
+month plural	N	GEN	MP	True	True	False	1
+month plural	N	NOM	MP	False	False	False	1
+month plural	N	NOM	MP	True	True	False	1
+month singular	N	ACC	M	False	False	False	2
+month singular	N	ACC	M	True	True	False	3
+month singular	N	GEN	M	False	False	False	1
+month singular	N	GEN	M	True	True	False	2
+month singular	N	NOM	M	False	False	False	3
+month singular	N	NOM	M	True	True	False	1
+that-day compound	T			False	False	False	65
+that-day compound	T			False	True	False	5

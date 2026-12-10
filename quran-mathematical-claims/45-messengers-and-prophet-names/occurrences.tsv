@@ -1,0 +1,2257 @@
+rule	source	chapter	verse	word	form	lemma
+Adam	Corpus v0.4	2	31	2	'aAdama	A^dam
+Adam	Corpus v0.4	2	33	2	ya`^_#aAdamu	A^dam
+Adam	Corpus v0.4	2	34	5	li'aAdama	A^dam
+Adam	Corpus v0.4	2	35	2	ya`^_#aAdamu	A^dam
+Adam	Corpus v0.4	2	37	2	'aAdamu	A^dam
+Adam	Corpus v0.4	3	33	4	'aAdama	A^dam
+Adam	Corpus v0.4	3	59	7	'aAdama	A^dam
+Adam	Corpus v0.4	5	27	5	'aAdama	A^dam
+Adam	Corpus v0.4	7	11	9	li'aAdama	A^dam
+Adam	Corpus v0.4	7	19	1	waya`^_#aAdamu	A^dam
+Adam	Corpus v0.4	7	26	2	'aAdama	A^dam
+Adam	Corpus v0.4	7	27	2	'aAdama	A^dam
+Adam	Corpus v0.4	7	31	2	'aAdama	A^dam
+Adam	Corpus v0.4	7	35	2	'aAdama	A^dam
+Adam	Corpus v0.4	7	172	6	'aAdama	A^dam
+Adam	Corpus v0.4	17	61	5	li'aAdama	A^dam
+Adam	Corpus v0.4	17	70	4	'aAdama	A^dam
+Adam	Corpus v0.4	18	50	5	li'aAdama	A^dam
+Adam	Corpus v0.4	19	58	10	'aAdama	A^dam
+Adam	Corpus v0.4	20	115	4	'aAdama	A^dam
+Adam	Corpus v0.4	20	116	5	li'aAdama	A^dam
+Adam	Corpus v0.4	20	117	2	ya`^_#aAdamu	A^dam
+Adam	Corpus v0.4	20	120	5	ya`^_#aAdamu	A^dam
+Adam	Corpus v0.4	20	121	13	'aAdamu	A^dam
+Adam	Corpus v0.4	36	60	5	'aAdama	A^dam
+Idris	Corpus v0.4	19	56	4	<idoriysa	<idoriys
+Idris	Corpus v0.4	21	85	2	wa<idoriysa	<idoriys
+Noah	Corpus v0.4	3	33	5	wanuwHFA	nuwH
+Noah	Corpus v0.4	4	163	7	nuwHK	nuwH
+Noah	Corpus v0.4	6	84	7	wanuwHFA	nuwH
+Noah	Corpus v0.4	7	59	3	nuwHFA	nuwH
+Noah	Corpus v0.4	7	69	18	nuwHK	nuwH
+Noah	Corpus v0.4	9	70	8	nuwHK	nuwH
+Noah	Corpus v0.4	10	71	4	nuwHK	nuwH
+Noah	Corpus v0.4	11	25	3	nuwHFA	nuwH
+Noah	Corpus v0.4	11	32	2	ya`nuwHu	nuwH
+Noah	Corpus v0.4	11	36	3	nuwHK	nuwH
+Noah	Corpus v0.4	11	42	8	nuwHN	nuwH
+Noah	Corpus v0.4	11	45	2	nuwHN	nuwH
+Noah	Corpus v0.4	11	46	2	ya`nuwHu	nuwH
+Noah	Corpus v0.4	11	48	2	ya`nuwHu	nuwH
+Noah	Corpus v0.4	11	89	11	nuwHK	nuwH
+Noah	Corpus v0.4	14	9	8	nuwHK	nuwH
+Noah	Corpus v0.4	17	3	5	nuwHK	nuwH
+Noah	Corpus v0.4	17	17	7	nuwHK	nuwH
+Noah	Corpus v0.4	19	58	14	nuwHK	nuwH
+Noah	Corpus v0.4	21	76	1	wanuwHFA	nuwH
+Noah	Corpus v0.4	22	42	7	nuwHK	nuwH
+Noah	Corpus v0.4	23	23	3	nuwHFA	nuwH
+Noah	Corpus v0.4	25	37	2	nuwHK	nuwH
+Noah	Corpus v0.4	26	105	3	nuwHK	nuwH
+Noah	Corpus v0.4	26	106	5	nuwHN	nuwH
+Noah	Corpus v0.4	26	116	5	ya`nuwHu	nuwH
+Noah	Corpus v0.4	29	14	3	nuwHFA	nuwH
+Noah	Corpus v0.4	33	7	8	n~uwHK	nuwH
+Noah	Corpus v0.4	37	75	3	nuwHN	nuwH
+Noah	Corpus v0.4	37	79	3	nuwHK	nuwH
+Noah	Corpus v0.4	38	12	4	nuwHK	nuwH
+Noah	Corpus v0.4	40	5	4	nuwHK	nuwH
+Noah	Corpus v0.4	40	31	4	nuwHK	nuwH
+Noah	Corpus v0.4	42	13	8	nuwHFA	nuwH
+Noah	Corpus v0.4	50	12	4	nuwHK	nuwH
+Noah	Corpus v0.4	51	46	2	nuwHK	nuwH
+Noah	Corpus v0.4	53	52	2	nuwHK	nuwH
+Noah	Corpus v0.4	54	9	4	nuwHK	nuwH
+Noah	Corpus v0.4	57	26	3	nuwHFA	nuwH
+Noah	Corpus v0.4	66	10	7	nuwHK	nuwH
+Noah	Corpus v0.4	71	1	3	nuwHFA	nuwH
+Noah	Corpus v0.4	71	21	2	nuwHN	nuwH
+Noah	Corpus v0.4	71	26	2	nuwHN	nuwH
+Hud	Corpus v0.4	7	65	4	huwdFA	huwd
+Hud	Corpus v0.4	11	50	4	huwdFA	huwd
+Hud	Corpus v0.4	11	53	2	ya`huwdu	huwd
+Hud	Corpus v0.4	11	58	5	huwdFA	huwd
+Hud	Corpus v0.4	11	60	17	huwdK	huwd
+Hud	Corpus v0.4	11	89	14	huwdK	huwd
+Hud	Corpus v0.4	26	124	5	huwdN	huwd
+Salih	Corpus v0.4	7	73	4	Sa`liHFA	Sa`liH2
+Salih	Corpus v0.4	7	75	14	Sa`liHFA	Sa`liH2
+Salih	Corpus v0.4	7	77	8	ya`Sa`liHu	Sa`liH2
+Salih	Corpus v0.4	11	61	4	Sa`liHFA	Sa`liH2
+Salih	Corpus v0.4	11	62	2	ya`Sa`liHu	Sa`liH2
+Salih	Corpus v0.4	11	66	5	Sa`liHFA	Sa`liH2
+Salih	Corpus v0.4	11	89	17	Sa`liHK	Sa`liH2
+Salih	Corpus v0.4	26	142	5	Sa`liHN	Sa`liH2
+Salih	Corpus v0.4	27	45	6	Sa`liHFA	Sa`liH2
+Abraham	Corpus v0.4	2	124	3	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	125	10	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	125	14	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	126	3	<ibora`hi.mu	<iboraAhiym
+Abraham	Corpus v0.4	2	127	3	<ibora`hi.mu	<iboraAhiym
+Abraham	Corpus v0.4	2	130	5	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	132	3	<ibora`hi.mu	<iboraAhiym
+Abraham	Corpus v0.4	2	133	20	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	135	10	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	136	10	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	140	4	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	258	6	<ibora`hi.ma	<iboraAhiym
+Abraham	Corpus v0.4	2	258	15	<ibora`hi.mu	<iboraAhiym
+Abraham	Corpus v0.4	2	258	25	<ibora`hi.mu	<iboraAhiym
+Abraham	Corpus v0.4	2	260	3	<ibora`hi.mu	<iboraAhiym
+Abraham	Corpus v0.4	3	33	7	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	3	65	6	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	3	67	3	<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	3	68	4	bi<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	3	84	10	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	3	95	6	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	3	97	5	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	4	54	13	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	4	125	12	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	4	125	16	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	4	163	13	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	6	74	3	<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	6	75	3	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	6	83	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	6	161	11	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	9	70	12	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	9	114	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	9	114	20	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	11	69	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	11	74	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	11	75	2	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	11	76	1	ya`^<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	12	6	20	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	12	38	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	14	35	3	<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	15	51	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	16	120	2	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	16	123	7	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	19	41	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	19	46	6	ya`^<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	19	58	17	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	21	51	3	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	21	60	7	<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	21	62	6	ya`^<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	21	69	7	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	22	26	3	li<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	22	43	2	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	22	78	17	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	26	69	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	29	16	1	wa<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	29	31	4	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	33	7	9	wa<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	37	83	4	la<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	37	104	3	ya`^<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	37	109	3	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	38	45	3	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	42	13	15	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	43	26	3	<ibora`hiymu	<iboraAhiym
+Abraham	Corpus v0.4	51	24	5	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	53	37	1	wa<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	57	26	4	wa<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	60	4	7	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	60	4	35	<ibora`hiyma	<iboraAhiym
+Abraham	Corpus v0.4	87	19	2	<ibora`hiyma	<iboraAhiym
+Lot	Corpus v0.4	6	86	4	waluwTFA	luwT
+Lot	Corpus v0.4	7	80	1	waluwTFA	luwT
+Lot	Corpus v0.4	11	70	18	luwTK	luwT
+Lot	Corpus v0.4	11	74	11	luwTK	luwT
+Lot	Corpus v0.4	11	77	4	luwTFA	luwT
+Lot	Corpus v0.4	11	81	2	ya`luwTu	luwT
+Lot	Corpus v0.4	11	89	20	luwTK	luwT
+Lot	Corpus v0.4	15	59	3	luwTK	luwT
+Lot	Corpus v0.4	15	61	4	luwTK	luwT
+Lot	Corpus v0.4	21	71	2	waluwTFA	luwT
+Lot	Corpus v0.4	21	74	1	waluwTFA	luwT
+Lot	Corpus v0.4	22	43	4	luwTK	luwT
+Lot	Corpus v0.4	26	160	3	luwTK	luwT
+Lot	Corpus v0.4	26	161	5	luwTN	luwT
+Lot	Corpus v0.4	26	167	5	ya`luwTu	luwT
+Lot	Corpus v0.4	27	54	1	waluwTFA	luwT
+Lot	Corpus v0.4	27	56	10	luwTK	luwT
+Lot	Corpus v0.4	29	26	3	luwTN	luwT
+Lot	Corpus v0.4	29	28	1	waluwTFA	luwT
+Lot	Corpus v0.4	29	32	4	luwTFA	luwT
+Lot	Corpus v0.4	29	33	5	luwTFA	luwT
+Lot	Corpus v0.4	37	133	2	luwTFA	luwT
+Lot	Corpus v0.4	38	13	3	luwTK	luwT
+Lot	Corpus v0.4	50	13	4	luwTK	luwT
+Lot	Corpus v0.4	54	33	3	luwTK]	luwT
+Lot	Corpus v0.4	54	34	7	luwTK	luwT
+Lot	Corpus v0.4	66	10	9	luwTK	luwT
+Ishmael	Corpus v0.4	2	125	15	wa<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	2	127	7	wa<isoma`Eiylu	<isomaAEiyl
+Ishmael	Corpus v0.4	2	133	21	wa<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	2	136	11	wa<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	2	140	5	wa<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	3	84	11	wa<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	4	163	14	wa<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	6	86	1	wa<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	14	39	8	<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	19	54	4	<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	21	85	1	wa<isoma`Eiyla	<isomaAEiyl
+Ishmael	Corpus v0.4	38	48	2	<isoma`Eiyla	<isomaAEiyl
+Isaac	Corpus v0.4	2	133	22	wa<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	2	136	12	wa<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	2	140	6	wa<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	3	84	12	wa<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	4	163	15	wa<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	6	84	3	<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	11	71	5	bi<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	11	71	8	<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	12	6	21	wa<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	12	38	5	wa<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	14	39	9	wa<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	19	49	10	<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	21	72	3	<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	29	27	3	<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	37	112	2	bi<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	37	113	4	<isoHa`qa	<isoHaAq
+Isaac	Corpus v0.4	38	45	4	wa<isoHa`qa	<isoHaAq
+Jacob	Corpus v0.4	2	132	5	wayaEoquwbu	yaEoquwb
+Jacob	Corpus v0.4	2	133	6	yaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	2	136	13	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	2	140	7	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	3	84	13	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	4	163	16	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	6	84	4	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	11	71	9	yaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	12	6	13	yaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	12	38	6	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	12	68	19	yaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	19	6	5	yaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	19	49	11	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	21	72	4	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	29	27	4	wayaEoquwba	yaEoquwb
+Jacob	Corpus v0.4	38	45	5	wayaEoquwba	yaEoquwb
+Joseph	Corpus v0.4	6	84	16	wayuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	4	3	yuwsufu	yuwsuf
+Joseph	Corpus v0.4	12	7	4	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	8	3	layuwsufu	yuwsuf
+Joseph	Corpus v0.4	12	9	2	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	10	6	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	11	8	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	17	7	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	21	17	liyuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	29	1	yuwsufu	yuwsuf
+Joseph	Corpus v0.4	12	46	1	yuwsufu	yuwsuf
+Joseph	Corpus v0.4	12	51	6	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	56	3	liyuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	58	3	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	69	4	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	76	13	liyuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	77	11	yuwsufu	yuwsuf
+Joseph	Corpus v0.4	12	80	23	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	84	6	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	85	5	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	87	5	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	89	6	biyuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	90	4	yuwsufu	yuwsuf
+Joseph	Corpus v0.4	12	90	7	yuwsufu	yuwsuf
+Joseph	Corpus v0.4	12	94	9	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	12	99	4	yuwsufa	yuwsuf
+Joseph	Corpus v0.4	40	34	3	yuwsufu	yuwsuf
+Job	Corpus v0.4	4	163	19	wa>ay~uwba	>ay~uwb
+Job	Corpus v0.4	6	84	15	wa>ay~uwba	>ay~uwb
+Job	Corpus v0.4	21	83	1	wa>ay~uwba	>ay~uwb
+Job	Corpus v0.4	38	41	3	>ay~uwba	>ay~uwb
+Shuayb	Corpus v0.4	7	85	4	$uEayobFA	$uEayob
+Shuayb	Corpus v0.4	7	88	8	ya`$uEayobu	$uEayob
+Shuayb	Corpus v0.4	7	90	9	$uEayobFA	$uEayob
+Shuayb	Corpus v0.4	7	92	3	$uEayobFA	$uEayob
+Shuayb	Corpus v0.4	7	92	10	$uEayobFA	$uEayob
+Shuayb	Corpus v0.4	11	84	4	$uEayobFA	$uEayob
+Shuayb	Corpus v0.4	11	87	2	ya`$uEayobu	$uEayob
+Shuayb	Corpus v0.4	11	91	2	ya`$uEayobu	$uEayob
+Shuayb	Corpus v0.4	11	94	5	$uEayobFA	$uEayob
+Shuayb	Corpus v0.4	26	177	4	$uEayobN	$uEayob
+Shuayb	Corpus v0.4	29	36	4	$uEayobFA	$uEayob
+Moses	Corpus v0.4	2	51	3	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	2	53	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	2	54	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	2	55	3	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	2	60	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	2	61	3	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	2	67	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	2	87	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	2	92	3	m~uwsaY`	muwsaY`
+Moses	Corpus v0.4	2	108	8	muwsaY`	muwsaY`
+Moses	Corpus v0.4	2	136	17	muwsaY`	muwsaY`
+Moses	Corpus v0.4	2	246	10	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	2	248	18	muwsaY`	muwsaY`
+Moses	Corpus v0.4	3	84	17	muwsaY`	muwsaY`
+Moses	Corpus v0.4	4	153	12	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	4	153	35	muwsaY`	muwsaY`
+Moses	Corpus v0.4	4	164	13	muwsaY`	muwsaY`
+Moses	Corpus v0.4	5	20	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	5	22	2	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	5	24	2	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	6	84	17	wamuwsaY`	muwsaY`
+Moses	Corpus v0.4	6	91	22	muwsaY`	muwsaY`
+Moses	Corpus v0.4	6	154	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	7	103	5	m~uwsaY`	muwsaY`
+Moses	Corpus v0.4	7	104	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	115	2	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	7	117	3	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	7	122	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	127	7	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	128	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	131	11	bimuwsaY`	muwsaY`
+Moses	Corpus v0.4	7	134	6	ya`muwsaY	muwsaY`
+Moses	Corpus v0.4	7	138	13	ya`muwsaY	muwsaY`
+Moses	Corpus v0.4	7	142	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	142	13	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	143	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	143	31	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	144	2	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	7	148	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	150	3	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	7	154	4	m~uwsaY	muwsaY`
+Moses	Corpus v0.4	7	155	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	7	159	3	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	7	160	8	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	10	75	5	m~uwsaY`	muwsaY`
+Moses	Corpus v0.4	10	77	2	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	10	80	6	m~uwsaY`^	muwsaY`
+Moses	Corpus v0.4	10	81	4	muwsaY`	muwsaY`
+Moses	Corpus v0.4	10	83	3	limuwsaY`^	muwsaY`
+Moses	Corpus v0.4	10	84	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	10	87	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	10	88	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	11	17	13	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	11	96	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	11	110	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	14	5	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	14	6	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	14	8	2	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	17	2	2	muwsaY	muwsaY`
+Moses	Corpus v0.4	17	101	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	17	101	17	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	18	60	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	18	66	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	19	51	4	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	20	9	4	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	20	11	4	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	20	17	4	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	20	19	3	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	20	36	5	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	20	40	34	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	20	49	4	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	20	57	7	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	20	61	3	m~uwsaY`	muwsaY`
+Moses	Corpus v0.4	20	65	2	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	20	67	5	m~uwsaY`	muwsaY`
+Moses	Corpus v0.4	20	70	8	wamuwsaY`	muwsaY`
+Moses	Corpus v0.4	20	77	4	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	20	83	5	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	20	86	2	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	20	88	11	muwsaY`	muwsaY`
+Moses	Corpus v0.4	20	91	9	muwsaY`	muwsaY`
+Moses	Corpus v0.4	21	48	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	22	44	4	muwsaY`	muwsaY`
+Moses	Corpus v0.4	23	45	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	23	49	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	25	35	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	26	10	4	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	26	43	3	m~uwsaY`^	muwsaY`
+Moses	Corpus v0.4	26	45	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	26	48	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	26	52	3	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	26	61	6	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	26	63	3	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	26	65	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	27	7	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	27	9	1	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	27	10	12	ya`muwsaY`	muwsaY`
+Moses	Corpus v0.4	28	3	5	muwsaY`	muwsaY`
+Moses	Corpus v0.4	28	7	4	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	28	10	4	muwsaY`	muwsaY`
+Moses	Corpus v0.4	28	15	27	muwsaY`	muwsaY`
+Moses	Corpus v0.4	28	18	13	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	28	19	11	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	28	20	8	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	28	29	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	28	30	14	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	28	31	13	ya`muwsaY`^	muwsaY`
+Moses	Corpus v0.4	28	36	3	m~uwsaY`	muwsaY`
+Moses	Corpus v0.4	28	37	2	muwsaY`	muwsaY`
+Moses	Corpus v0.4	28	38	23	muwsaY`	muwsaY`
+Moses	Corpus v0.4	28	43	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	28	44	8	muwsaY	muwsaY`
+Moses	Corpus v0.4	28	48	12	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	28	48	17	muwsaY`	muwsaY`
+Moses	Corpus v0.4	28	76	6	muwsaY`	muwsaY`
+Moses	Corpus v0.4	29	39	6	m~uwsaY`	muwsaY`
+Moses	Corpus v0.4	32	23	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	33	7	10	wamuwsaY`	muwsaY`
+Moses	Corpus v0.4	33	69	8	muwsaY`	muwsaY`
+Moses	Corpus v0.4	37	114	4	muwsaY`	muwsaY`
+Moses	Corpus v0.4	37	120	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	40	23	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	40	26	5	muwsaY`	muwsaY`
+Moses	Corpus v0.4	40	27	2	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	40	37	6	muwsaY`	muwsaY`
+Moses	Corpus v0.4	40	53	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	41	45	3	muwsaY	muwsaY`
+Moses	Corpus v0.4	42	13	16	wamuwsaY`	muwsaY`
+Moses	Corpus v0.4	43	46	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	46	12	4	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	46	30	9	muwsaY`	muwsaY`
+Moses	Corpus v0.4	51	38	2	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	53	36	7	muwsaY`	muwsaY`
+Moses	Corpus v0.4	61	5	3	muwsaY`	muwsaY`
+Moses	Corpus v0.4	79	15	4	muwsaY`^	muwsaY`
+Moses	Corpus v0.4	87	19	3	wamuwsaY`	muwsaY`
+Aaron	Corpus v0.4	2	248	20	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	4	163	21	waha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	6	84	18	waha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	7	122	3	waha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	7	142	15	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	10	75	6	waha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	19	28	2	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	19	53	6	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	20	30	1	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	20	70	7	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	20	90	4	ha`ruwnu	ha`ruwn
+Aaron	Corpus v0.4	20	92	2	ya`ha`ruwnu	ha`ruwn
+Aaron	Corpus v0.4	21	48	4	waha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	23	45	5	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	25	35	8	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	26	13	8	ha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	26	48	3	waha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	28	34	2	ha`ruwnu	ha`ruwn
+Aaron	Corpus v0.4	37	114	5	waha`ruwna	ha`ruwn
+Aaron	Corpus v0.4	37	120	4	waha`ruwna	ha`ruwn
+Dhul-Kifl	Corpus v0.4	21	85	3	wa*aA	*aA
+Dhul-Kifl	Corpus v0.4	38	48	4	wa*aA	*aA
+David	Corpus v0.4	2	251	5	daAwu,du	daAwud
+David	Corpus v0.4	4	163	24	daAwu,da	daAwud
+David	Corpus v0.4	5	78	9	daAwu,da	daAwud
+David	Corpus v0.4	6	84	13	daAwu,da	daAwud
+David	Corpus v0.4	17	55	14	daAwu,da	daAwud
+David	Corpus v0.4	21	78	1	wadaAwu,da	daAwud
+David	Corpus v0.4	21	79	9	daAwu,da	daAwud
+David	Corpus v0.4	27	15	3	daAwu,da	daAwud
+David	Corpus v0.4	27	16	3	daAwu,da	daAwud
+David	Corpus v0.4	34	10	3	daAwu,da	daAwud
+David	Corpus v0.4	34	13	14	daAwu,da	daAwud
+David	Corpus v0.4	38	17	7	daAwu,da	daAwud
+David	Corpus v0.4	38	22	4	daAwu,da	daAwud
+David	Corpus v0.4	38	24	25	daAwu,du	daAwud
+David	Corpus v0.4	38	26	1	ya`daAwu,du	daAwud
+David	Corpus v0.4	38	30	2	lidaAwu,da	daAwud
+Solomon	Corpus v0.4	2	102	7	sulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	2	102	10	sulayoma`nu	sulayoma`n
+Solomon	Corpus v0.4	4	163	22	wasulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	6	84	14	wasulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	21	78	2	wasulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	21	79	2	sulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	21	81	1	walisulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	27	15	4	wasulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	27	16	2	sulayoma`nu	sulayoma`n
+Solomon	Corpus v0.4	27	17	2	lisulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	27	18	15	sulayoma`nu	sulayoma`n
+Solomon	Corpus v0.4	27	30	3	sulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	27	36	3	sulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	27	44	25	sulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	34	12	1	walisulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	38	30	3	sulayoma`na	sulayoma`n
+Solomon	Corpus v0.4	38	34	3	sulayoma`na	sulayoma`n
+Elijah	Corpus v0.4	6	85	4	wa<iloyaAsa	<iloyaAs
+Elijah	Corpus v0.4	37	123	2	<iloyaAsa	<iloyaAs
+Elijah	Corpus v0.4	37	130	3	<ilo yaAsiyna	<iloyaAs
+Elisha	Corpus v0.4	6	86	2	wa{loyasaEa	{loyasaEa
+Elisha	Corpus v0.4	38	48	3	wa{loyasaEa	{loyasaEa
+Jonah	Corpus v0.4	4	163	20	wayuwnusa	yuwnus
+Jonah	Corpus v0.4	6	86	3	wayuwnusa	yuwnus
+Jonah	Corpus v0.4	10	98	9	yuwnusa	yuwnus
+Jonah	Corpus v0.4	37	139	2	yuwnusa	yuwnus
+Zechariah	Corpus v0.4	3	37	9	zakariy~aA	zakariy~aA
+Zechariah	Corpus v0.4	3	37	13	zakariy~aA	zakariy~aA
+Zechariah	Corpus v0.4	3	38	3	zakariy~aA	zakariy~aA
+Zechariah	Corpus v0.4	6	85	1	wazakariy~aA	zakariy~aA
+Zechariah	Corpus v0.4	19	2	5	zakariy~aA^	zakariy~aA
+Zechariah	Corpus v0.4	19	7	1	ya`zakariy~aA^	zakariy~aA
+Zechariah	Corpus v0.4	21	89	1	wazakariy~aA^	zakariy~aA
+John	Corpus v0.4	3	39	11	biyaHoyaY`	yaHoyaY`
+John	Corpus v0.4	6	85	2	wayaHoyaY`	yaHoyaY`
+John	Corpus v0.4	19	7	6	yaHoyaY`	yaHoyaY`
+John	Corpus v0.4	19	12	1	ya`yaHoyaY`	yaHoyaY`
+John	Corpus v0.4	21	90	5	yaHoyaY`	yaHoyaY`
+Jesus	Corpus v0.4	2	87	10	EiysaY	EiysaY
+Jesus	Corpus v0.4	2	136	18	waEiysaY`	EiysaY
+Jesus	Corpus v0.4	2	253	15	EiysaY	EiysaY
+Jesus	Corpus v0.4	3	45	12	EiysaY	EiysaY
+Jesus	Corpus v0.4	3	52	3	EiysaY`	EiysaY
+Jesus	Corpus v0.4	3	55	4	ya`EiysaY`^	EiysaY
+Jesus	Corpus v0.4	3	59	3	EiysaY`	EiysaY
+Jesus	Corpus v0.4	3	84	18	waEiysaY`	EiysaY
+Jesus	Corpus v0.4	4	157	5	EiysaY	EiysaY
+Jesus	Corpus v0.4	4	163	18	waEiysaY`	EiysaY
+Jesus	Corpus v0.4	4	171	15	EiysaY	EiysaY
+Jesus	Corpus v0.4	5	46	4	biEiysaY	EiysaY
+Jesus	Corpus v0.4	5	78	10	waEiysaY	EiysaY
+Jesus	Corpus v0.4	5	110	4	ya`EiysaY	EiysaY
+Jesus	Corpus v0.4	5	112	4	ya`EiysaY	EiysaY
+Jesus	Corpus v0.4	5	114	2	EiysaY	EiysaY
+Jesus	Corpus v0.4	5	116	4	ya`EiysaY	EiysaY
+Jesus	Corpus v0.4	6	85	3	waEiysaY`	EiysaY
+Jesus	Corpus v0.4	19	34	2	EiysaY	EiysaY
+Jesus	Corpus v0.4	33	7	11	waEiysaY	EiysaY
+Jesus	Corpus v0.4	42	13	17	waEiysaY`^	EiysaY
+Jesus	Corpus v0.4	43	63	3	EiysaY`	EiysaY
+Jesus	Corpus v0.4	57	27	7	biEiysaY	EiysaY
+Jesus	Corpus v0.4	61	6	3	EiysaY	EiysaY
+Jesus	Corpus v0.4	61	14	9	EiysaY	EiysaY
+Muhammad	Corpus v0.4	3	144	2	muHam~adN	muHam~ad
+Muhammad	Corpus v0.4	33	40	3	muHam~adN	muHam~ad
+Muhammad	Corpus v0.4	47	2	9	muHam~adK	muHam~ad
+Muhammad	Corpus v0.4	48	29	1	m~uHam~adN	muHam~ad
+Total occurrences of the selected primary names	Corpus v0.4	2	31	2	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	2	33	2	ya`^_#aAdamu	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	2	34	5	li'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	2	35	2	ya`^_#aAdamu	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	2	37	2	'aAdamu	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	3	33	4	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	3	59	7	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	5	27	5	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	7	11	9	li'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	7	19	1	waya`^_#aAdamu	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	7	26	2	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	7	27	2	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	7	31	2	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	7	35	2	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	7	172	6	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	17	61	5	li'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	17	70	4	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	18	50	5	li'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	19	58	10	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	20	115	4	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	20	116	5	li'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	20	117	2	ya`^_#aAdamu	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	20	120	5	ya`^_#aAdamu	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	20	121	13	'aAdamu	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	36	60	5	'aAdama	A^dam
+Total occurrences of the selected primary names	Corpus v0.4	19	56	4	<idoriysa	<idoriys
+Total occurrences of the selected primary names	Corpus v0.4	21	85	2	wa<idoriysa	<idoriys
+Total occurrences of the selected primary names	Corpus v0.4	3	33	5	wanuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	4	163	7	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	6	84	7	wanuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	7	59	3	nuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	7	69	18	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	9	70	8	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	10	71	4	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	11	25	3	nuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	11	32	2	ya`nuwHu	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	11	36	3	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	11	42	8	nuwHN	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	11	45	2	nuwHN	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	11	46	2	ya`nuwHu	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	11	48	2	ya`nuwHu	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	11	89	11	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	14	9	8	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	17	3	5	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	17	17	7	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	19	58	14	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	21	76	1	wanuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	22	42	7	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	23	23	3	nuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	25	37	2	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	26	105	3	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	26	106	5	nuwHN	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	26	116	5	ya`nuwHu	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	29	14	3	nuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	33	7	8	n~uwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	37	75	3	nuwHN	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	37	79	3	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	38	12	4	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	40	5	4	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	40	31	4	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	42	13	8	nuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	50	12	4	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	51	46	2	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	53	52	2	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	54	9	4	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	57	26	3	nuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	66	10	7	nuwHK	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	71	1	3	nuwHFA	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	71	21	2	nuwHN	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	71	26	2	nuwHN	nuwH
+Total occurrences of the selected primary names	Corpus v0.4	7	65	4	huwdFA	huwd
+Total occurrences of the selected primary names	Corpus v0.4	11	50	4	huwdFA	huwd
+Total occurrences of the selected primary names	Corpus v0.4	11	53	2	ya`huwdu	huwd
+Total occurrences of the selected primary names	Corpus v0.4	11	58	5	huwdFA	huwd
+Total occurrences of the selected primary names	Corpus v0.4	11	60	17	huwdK	huwd
+Total occurrences of the selected primary names	Corpus v0.4	11	89	14	huwdK	huwd
+Total occurrences of the selected primary names	Corpus v0.4	26	124	5	huwdN	huwd
+Total occurrences of the selected primary names	Corpus v0.4	7	73	4	Sa`liHFA	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	7	75	14	Sa`liHFA	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	7	77	8	ya`Sa`liHu	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	11	61	4	Sa`liHFA	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	11	62	2	ya`Sa`liHu	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	11	66	5	Sa`liHFA	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	11	89	17	Sa`liHK	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	26	142	5	Sa`liHN	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	27	45	6	Sa`liHFA	Sa`liH2
+Total occurrences of the selected primary names	Corpus v0.4	2	124	3	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	125	10	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	125	14	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	126	3	<ibora`hi.mu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	127	3	<ibora`hi.mu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	130	5	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	132	3	<ibora`hi.mu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	133	20	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	135	10	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	136	10	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	140	4	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	258	6	<ibora`hi.ma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	258	15	<ibora`hi.mu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	258	25	<ibora`hi.mu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	2	260	3	<ibora`hi.mu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	3	33	7	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	3	65	6	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	3	67	3	<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	3	68	4	bi<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	3	84	10	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	3	95	6	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	3	97	5	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	4	54	13	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	4	125	12	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	4	125	16	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	4	163	13	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	6	74	3	<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	6	75	3	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	6	83	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	6	161	11	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	9	70	12	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	9	114	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	9	114	20	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	11	69	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	11	74	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	11	75	2	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	11	76	1	ya`^<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	12	6	20	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	12	38	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	14	35	3	<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	15	51	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	16	120	2	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	16	123	7	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	19	41	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	19	46	6	ya`^<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	19	58	17	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	21	51	3	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	21	60	7	<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	21	62	6	ya`^<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	21	69	7	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	22	26	3	li<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	22	43	2	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	22	78	17	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	26	69	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	29	16	1	wa<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	29	31	4	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	33	7	9	wa<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	37	83	4	la<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	37	104	3	ya`^<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	37	109	3	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	38	45	3	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	42	13	15	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	43	26	3	<ibora`hiymu	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	51	24	5	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	53	37	1	wa<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	57	26	4	wa<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	60	4	7	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	60	4	35	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	87	19	2	<ibora`hiyma	<iboraAhiym
+Total occurrences of the selected primary names	Corpus v0.4	6	86	4	waluwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	7	80	1	waluwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	11	70	18	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	11	74	11	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	11	77	4	luwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	11	81	2	ya`luwTu	luwT
+Total occurrences of the selected primary names	Corpus v0.4	11	89	20	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	15	59	3	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	15	61	4	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	21	71	2	waluwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	21	74	1	waluwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	22	43	4	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	26	160	3	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	26	161	5	luwTN	luwT
+Total occurrences of the selected primary names	Corpus v0.4	26	167	5	ya`luwTu	luwT
+Total occurrences of the selected primary names	Corpus v0.4	27	54	1	waluwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	27	56	10	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	29	26	3	luwTN	luwT
+Total occurrences of the selected primary names	Corpus v0.4	29	28	1	waluwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	29	32	4	luwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	29	33	5	luwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	37	133	2	luwTFA	luwT
+Total occurrences of the selected primary names	Corpus v0.4	38	13	3	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	50	13	4	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	54	33	3	luwTK]	luwT
+Total occurrences of the selected primary names	Corpus v0.4	54	34	7	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	66	10	9	luwTK	luwT
+Total occurrences of the selected primary names	Corpus v0.4	2	125	15	wa<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	2	127	7	wa<isoma`Eiylu	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	2	133	21	wa<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	2	136	11	wa<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	2	140	5	wa<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	3	84	11	wa<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	4	163	14	wa<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	6	86	1	wa<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	14	39	8	<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	19	54	4	<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	21	85	1	wa<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	38	48	2	<isoma`Eiyla	<isomaAEiyl
+Total occurrences of the selected primary names	Corpus v0.4	2	133	22	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	2	136	12	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	2	140	6	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	3	84	12	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	4	163	15	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	6	84	3	<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	11	71	5	bi<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	11	71	8	<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	12	6	21	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	12	38	5	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	14	39	9	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	19	49	10	<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	21	72	3	<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	29	27	3	<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	37	112	2	bi<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	37	113	4	<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	38	45	4	wa<isoHa`qa	<isoHaAq
+Total occurrences of the selected primary names	Corpus v0.4	2	132	5	wayaEoquwbu	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	2	133	6	yaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	2	136	13	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	2	140	7	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	3	84	13	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	4	163	16	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	6	84	4	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	11	71	9	yaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	12	6	13	yaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	12	38	6	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	12	68	19	yaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	19	6	5	yaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	19	49	11	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	21	72	4	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	29	27	4	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	38	45	5	wayaEoquwba	yaEoquwb
+Total occurrences of the selected primary names	Corpus v0.4	6	84	16	wayuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	4	3	yuwsufu	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	7	4	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	8	3	layuwsufu	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	9	2	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	10	6	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	11	8	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	17	7	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	21	17	liyuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	29	1	yuwsufu	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	46	1	yuwsufu	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	51	6	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	56	3	liyuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	58	3	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	69	4	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	76	13	liyuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	77	11	yuwsufu	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	80	23	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	84	6	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	85	5	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	87	5	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	89	6	biyuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	90	4	yuwsufu	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	90	7	yuwsufu	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	94	9	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	12	99	4	yuwsufa	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	40	34	3	yuwsufu	yuwsuf
+Total occurrences of the selected primary names	Corpus v0.4	4	163	19	wa>ay~uwba	>ay~uwb
+Total occurrences of the selected primary names	Corpus v0.4	6	84	15	wa>ay~uwba	>ay~uwb
+Total occurrences of the selected primary names	Corpus v0.4	21	83	1	wa>ay~uwba	>ay~uwb
+Total occurrences of the selected primary names	Corpus v0.4	38	41	3	>ay~uwba	>ay~uwb
+Total occurrences of the selected primary names	Corpus v0.4	7	85	4	$uEayobFA	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	7	88	8	ya`$uEayobu	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	7	90	9	$uEayobFA	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	7	92	3	$uEayobFA	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	7	92	10	$uEayobFA	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	11	84	4	$uEayobFA	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	11	87	2	ya`$uEayobu	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	11	91	2	ya`$uEayobu	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	11	94	5	$uEayobFA	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	26	177	4	$uEayobN	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	29	36	4	$uEayobFA	$uEayob
+Total occurrences of the selected primary names	Corpus v0.4	2	51	3	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	53	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	54	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	55	3	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	60	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	61	3	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	67	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	87	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	92	3	m~uwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	108	8	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	136	17	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	246	10	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	248	18	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	3	84	17	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	4	153	12	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	4	153	35	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	4	164	13	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	5	20	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	5	22	2	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	5	24	2	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	6	84	17	wamuwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	6	91	22	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	6	154	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	103	5	m~uwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	104	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	115	2	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	117	3	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	122	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	127	7	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	128	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	131	11	bimuwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	134	6	ya`muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	138	13	ya`muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	142	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	142	13	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	143	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	143	31	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	144	2	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	148	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	150	3	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	154	4	m~uwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	155	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	159	3	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	7	160	8	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	10	75	5	m~uwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	10	77	2	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	10	80	6	m~uwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	10	81	4	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	10	83	3	limuwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	10	84	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	10	87	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	10	88	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	11	17	13	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	11	96	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	11	110	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	14	5	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	14	6	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	14	8	2	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	17	2	2	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	17	101	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	17	101	17	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	18	60	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	18	66	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	19	51	4	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	9	4	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	11	4	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	17	4	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	19	3	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	36	5	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	40	34	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	49	4	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	57	7	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	61	3	m~uwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	65	2	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	67	5	m~uwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	70	8	wamuwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	77	4	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	83	5	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	86	2	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	88	11	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	20	91	9	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	21	48	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	22	44	4	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	23	45	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	23	49	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	25	35	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	26	10	4	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	26	43	3	m~uwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	26	45	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	26	48	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	26	52	3	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	26	61	6	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	26	63	3	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	26	65	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	27	7	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	27	9	1	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	27	10	12	ya`muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	3	5	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	7	4	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	10	4	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	15	27	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	18	13	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	19	11	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	20	8	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	29	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	30	14	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	31	13	ya`muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	36	3	m~uwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	37	2	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	38	23	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	43	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	44	8	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	48	12	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	48	17	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	28	76	6	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	29	39	6	m~uwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	32	23	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	33	7	10	wamuwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	33	69	8	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	37	114	4	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	37	120	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	40	23	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	40	26	5	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	40	27	2	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	40	37	6	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	40	53	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	41	45	3	muwsaY	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	42	13	16	wamuwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	43	46	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	46	12	4	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	46	30	9	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	51	38	2	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	53	36	7	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	61	5	3	muwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	79	15	4	muwsaY`^	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	87	19	3	wamuwsaY`	muwsaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	248	20	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	4	163	21	waha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	6	84	18	waha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	7	122	3	waha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	7	142	15	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	10	75	6	waha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	19	28	2	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	19	53	6	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	20	30	1	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	20	70	7	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	20	90	4	ha`ruwnu	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	20	92	2	ya`ha`ruwnu	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	21	48	4	waha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	23	45	5	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	25	35	8	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	26	13	8	ha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	26	48	3	waha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	28	34	2	ha`ruwnu	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	37	114	5	waha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	37	120	4	waha`ruwna	ha`ruwn
+Total occurrences of the selected primary names	Corpus v0.4	21	85	3	wa*aA	*aA
+Total occurrences of the selected primary names	Corpus v0.4	38	48	4	wa*aA	*aA
+Total occurrences of the selected primary names	Corpus v0.4	2	251	5	daAwu,du	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	4	163	24	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	5	78	9	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	6	84	13	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	17	55	14	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	21	78	1	wadaAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	21	79	9	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	27	15	3	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	27	16	3	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	34	10	3	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	34	13	14	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	38	17	7	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	38	22	4	daAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	38	24	25	daAwu,du	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	38	26	1	ya`daAwu,du	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	38	30	2	lidaAwu,da	daAwud
+Total occurrences of the selected primary names	Corpus v0.4	2	102	7	sulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	2	102	10	sulayoma`nu	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	4	163	22	wasulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	6	84	14	wasulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	21	78	2	wasulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	21	79	2	sulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	21	81	1	walisulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	27	15	4	wasulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	27	16	2	sulayoma`nu	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	27	17	2	lisulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	27	18	15	sulayoma`nu	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	27	30	3	sulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	27	36	3	sulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	27	44	25	sulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	34	12	1	walisulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	38	30	3	sulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	38	34	3	sulayoma`na	sulayoma`n
+Total occurrences of the selected primary names	Corpus v0.4	6	85	4	wa<iloyaAsa	<iloyaAs
+Total occurrences of the selected primary names	Corpus v0.4	37	123	2	<iloyaAsa	<iloyaAs
+Total occurrences of the selected primary names	Corpus v0.4	37	130	3	<ilo yaAsiyna	<iloyaAs
+Total occurrences of the selected primary names	Corpus v0.4	6	86	2	wa{loyasaEa	{loyasaEa
+Total occurrences of the selected primary names	Corpus v0.4	38	48	3	wa{loyasaEa	{loyasaEa
+Total occurrences of the selected primary names	Corpus v0.4	4	163	20	wayuwnusa	yuwnus
+Total occurrences of the selected primary names	Corpus v0.4	6	86	3	wayuwnusa	yuwnus
+Total occurrences of the selected primary names	Corpus v0.4	10	98	9	yuwnusa	yuwnus
+Total occurrences of the selected primary names	Corpus v0.4	37	139	2	yuwnusa	yuwnus
+Total occurrences of the selected primary names	Corpus v0.4	3	37	9	zakariy~aA	zakariy~aA
+Total occurrences of the selected primary names	Corpus v0.4	3	37	13	zakariy~aA	zakariy~aA
+Total occurrences of the selected primary names	Corpus v0.4	3	38	3	zakariy~aA	zakariy~aA
+Total occurrences of the selected primary names	Corpus v0.4	6	85	1	wazakariy~aA	zakariy~aA
+Total occurrences of the selected primary names	Corpus v0.4	19	2	5	zakariy~aA^	zakariy~aA
+Total occurrences of the selected primary names	Corpus v0.4	19	7	1	ya`zakariy~aA^	zakariy~aA
+Total occurrences of the selected primary names	Corpus v0.4	21	89	1	wazakariy~aA^	zakariy~aA
+Total occurrences of the selected primary names	Corpus v0.4	3	39	11	biyaHoyaY`	yaHoyaY`
+Total occurrences of the selected primary names	Corpus v0.4	6	85	2	wayaHoyaY`	yaHoyaY`
+Total occurrences of the selected primary names	Corpus v0.4	19	7	6	yaHoyaY`	yaHoyaY`
+Total occurrences of the selected primary names	Corpus v0.4	19	12	1	ya`yaHoyaY`	yaHoyaY`
+Total occurrences of the selected primary names	Corpus v0.4	21	90	5	yaHoyaY`	yaHoyaY`
+Total occurrences of the selected primary names	Corpus v0.4	2	87	10	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	2	136	18	waEiysaY`	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	2	253	15	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	3	45	12	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	3	52	3	EiysaY`	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	3	55	4	ya`EiysaY`^	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	3	59	3	EiysaY`	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	3	84	18	waEiysaY`	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	4	157	5	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	4	163	18	waEiysaY`	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	4	171	15	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	5	46	4	biEiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	5	78	10	waEiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	5	110	4	ya`EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	5	112	4	ya`EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	5	114	2	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	5	116	4	ya`EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	6	85	3	waEiysaY`	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	19	34	2	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	33	7	11	waEiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	42	13	17	waEiysaY`^	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	43	63	3	EiysaY`	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	57	27	7	biEiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	61	6	3	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	61	14	9	EiysaY	EiysaY
+Total occurrences of the selected primary names	Corpus v0.4	3	144	2	muHam~adN	muHam~ad
+Total occurrences of the selected primary names	Corpus v0.4	33	40	3	muHam~adN	muHam~ad
+Total occurrences of the selected primary names	Corpus v0.4	47	2	9	muHam~adK	muHam~ad
+Total occurrences of the selected primary names	Corpus v0.4	48	29	1	m~uHam~adN	muHam~ad
+Rasūl lemma, singular and plural	Corpus v0.4	2	87	8	bi{lr~usuli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	87	19	rasuwlN[	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	98	6	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	101	3	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	108	5	rasuwlakumo	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	129	4	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	143	10	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	143	23	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	151	4	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	214	19	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	253	2	{lr~usulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	279	8	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	285	2	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	285	14	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	2	285	20	r~usulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	32	4	wa{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	49	1	warasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	53	6	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	81	13	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	86	10	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	101	9	rasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	132	3	wa{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	144	4	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	144	9	{lr~usulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	153	7	wa{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	164	9	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	172	4	wa{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	179	25	r~usulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	179	30	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	183	9	lirasuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	183	18	rusulN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	184	5	rusulN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	3	194	6	rusulika	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	13	7	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	14	4	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	42	6	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	59	7	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	59	18	wa{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	61	10	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	64	4	r~asuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	64	19	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	69	4	wa{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	79	15	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	80	3	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	83	13	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	100	19	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	115	3	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	136	6	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	136	11	rasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	136	22	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	150	5	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	150	11	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	152	4	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	157	8	rasuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	164	1	warusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	164	7	warusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	165	1	r~usulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	165	11	{lr~usuli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	170	5	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	171	18	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	4	171	28	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	12	22	birusuliY	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	15	5	rasuwlunaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	19	5	rasuwlunaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	19	11	{lr~usuli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	32	30	rusulunaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	33	6	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	41	2	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	55	4	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	56	4	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	67	2	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	70	8	rusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	70	11	rasuwlN[	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	75	6	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	75	11	{lr~usulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	83	6	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	92	4	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	92	11	rasuwlinaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	99	3	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	104	10	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	109	4	{lr~usula	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	5	111	8	wabirasuwliY	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	6	10	3	birusulK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	6	34	3	rusulN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	6	61	14	rusulunaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	6	124	12	rusulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	6	130	6	rusulN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	35	5	rusulN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	37	19	rusulunaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	43	26	rusulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	53	15	rusulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	61	7	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	67	7	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	101	9	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	104	5	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	157	3	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	158	5	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	7	158	22	warasuwlihi	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	1	7	wa{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	1	15	warasuwlahu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	13	5	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	13	9	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	20	6	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	24	6	walilr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	27	7	wa{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	41	9	walilr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	8	46	3	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	1	4	warasuwlihi.^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	3	4	warasuwlihi.^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	3	15	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	7	8	rasuwlihi.^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	13	8	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	16	17	rasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	24	20	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	26	6	rasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	29	14	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	33	4	rasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	54	11	wabirasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	59	7	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	59	15	warasuwluhu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	61	22	rasuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	62	6	warasuwluhu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	63	7	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	65	11	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	70	17	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	71	17	warasuwlahu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	74	22	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	80	20	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	81	5	rasuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	84	15	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	86	9	rasuwlihi	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	88	2	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	90	11	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	91	18	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	94	20	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	97	13	rasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	99	15	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	105	6	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	107	13	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	120	12	r~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	9	128	3	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	10	13	9	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	10	21	19	rusulanaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	10	47	3	r~asuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	10	47	6	rasuwluhumo	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	10	74	5	rusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	10	103	3	rusulanaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	11	59	7	rusulahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	11	69	3	rusulunaA^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	11	77	3	rusulunaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	11	81	4	rusulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	11	120	6	{lr~usuli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	12	50	7	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	12	110	4	{lr~usulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	13	32	3	birusulK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	13	38	3	rusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	13	38	12	lirasuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	14	4	4	r~asuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	14	9	19	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	14	10	2	rusuluhumo	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	14	11	3	rusuluhumo	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	14	13	4	lirusulihimo	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	14	44	17	{lr~usula	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	14	47	6	rusulahu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	15	11	4	r~asuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	16	35	29	{lr~usuli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	16	36	6	r~asuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	16	113	3	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	17	15	21	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	17	77	7	r~usulinaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	17	93	26	r~asuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	17	94	15	r~asuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	17	95	14	r~asuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	18	106	8	warusuliY	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	19	19	4	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	19	51	9	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	19	54	10	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	20	47	4	rasuwlaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	20	96	11	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	20	134	12	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	21	25	6	r~asuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	21	41	3	birusulK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	22	52	6	r~asuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	22	75	5	rusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	22	78	26	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	23	32	3	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	23	44	3	rusulanaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	23	44	9	r~asuwluhaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	23	51	2	{lr~usulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	23	69	4	rasuwlahumo	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	47	4	wabi{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	48	5	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	50	12	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	51	9	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	52	4	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	54	5	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	54	20	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	56	6	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	62	6	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	62	24	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	24	63	4	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	25	7	4	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	25	27	10	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	25	30	2	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	25	37	5	{lr~usula	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	25	41	11	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	26	16	5	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	26	27	3	rasuwlakumu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	26	107	3	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	26	125	3	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	26	143	3	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	26	162	3	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	26	178	3	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	28	47	13	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	28	59	10	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	29	18	10	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	29	31	3	rusulunaA^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	29	33	4	rusulunaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	30	9	23	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	30	47	5	rusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	12	11	warasuwluhu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	21	5	rasuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	22	10	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	22	13	warasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	29	5	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	31	5	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	33	15	warasuwlahu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	36	9	warasuwluhu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	36	20	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	40	9	r~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	53	55	rasuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	57	5	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	66	11	"{lr~asuwlaA"""	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	33	71	10	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	34	45	11	rusuliY	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	35	1	8	rusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	35	4	5	rusulN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	35	25	9	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	36	30	7	r~asuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	38	14	5	{lr~usula	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	39	71	17	rusulN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	5	11	birasuwlihimo	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	22	5	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	34	23	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	50	5	rusulukum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	51	3	rusulanaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	70	7	rusulanaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	78	3	rusulFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	78	17	lirasuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	40	83	3	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	41	14	3	{lr~usulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	41	43	8	lilr~usuli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	42	51	15	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	43	29	8	warasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	43	45	7	r~usulinaA^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	43	46	10	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	43	80	9	warusulunaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	44	13	6	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	44	17	7	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	44	18	8	rasuwlN	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	46	9	6	{lr~usuli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	46	35	7	{lr~usuli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	47	32	9	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	47	33	7	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	48	9	3	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	48	12	6	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	48	13	5	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	48	17	16	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	48	26	14	rasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	48	27	4	rasuwlahu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	48	28	4	rasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	48	29	2	r~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	49	1	9	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	49	3	6	rasuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	49	7	4	rasuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	49	14	18	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	49	15	6	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	50	14	7	{lr~usula	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	51	52	8	r~asuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	57	7	3	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	57	8	6	wa{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	57	19	4	warusulihi.^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	57	21	15	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	57	25	3	rusulanaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	57	25	23	warusulahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	57	27	5	birusulinaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	57	28	7	birasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	4	20	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	5	5	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	8	17	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	9	11	{lr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	12	6	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	13	20	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	20	5	warasuwlahu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	21	5	warusuliY^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	58	22	12	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	59	4	5	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	59	6	5	rasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	59	6	17	rusulahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	59	7	5	rasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	59	7	10	walilr~asuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	59	7	26	{lr~asuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	59	8	15	warasuwlahu,^	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	60	1	19	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	61	5	11	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	61	6	9	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	61	6	19	birasuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	61	9	4	rasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	61	11	3	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	62	2	6	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	63	1	7	larasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	63	1	12	larasuwluhu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	63	5	7	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	63	7	9	rasuwli	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	63	8	12	walirasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	64	6	5	rusuluhum	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	64	8	3	warasuwlihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	64	12	4	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	64	12	9	rasuwlinaA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	65	8	8	warusulihi.	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	65	11	1	r~asuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	69	10	2	rasuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	69	40	3	rasuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	72	23	9	warasuwlahu,	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	72	27	5	r~asuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	73	15	4	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	73	15	11	rasuwlFA	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	73	16	3	{lr~asuwla	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	77	11	2	{lr~usulu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	81	19	3	rasuwlK	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	91	13	3	rasuwlu	rasuwl
+Rasūl lemma, singular and plural	Corpus v0.4	98	2	1	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	87	8	bi{lr~usuli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	87	19	rasuwlN[	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	98	6	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	101	3	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	108	5	rasuwlakumo	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	129	4	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	143	10	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	143	23	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	151	4	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	214	19	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	252	9	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	2	253	2	{lr~usulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	279	8	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	285	2	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	285	14	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	2	285	20	r~usulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	32	4	wa{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	49	1	warasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	53	6	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	81	13	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	86	10	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	101	9	rasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	132	3	wa{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	144	4	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	144	9	{lr~usulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	153	7	wa{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	164	9	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	172	4	wa{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	179	25	r~usulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	179	30	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	183	9	lirasuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	183	18	rusulN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	184	5	rusulN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	3	194	6	rusulika	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	13	7	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	14	4	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	42	6	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	59	7	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	59	18	wa{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	61	10	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	64	4	r~asuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	64	19	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	69	4	wa{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	79	15	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	80	3	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	83	13	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	100	19	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	115	3	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	136	6	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	136	11	rasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	136	22	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	150	5	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	150	11	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	152	4	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	157	8	rasuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	164	1	warusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	164	7	warusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	165	1	r~usulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	165	11	{lr~usuli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	170	5	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	171	18	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	4	171	28	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	12	22	birusuliY	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	15	5	rasuwlunaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	19	5	rasuwlunaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	19	11	{lr~usuli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	32	30	rusulunaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	33	6	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	41	2	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	55	4	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	56	4	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	67	2	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	67	14	risaAlatahu,	risaAlap
+All nouns from the R-S-L root	Corpus v0.4	5	70	8	rusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	70	11	rasuwlN[	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	75	6	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	75	11	{lr~usulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	83	6	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	92	4	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	92	11	rasuwlinaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	99	3	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	104	10	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	109	4	{lr~usula	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	5	111	8	wabirasuwliY	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	6	10	3	birusulK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	6	34	3	rusulN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	6	34	22	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	6	48	3	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	6	61	14	rusulunaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	6	124	12	rusulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	6	124	18	risaAlatahu,	risaAlap
+All nouns from the R-S-L root	Corpus v0.4	6	130	6	rusulN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	6	6	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	7	35	5	rusulN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	37	19	rusulunaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	43	26	rusulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	53	15	rusulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	61	7	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	62	2	risa`la`ti	risa`la`t
+All nouns from the R-S-L root	Corpus v0.4	7	67	7	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	68	2	risa`la`ti	risa`la`t
+All nouns from the R-S-L root	Corpus v0.4	7	75	15	m~urosalN	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	7	77	15	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	7	79	7	risaAlapa	risaAlap
+All nouns from the R-S-L root	Corpus v0.4	7	93	7	risa`la`ti	risa`la`t
+All nouns from the R-S-L root	Corpus v0.4	7	101	9	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	104	5	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	144	7	birisa`la`tiY	risaAlap
+All nouns from the R-S-L root	Corpus v0.4	7	157	3	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	158	5	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	7	158	22	warasuwlihi	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	1	7	wa{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	1	15	warasuwlahu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	13	5	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	13	9	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	20	6	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	24	6	walilr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	27	7	wa{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	41	9	walilr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	8	46	3	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	1	4	warasuwlihi.^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	3	4	warasuwlihi.^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	3	15	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	7	8	rasuwlihi.^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	13	8	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	16	17	rasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	24	20	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	26	6	rasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	29	14	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	33	4	rasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	54	11	wabirasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	59	7	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	59	15	warasuwluhu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	61	22	rasuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	62	6	warasuwluhu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	63	7	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	65	11	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	70	17	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	71	17	warasuwlahu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	74	22	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	80	20	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	81	5	rasuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	84	15	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	86	9	rasuwlihi	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	88	2	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	90	11	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	91	18	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	94	20	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	97	13	rasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	99	15	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	105	6	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	107	13	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	120	12	r~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	9	128	3	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	10	13	9	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	10	21	19	rusulanaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	10	47	3	r~asuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	10	47	6	rasuwluhumo	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	10	74	5	rusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	10	103	3	rusulanaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	11	59	7	rusulahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	11	69	3	rusulunaA^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	11	77	3	rusulunaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	11	81	4	rusulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	11	120	6	{lr~usuli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	12	50	7	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	12	110	4	{lr~usulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	13	32	3	birusulK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	13	38	3	rusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	13	38	12	lirasuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	13	43	5	murosalFA	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	14	4	4	r~asuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	14	9	19	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	14	10	2	rusuluhumo	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	14	11	3	rusuluhumo	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	14	13	4	lirusulihimo	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	14	44	17	{lr~usula	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	14	47	6	rusulahu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	15	11	4	r~asuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	15	57	5	{lomurosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	15	61	5	{lomurosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	15	80	5	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	16	35	29	{lr~usuli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	16	36	6	r~asuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	16	113	3	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	17	15	21	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	17	77	7	r~usulinaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	17	93	26	r~asuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	17	94	15	r~asuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	17	95	14	r~asuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	18	56	3	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	18	106	8	warusuliY	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	19	19	4	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	19	51	9	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	19	54	10	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	20	47	4	rasuwlaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	20	96	11	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	20	134	12	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	21	25	6	r~asuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	21	41	3	birusulK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	22	52	6	r~asuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	22	75	5	rusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	22	78	26	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	23	32	3	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	23	44	3	rusulanaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	23	44	9	r~asuwluhaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	23	51	2	{lr~usulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	23	69	4	rasuwlahumo	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	47	4	wabi{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	48	5	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	50	12	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	51	9	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	52	4	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	54	5	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	54	20	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	56	6	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	62	6	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	62	24	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	24	63	4	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	25	7	4	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	25	20	5	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	25	27	10	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	25	30	2	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	25	37	5	{lr~usula	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	25	41	11	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	26	16	5	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	26	21	11	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	26	27	3	rasuwlakumu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	26	105	4	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	26	107	3	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	26	123	3	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	26	125	3	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	26	141	3	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	26	143	3	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	26	160	4	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	26	162	3	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	26	176	4	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	26	178	3	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	27	10	19	{lomurosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	27	35	2	murosilapN	murosilap
+All nouns from the R-S-L root	Corpus v0.4	27	35	8	{lomurosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	28	7	22	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	28	45	18	murosiliyna	murosil
+All nouns from the R-S-L root	Corpus v0.4	28	47	13	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	28	59	10	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	28	65	6	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	29	18	10	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	29	31	3	rusulunaA^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	29	33	4	rusulunaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	30	9	23	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	30	47	5	rusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	12	11	warasuwluhu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	21	5	rasuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	22	10	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	22	13	warasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	29	5	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	31	5	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	33	15	warasuwlahu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	36	9	warasuwluhu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	36	20	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	39	3	risa`la`ti	risa`la`t
+All nouns from the R-S-L root	Corpus v0.4	33	40	9	r~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	53	55	rasuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	57	5	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	66	11	"{lr~asuwlaA"""	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	33	71	10	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	34	45	11	rusuliY	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	35	1	8	rusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	35	2	13	murosila	murosil
+All nouns from the R-S-L root	Corpus v0.4	35	4	5	rusulN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	35	25	9	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	36	3	3	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	36	13	8	{lomurosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	36	14	11	m~urosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	36	16	6	lamurosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	36	20	10	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	36	30	7	r~asuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	36	52	12	{lomurosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	37	37	5	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	37	123	4	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	37	133	4	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	37	139	4	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	37	181	3	{lomurosaliyna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	38	14	5	{lr~usula	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	39	71	17	rusulN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	5	11	birasuwlihimo	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	22	5	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	34	23	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	50	5	rusulukum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	51	3	rusulanaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	70	7	rusulanaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	78	3	rusulFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	78	17	lirasuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	40	83	3	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	41	14	3	{lr~usulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	41	43	8	lilr~usuli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	42	51	15	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	43	29	8	warasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	43	45	7	r~usulinaA^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	43	46	10	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	43	80	9	warusulunaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	44	5	6	murosiliyna	murosil
+All nouns from the R-S-L root	Corpus v0.4	44	13	6	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	44	17	7	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	44	18	8	rasuwlN	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	46	9	6	{lr~usuli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	46	35	7	{lr~usuli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	47	32	9	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	47	33	7	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	48	9	3	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	48	12	6	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	48	13	5	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	48	17	16	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	48	26	14	rasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	48	27	4	rasuwlahu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	48	28	4	rasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	48	29	2	r~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	49	1	9	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	49	3	6	rasuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	49	7	4	rasuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	49	14	18	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	49	15	6	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	50	14	7	{lr~usula	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	51	31	5	{lomurosaluwna	m~urosal
+All nouns from the R-S-L root	Corpus v0.4	51	52	8	r~asuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	54	27	2	murosiluwA@	murosil
+All nouns from the R-S-L root	Corpus v0.4	57	7	3	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	57	8	6	wa{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	57	19	4	warusulihi.^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	57	21	15	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	57	25	3	rusulanaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	57	25	23	warusulahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	57	27	5	birusulinaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	57	28	7	birasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	4	20	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	5	5	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	8	17	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	9	11	{lr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	12	6	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	13	20	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	20	5	warasuwlahu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	21	5	warusuliY^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	58	22	12	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	59	4	5	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	59	6	5	rasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	59	6	17	rusulahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	59	7	5	rasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	59	7	10	walilr~asuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	59	7	26	{lr~asuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	59	8	15	warasuwlahu,^	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	60	1	19	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	61	5	11	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	61	6	9	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	61	6	19	birasuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	61	9	4	rasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	61	11	3	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	62	2	6	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	63	1	7	larasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	63	1	12	larasuwluhu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	63	5	7	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	63	7	9	rasuwli	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	63	8	12	walirasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	64	6	5	rusuluhum	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	64	8	3	warasuwlihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	64	12	4	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	64	12	9	rasuwlinaA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	65	8	8	warusulihi.	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	65	11	1	r~asuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	69	10	2	rasuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	69	40	3	rasuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	72	23	5	warisa`la`tihi.	risa`la`t
+All nouns from the R-S-L root	Corpus v0.4	72	23	9	warasuwlahu,	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	72	27	5	r~asuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	72	28	5	risa`la`ti	risa`la`t
+All nouns from the R-S-L root	Corpus v0.4	73	15	4	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	73	15	11	rasuwlFA	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	73	16	3	{lr~asuwla	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	77	1	1	wa{lomurosala`ti	murosala`t
+All nouns from the R-S-L root	Corpus v0.4	77	11	2	{lr~usulu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	81	19	3	rasuwlK	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	91	13	3	rasuwlu	rasuwl
+All nouns from the R-S-L root	Corpus v0.4	98	2	1	rasuwlN	rasuwl
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	31	2	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	33	2	ya`^_#aAdamu	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	34	5	li'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	35	2	ya`^_#aAdamu	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	37	2	'aAdamu	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	33	4	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	59	7	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	27	5	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	11	9	li'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	19	1	waya`^_#aAdamu	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	26	2	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	27	2	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	31	2	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	35	2	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	172	6	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	17	61	5	li'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	17	70	4	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	18	50	5	li'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	58	10	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	115	4	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	116	5	li'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	117	2	ya`^_#aAdamu	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	120	5	ya`^_#aAdamu	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	121	13	'aAdamu	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	36	60	5	'aAdama	A^dam
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	56	4	<idoriysa	<idoriys
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	85	2	wa<idoriysa	<idoriys
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	33	5	wanuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	7	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	7	wanuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	59	3	nuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	69	18	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	9	70	8	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	71	4	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	25	3	nuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	32	2	ya`nuwHu	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	36	3	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	42	8	nuwHN	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	45	2	nuwHN	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	46	2	ya`nuwHu	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	48	2	ya`nuwHu	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	89	11	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	14	9	8	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	17	3	5	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	17	17	7	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	58	14	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	76	1	wanuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	22	42	7	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	23	23	3	nuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	25	37	2	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	105	3	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	106	5	nuwHN	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	116	5	ya`nuwHu	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	14	3	nuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	33	7	8	n~uwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	75	3	nuwHN	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	79	3	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	12	4	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	40	5	4	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	40	31	4	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	42	13	8	nuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	50	12	4	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	51	46	2	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	53	52	2	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	54	9	4	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	57	26	3	nuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	66	10	7	nuwHK	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	71	1	3	nuwHFA	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	71	21	2	nuwHN	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	71	26	2	nuwHN	nuwH
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	65	4	huwdFA	huwd
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	50	4	huwdFA	huwd
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	53	2	ya`huwdu	huwd
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	58	5	huwdFA	huwd
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	60	17	huwdK	huwd
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	89	14	huwdK	huwd
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	124	5	huwdN	huwd
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	73	4	Sa`liHFA	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	75	14	Sa`liHFA	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	77	8	ya`Sa`liHu	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	61	4	Sa`liHFA	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	62	2	ya`Sa`liHu	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	66	5	Sa`liHFA	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	89	17	Sa`liHK	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	142	5	Sa`liHN	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	45	6	Sa`liHFA	Sa`liH2
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	124	3	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	125	10	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	125	14	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	126	3	<ibora`hi.mu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	127	3	<ibora`hi.mu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	130	5	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	132	3	<ibora`hi.mu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	133	20	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	135	10	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	136	10	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	140	4	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	258	6	<ibora`hi.ma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	258	15	<ibora`hi.mu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	258	25	<ibora`hi.mu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	260	3	<ibora`hi.mu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	33	7	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	65	6	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	67	3	<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	68	4	bi<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	84	10	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	95	6	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	97	5	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	54	13	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	125	12	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	125	16	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	13	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	74	3	<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	75	3	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	83	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	161	11	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	9	70	12	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	9	114	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	9	114	20	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	69	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	74	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	75	2	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	76	1	ya`^<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	6	20	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	38	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	14	35	3	<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	15	51	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	16	120	2	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	16	123	7	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	41	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	46	6	ya`^<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	58	17	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	51	3	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	60	7	<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	62	6	ya`^<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	69	7	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	22	26	3	li<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	22	43	2	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	22	78	17	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	69	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	16	1	wa<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	31	4	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	33	7	9	wa<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	83	4	la<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	104	3	ya`^<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	109	3	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	45	3	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	42	13	15	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	43	26	3	<ibora`hiymu	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	51	24	5	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	53	37	1	wa<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	57	26	4	wa<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	60	4	7	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	60	4	35	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	87	19	2	<ibora`hiyma	<iboraAhiym
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	86	4	waluwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	80	1	waluwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	70	18	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	74	11	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	77	4	luwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	81	2	ya`luwTu	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	89	20	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	15	59	3	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	15	61	4	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	71	2	waluwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	74	1	waluwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	22	43	4	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	160	3	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	161	5	luwTN	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	167	5	ya`luwTu	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	54	1	waluwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	56	10	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	26	3	luwTN	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	28	1	waluwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	32	4	luwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	33	5	luwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	133	2	luwTFA	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	13	3	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	50	13	4	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	54	33	3	luwTK]	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	54	34	7	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	66	10	9	luwTK	luwT
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	125	15	wa<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	127	7	wa<isoma`Eiylu	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	133	21	wa<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	136	11	wa<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	140	5	wa<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	84	11	wa<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	14	wa<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	86	1	wa<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	14	39	8	<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	54	4	<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	85	1	wa<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	48	2	<isoma`Eiyla	<isomaAEiyl
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	133	22	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	136	12	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	140	6	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	84	12	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	15	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	3	<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	71	5	bi<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	71	8	<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	6	21	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	38	5	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	14	39	9	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	49	10	<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	72	3	<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	27	3	<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	112	2	bi<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	113	4	<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	45	4	wa<isoHa`qa	<isoHaAq
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	132	5	wayaEoquwbu	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	133	6	yaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	136	13	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	140	7	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	84	13	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	16	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	4	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	71	9	yaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	6	13	yaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	38	6	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	68	19	yaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	6	5	yaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	49	11	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	72	4	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	27	4	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	45	5	wayaEoquwba	yaEoquwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	16	wayuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	4	3	yuwsufu	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	7	4	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	8	3	layuwsufu	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	9	2	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	10	6	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	11	8	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	17	7	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	21	17	liyuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	29	1	yuwsufu	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	46	1	yuwsufu	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	51	6	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	56	3	liyuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	58	3	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	69	4	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	76	13	liyuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	77	11	yuwsufu	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	80	23	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	84	6	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	85	5	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	87	5	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	89	6	biyuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	90	4	yuwsufu	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	90	7	yuwsufu	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	94	9	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	12	99	4	yuwsufa	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	40	34	3	yuwsufu	yuwsuf
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	19	wa>ay~uwba	>ay~uwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	15	wa>ay~uwba	>ay~uwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	83	1	wa>ay~uwba	>ay~uwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	41	3	>ay~uwba	>ay~uwb
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	85	4	$uEayobFA	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	88	8	ya`$uEayobu	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	90	9	$uEayobFA	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	92	3	$uEayobFA	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	92	10	$uEayobFA	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	84	4	$uEayobFA	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	87	2	ya`$uEayobu	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	91	2	ya`$uEayobu	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	94	5	$uEayobFA	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	177	4	$uEayobN	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	36	4	$uEayobFA	$uEayob
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	51	3	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	53	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	54	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	55	3	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	60	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	61	3	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	67	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	87	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	92	3	m~uwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	108	8	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	136	17	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	246	10	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	248	18	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	84	17	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	153	12	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	153	35	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	164	13	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	20	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	22	2	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	24	2	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	17	wamuwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	91	22	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	154	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	103	5	m~uwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	104	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	115	2	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	117	3	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	122	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	127	7	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	128	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	131	11	bimuwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	134	6	ya`muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	138	13	ya`muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	142	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	142	13	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	143	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	143	31	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	144	2	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	148	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	150	3	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	154	4	m~uwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	155	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	159	3	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	160	8	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	75	5	m~uwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	77	2	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	80	6	m~uwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	81	4	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	83	3	limuwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	84	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	87	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	88	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	17	13	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	96	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	11	110	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	14	5	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	14	6	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	14	8	2	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	17	2	2	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	17	101	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	17	101	17	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	18	60	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	18	66	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	51	4	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	9	4	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	11	4	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	17	4	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	19	3	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	36	5	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	40	34	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	49	4	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	57	7	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	61	3	m~uwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	65	2	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	67	5	m~uwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	70	8	wamuwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	77	4	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	83	5	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	86	2	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	88	11	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	91	9	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	48	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	22	44	4	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	23	45	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	23	49	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	25	35	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	10	4	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	43	3	m~uwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	45	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	48	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	52	3	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	61	6	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	63	3	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	65	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	7	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	9	1	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	10	12	ya`muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	3	5	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	7	4	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	10	4	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	15	27	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	18	13	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	19	11	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	20	8	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	29	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	30	14	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	31	13	ya`muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	36	3	m~uwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	37	2	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	38	23	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	43	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	44	8	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	48	12	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	48	17	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	76	6	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	29	39	6	m~uwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	32	23	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	33	7	10	wamuwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	33	69	8	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	114	4	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	120	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	40	23	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	40	26	5	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	40	27	2	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	40	37	6	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	40	53	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	41	45	3	muwsaY	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	42	13	16	wamuwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	43	46	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	46	12	4	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	46	30	9	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	51	38	2	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	53	36	7	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	61	5	3	muwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	79	15	4	muwsaY`^	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	87	19	3	wamuwsaY`	muwsaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	248	20	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	21	waha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	18	waha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	122	3	waha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	7	142	15	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	75	6	waha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	28	2	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	53	6	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	30	1	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	70	7	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	90	4	ha`ruwnu	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	20	92	2	ya`ha`ruwnu	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	48	4	waha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	23	45	5	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	25	35	8	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	13	8	ha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	26	48	3	waha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	28	34	2	ha`ruwnu	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	114	5	waha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	120	4	waha`ruwna	ha`ruwn
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	85	3	wa*aA	*aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	48	4	wa*aA	*aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	251	5	daAwu,du	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	24	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	78	9	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	13	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	17	55	14	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	78	1	wadaAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	79	9	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	15	3	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	16	3	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	34	10	3	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	34	13	14	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	17	7	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	22	4	daAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	24	25	daAwu,du	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	26	1	ya`daAwu,du	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	30	2	lidaAwu,da	daAwud
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	102	7	sulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	102	10	sulayoma`nu	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	22	wasulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	84	14	wasulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	78	2	wasulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	79	2	sulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	81	1	walisulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	15	4	wasulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	16	2	sulayoma`nu	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	17	2	lisulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	18	15	sulayoma`nu	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	30	3	sulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	36	3	sulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	27	44	25	sulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	34	12	1	walisulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	30	3	sulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	34	3	sulayoma`na	sulayoma`n
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	85	4	wa<iloyaAsa	<iloyaAs
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	123	2	<iloyaAsa	<iloyaAs
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	130	3	<ilo yaAsiyna	<iloyaAs
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	86	2	wa{loyasaEa	{loyasaEa
+Names plus Ahmad and the Messiah title	Corpus v0.4	38	48	3	wa{loyasaEa	{loyasaEa
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	20	wayuwnusa	yuwnus
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	86	3	wayuwnusa	yuwnus
+Names plus Ahmad and the Messiah title	Corpus v0.4	10	98	9	yuwnusa	yuwnus
+Names plus Ahmad and the Messiah title	Corpus v0.4	37	139	2	yuwnusa	yuwnus
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	37	9	zakariy~aA	zakariy~aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	37	13	zakariy~aA	zakariy~aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	38	3	zakariy~aA	zakariy~aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	85	1	wazakariy~aA	zakariy~aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	2	5	zakariy~aA^	zakariy~aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	7	1	ya`zakariy~aA^	zakariy~aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	89	1	wazakariy~aA^	zakariy~aA
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	39	11	biyaHoyaY`	yaHoyaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	85	2	wayaHoyaY`	yaHoyaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	7	6	yaHoyaY`	yaHoyaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	12	1	ya`yaHoyaY`	yaHoyaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	21	90	5	yaHoyaY`	yaHoyaY`
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	87	10	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	136	18	waEiysaY`	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	2	253	15	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	45	12	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	52	3	EiysaY`	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	55	4	ya`EiysaY`^	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	59	3	EiysaY`	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	84	18	waEiysaY`	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	157	5	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	163	18	waEiysaY`	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	171	15	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	46	4	biEiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	78	10	waEiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	110	4	ya`EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	112	4	ya`EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	114	2	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	116	4	ya`EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	6	85	3	waEiysaY`	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	19	34	2	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	33	7	11	waEiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	42	13	17	waEiysaY`^	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	43	63	3	EiysaY`	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	57	27	7	biEiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	61	6	3	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	61	14	9	EiysaY	EiysaY
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	144	2	muHam~adN	muHam~ad
+Names plus Ahmad and the Messiah title	Corpus v0.4	33	40	3	muHam~adN	muHam~ad
+Names plus Ahmad and the Messiah title	Corpus v0.4	47	2	9	muHam~adK	muHam~ad
+Names plus Ahmad and the Messiah title	Corpus v0.4	48	29	1	m~uHam~adN	muHam~ad
+Names plus Ahmad and the Messiah title	Corpus v0.4	3	45	11	{lomasiyHu	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	157	4	{lomasiyHa	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	171	14	{lomasiyHu	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	4	172	3	{lomasiyHu	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	17	8	{lomasiyHu	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	17	21	{lomasiyHa	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	72	8	{lomasiyHu	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	72	12	{lomasiyHu	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	5	75	2	{lomasiyHu	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	9	30	8	{lomasiyHu	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	9	31	8	wa{lomasiyHa	masiyH
+Names plus Ahmad and the Messiah title	Corpus v0.4	61	6	24	>aHomadu	>aHomad

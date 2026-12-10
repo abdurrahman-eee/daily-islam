@@ -1,0 +1,26 @@
+# Daily Islam
+
+This repository contains Python audits of numerical and grammatical claims about the Quran. Each numbered audit preserves its counting rules, source references, computed results, and supporting evidence.
+
+## Browse the results
+
+| Start here | What it contains |
+|---|---|
+| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 68 numbered audits, with a summary and links to each folder |
+| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 1,465 checks with expected values, observed values, outcomes, and report paths |
+| [Grammar and counting guide](quran-mathematical-claims/GRAMMAR.md) | How morphology, spelling, syntax, recitation, and counting conventions affect the results |
+| [বাংলা সারসংক্ষেপ](quran-mathematical-claims/README.bn.md) | A Bengali summary of selected findings |
+| [Original land-and-sea audit](quran-land-sea/README.md) | The original claim, counted occurrences, and source references |
+| [Reciprocal clause audit](quran-mathematical-claims/68-reciprocal-clause-pairs/README.md) | The whole-text search for the double grammatical reversal in Quran 3:27 |
+
+## Reproduce the results
+
+Run from the repository root with Python 3.10 or later. The audit scripts use the standard library and bundled inputs.
+
+```sh
+python3 quran-mathematical-claims/00-tools/run_all.py
+```
+
+To run a single audit, use its `verify.py`. Source versions, credits, and checksums are recorded alongside the data. [Arabic text and Corpus sources](quran-mathematical-claims/01-land-and-sea/sources/README.md) · [Recitation snapshots](quran-mathematical-claims/67-recitations-and-verse-numbering/README.md)
+
+The original Python calculation example is available with its output. [Script](calculate.py) · [Result](results.txt)

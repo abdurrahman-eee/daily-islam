@@ -1,0 +1,711 @@
+rule	source	chapter	verse	word	form	lemma
+Life, noun lemma	Corpus v0.4	2	85	37	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	2	86	4	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	2	96	5	Hayaw`pK	Hayaw`p
+Life, noun lemma	Corpus v0.4	2	179	4	Hayaw`pN	Hayaw`p
+Life, noun lemma	Corpus v0.4	2	204	7	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	2	212	4	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	3	14	19	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	3	117	6	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	3	185	19	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	4	74	7	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	4	94	20	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	4	109	6	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	6	29	5	HayaAtunaA	Hayaw`p
+Life, noun lemma	Corpus v0.4	6	32	2	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	6	70	8	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	6	130	20	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	7	32	17	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	7	51	7	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	7	152	11	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	9	38	17	bi{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	9	38	23	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	9	55	12	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	10	7	7	bi{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	10	23	17	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	10	24	3	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	10	64	4	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	10	88	11	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	10	98	17	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	11	15	4	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	13	26	8	bi{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	13	26	11	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	13	34	4	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	14	3	3	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	14	27	8	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	16	97	11	Hayaw`pF	Hayaw`p
+Life, noun lemma	Corpus v0.4	16	107	4	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	17	75	4	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	18	28	17	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	18	45	4	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	18	46	4	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	18	104	5	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	20	72	18	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	20	97	6	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	20	131	11	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	23	33	12	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	23	37	4	HayaAtunaA	Hayaw`p
+Life, noun lemma	Corpus v0.4	24	33	38	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	25	3	20	Hayaw`pF	Hayaw`p
+Life, noun lemma	Corpus v0.4	28	60	6	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	28	61	10	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	28	79	9	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	29	25	11	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	29	64	3	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	30	7	4	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	31	33	25	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	33	28	8	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	35	5	9	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	39	26	5	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	40	39	4	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	40	51	7	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	41	16	12	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	41	31	4	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	42	36	6	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	43	32	10	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	43	35	7	{loHayaw`pi	Hayaw`p
+Life, noun lemma	Corpus v0.4	45	24	5	HayaAtunaA	Hayaw`p
+Life, noun lemma	Corpus v0.4	45	35	8	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	46	20	10	HayaAtikumu	Hayaw`p
+Life, noun lemma	Corpus v0.4	47	36	2	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	53	29	10	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	57	20	3	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	57	20	35	{loHayaw`pu	Hayaw`p
+Life, noun lemma	Corpus v0.4	67	2	4	wa{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	79	38	2	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	87	16	3	{loHayaw`pa	Hayaw`p
+Life, noun lemma	Corpus v0.4	89	24	4	liHayaAtiY	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	2	85	37	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	2	86	4	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	2	204	7	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	2	212	4	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	3	14	19	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	3	117	6	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	3	185	19	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	4	74	7	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	4	94	20	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	4	109	6	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	6	32	2	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	6	70	8	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	6	130	20	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	7	32	17	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	7	51	7	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	7	152	11	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	9	38	17	bi{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	9	38	23	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	9	55	12	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	10	7	7	bi{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	10	23	17	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	10	24	3	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	10	64	4	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	10	88	11	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	10	98	17	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	11	15	4	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	13	26	8	bi{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	13	26	11	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	13	34	4	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	14	3	3	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	14	27	8	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	16	107	4	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	17	75	4	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	18	28	17	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	18	45	4	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	18	46	4	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	18	104	5	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	20	72	18	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	20	97	6	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	20	131	11	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	23	33	12	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	24	33	38	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	28	60	6	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	28	61	10	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	28	79	9	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	29	25	11	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	29	64	3	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	30	7	4	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	31	33	25	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	33	28	8	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	35	5	9	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	39	26	5	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	40	39	4	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	40	51	7	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	41	16	12	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	41	31	4	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	42	36	6	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	43	32	10	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	43	35	7	{loHayaw`pi	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	45	35	8	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	47	36	2	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	53	29	10	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	57	20	3	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	57	20	35	{loHayaw`pu	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	67	2	4	wa{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	79	38	2	{loHayaw`pa	Hayaw`p
+Life, definite noun lemma	Corpus v0.4	87	16	3	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	2	26	4	yasotaHoYi.^	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	2	28	6	fa>aHoya`kumo	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	2	28	10	yuHoyiykumo	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	2	49	11	wayasotaHoyuwna	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	2	73	5	yuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	2	85	37	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	2	86	4	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	2	96	5	Hayaw`pK	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	2	154	10	>aHoyaA^'N	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	2	164	24	fa>aHoyaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	2	179	4	Hayaw`pN	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	2	204	7	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	2	212	4	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	2	243	17	>aHoya`humo	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	2	255	6	{loHaY~u	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	2	258	18	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	2	258	22	>uHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	2	259	12	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	2	260	7	tuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	3	2	6	{loHaY~u	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	3	14	19	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	3	27	10	{loHaY~a	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	3	27	16	{loHaY~i	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	3	49	27	wa>uHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	3	117	6	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	3	156	31	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	3	169	10	>aHoyaA^'N	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	3	185	19	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	4	74	7	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	4	86	2	Huy~iytum	Hay~a
+Life, all tokens of root Hyy	Corpus v0.4	4	86	3	bitaHiy~apK	taHiy~ap
+Life, all tokens of root Hyy	Corpus v0.4	4	86	4	faHay~uwA@	Hay~a
+Life, all tokens of root Hyy	Corpus v0.4	4	94	20	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	4	109	6	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	5	32	23	>aHoyaAhaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	5	32	25	>aHoyaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	6	29	5	HayaAtunaA	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	6	32	2	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	6	70	8	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	6	95	7	{loHaY~a	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	6	95	13	{loHaY~i	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	6	122	4	fa>aHoyayona`hu	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	6	130	20	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	6	162	5	wamaHoyaAYa	m~aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	7	25	3	taHoyawona	HaY~a
+Life, all tokens of root Hyy	Corpus v0.4	7	32	17	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	7	51	7	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	7	127	17	wanasotaHoYi.	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	7	141	11	wayasotaHoyuwna	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	7	152	11	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	7	158	18	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	8	24	10	yuHoyiykumo	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	8	42	27	wayaHoyaY`	HaY~a
+Life, all tokens of root Hyy	Corpus v0.4	8	42	29	HaY~a	HaY~a
+Life, all tokens of root Hyy	Corpus v0.4	9	38	17	bi{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	9	38	23	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	9	55	12	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	9	116	7	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	10	7	7	bi{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	10	10	5	wataHiy~atuhumo	taHiy~ap
+Life, all tokens of root Hyy	Corpus v0.4	10	23	17	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	10	24	3	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	10	31	13	{loHaY~a	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	10	31	19	{loHaY~i	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	10	56	2	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	10	64	4	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	10	88	11	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	10	98	17	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	11	15	4	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	13	26	8	bi{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	13	26	11	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	13	34	4	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	14	3	3	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	14	6	19	wayasotaHoyuwna	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	14	23	15	taHiy~atuhumo	taHiy~ap
+Life, all tokens of root Hyy	Corpus v0.4	14	27	8	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	15	23	3	nuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	16	21	3	>aHoyaA^'K	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	16	65	6	fa>aHoyaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	16	97	10	falanuHoyiyan~ahu,	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	16	97	11	Hayaw`pF	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	16	107	4	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	17	75	4	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	18	28	17	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	18	45	4	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	18	46	4	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	18	104	5	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	19	15	9	Hay~FA	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	19	31	11	Hay~FA	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	19	33	9	Hay~FA	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	19	66	8	Hay~FA	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	20	20	4	Hay~apN	Hay~ap
+Life, all tokens of root Hyy	Corpus v0.4	20	72	18	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	20	74	13	yaHoyaY`	HaY~a
+Life, all tokens of root Hyy	Corpus v0.4	20	97	6	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	20	111	3	liloHaY~i	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	20	131	11	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	21	30	16	HaY~K	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	22	6	7	yuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	22	66	3	>aHoyaAkumo	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	22	66	7	yuHoyiykumo	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	23	33	12	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	23	37	4	HayaAtunaA	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	23	37	7	wanaHoyaA	HaY~a
+Life, all tokens of root Hyy	Corpus v0.4	23	80	3	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	24	33	38	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	24	61	64	taHiy~apF	taHiy~ap
+Life, all tokens of root Hyy	Corpus v0.4	25	3	20	Hayaw`pF	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	25	49	1	l~inuHo.iYa	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	25	58	3	{loHaY~i	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	25	75	8	taHiy~apF	taHiy~ap
+Life, all tokens of root Hyy	Corpus v0.4	26	81	4	yuHoyiyni	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	28	4	14	wayasotaHoYi.	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	28	25	5	{sotiHoyaA^'K	{sotiHoyaA^'
+Life, all tokens of root Hyy	Corpus v0.4	28	60	6	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	28	61	10	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	28	79	9	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	29	25	11	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	29	63	8	fa>aHoyaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	29	64	3	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	29	64	12	{loHayawaAnu	HayawaAn
+Life, all tokens of root Hyy	Corpus v0.4	30	7	4	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	30	19	2	{loHaY~a	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	30	19	8	{loHaY~i	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	30	19	9	wayuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	30	24	11	fayuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	30	40	9	yuHoyiykumo	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	30	50	7	yuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	30	50	13	lamuHoYi	muHoY
+Life, all tokens of root Hyy	Corpus v0.4	31	33	25	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	33	28	8	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	33	44	1	taHiy~atuhumo	taHiy~ap
+Life, all tokens of root Hyy	Corpus v0.4	33	53	32	fayasotaHoYi.	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	33	53	36	yasotaHoYi.	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	35	5	9	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	35	9	11	fa>aHoyayonaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	35	22	3	{lo>aHoyaA^'u	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	36	12	3	nuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	36	33	5	>aHoyayona`haA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	36	70	4	Hay~FA	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	36	78	8	yuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	36	79	2	yuHoyiyhaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	39	26	5	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	40	11	5	wa>aHoyayotanaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	40	25	12	wa{sotaHoyuwA@	yasotaHoYi.^
+Life, all tokens of root Hyy	Corpus v0.4	40	39	4	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	40	51	7	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	40	65	2	{loHaY~u	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	40	68	3	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	41	16	12	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	41	31	4	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	41	39	15	>aHoyaAhaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	41	39	16	lamuHoYi	muHoY
+Life, all tokens of root Hyy	Corpus v0.4	42	9	10	yuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	42	36	6	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	43	32	10	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	43	35	7	{loHayaw`pi	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	44	8	5	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	45	5	11	fa>aHoyaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	45	21	13	m~aHoyaAhumo	m~aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	45	24	5	HayaAtunaA	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	45	24	8	wanaHoyaA	HaY~a
+Life, all tokens of root Hyy	Corpus v0.4	45	26	3	yuHoyiykumo	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	45	35	8	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	46	20	10	HayaAtikumu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	46	33	15	yuHo.iYa	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	47	36	2	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	50	11	3	wa>aHoyayonaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	50	43	3	nuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	53	29	10	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	53	44	4	wa>aHoyaA	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	57	2	5	yuHoYi.	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	57	17	4	yuHoYi	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	57	20	3	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	57	20	35	{loHayaw`pu	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	58	8	20	Hay~awoka	Hay~a
+Life, all tokens of root Hyy	Corpus v0.4	58	8	23	yuHay~ika	Hay~a
+Life, all tokens of root Hyy	Corpus v0.4	67	2	4	wa{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	75	40	6	yuHo.iYa	>aHoyaA
+Life, all tokens of root Hyy	Corpus v0.4	77	26	1	>aHoyaA^'F	Hay~
+Life, all tokens of root Hyy	Corpus v0.4	79	38	2	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	87	13	6	yaHoyaY`	HaY~a
+Life, all tokens of root Hyy	Corpus v0.4	87	16	3	{loHayaw`pa	Hayaw`p
+Life, all tokens of root Hyy	Corpus v0.4	89	24	4	liHayaAtiY	Hayaw`p
+Death, noun lemma	Corpus v0.4	2	19	16	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	2	56	5	mawotikumo	mawot
+Death, noun lemma	Corpus v0.4	2	94	14	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	2	133	7	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	2	164	28	mawotihaA	mawot
+Death, noun lemma	Corpus v0.4	2	180	6	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	2	243	11	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	2	259	16	mawotihaA	mawot
+Death, noun lemma	Corpus v0.4	3	143	4	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	3	168	13	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	3	185	4	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	4	15	17	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	4	18	10	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	4	78	4	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	4	100	22	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	4	159	9	mawotihi.	mawot
+Death, noun lemma	Corpus v0.4	5	106	9	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	5	106	27	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	6	61	12	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	6	93	29	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	8	6	9	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	11	7	23	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	14	17	6	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	16	65	10	mawotihaA^	mawot
+Death, noun lemma	Corpus v0.4	21	35	4	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	23	99	5	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	25	3	18	mawotFA	mawot
+Death, noun lemma	Corpus v0.4	29	57	4	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	29	63	13	mawotihaA	mawot
+Death, noun lemma	Corpus v0.4	30	19	12	mawotihaA	mawot
+Death, noun lemma	Corpus v0.4	30	24	15	mawotihaA^	mawot
+Death, noun lemma	Corpus v0.4	30	50	10	mawotihaA^	mawot
+Death, noun lemma	Corpus v0.4	32	11	4	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	33	16	8	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	33	19	15	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	34	14	4	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	34	14	8	mawotihi.^	mawot
+Death, noun lemma	Corpus v0.4	35	9	15	mawotihaA	mawot
+Death, noun lemma	Corpus v0.4	39	42	5	mawotihaA	mawot
+Death, noun lemma	Corpus v0.4	39	42	15	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	44	56	4	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	45	5	15	mawotihaA	mawot
+Death, noun lemma	Corpus v0.4	47	20	25	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	50	19	3	{lomawoti	mawot
+Death, noun lemma	Corpus v0.4	56	60	4	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	57	17	7	mawotihaA	mawot
+Death, noun lemma	Corpus v0.4	62	6	14	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	62	8	3	{lomawota	mawot
+Death, noun lemma	Corpus v0.4	63	10	10	{lomawotu	mawot
+Death, noun lemma	Corpus v0.4	67	2	3	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	2	19	16	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	2	94	14	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	2	133	7	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	2	180	6	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	2	243	11	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	3	143	4	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	3	168	13	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	3	185	4	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	4	15	17	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	4	18	10	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	4	78	4	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	4	100	22	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	5	106	9	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	5	106	27	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	6	61	12	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	6	93	29	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	8	6	9	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	11	7	23	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	14	17	6	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	21	35	4	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	23	99	5	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	29	57	4	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	32	11	4	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	33	16	8	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	33	19	15	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	34	14	4	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	39	42	15	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	44	56	4	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	47	20	25	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	50	19	3	{lomawoti	mawot
+Death, definite noun lemma	Corpus v0.4	56	60	4	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	62	6	14	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	62	8	3	{lomawota	mawot
+Death, definite noun lemma	Corpus v0.4	63	10	10	{lomawotu	mawot
+Death, definite noun lemma	Corpus v0.4	67	2	3	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	19	16	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	28	5	>amowa`tFA	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	2	28	8	yumiytukumo	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	2	56	5	mawotikumo	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	73	7	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	2	94	14	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	132	13	tamuwtun~a	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	2	133	7	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	154	8	>amowa`tN[	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	2	161	4	wamaAtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	2	164	28	mawotihaA	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	173	4	{lomayotapa	mayotap
+Death, all tokens of root mwt	Corpus v0.4	2	180	6	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	217	43	fayamuto	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	2	243	11	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	243	15	muwtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	2	258	19	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	2	258	23	wa>umiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	2	259	16	mawotihaA	mawot
+Death, all tokens of root mwt	Corpus v0.4	2	259	17	fa>amaAtahu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	2	260	8	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	3	27	12	{lomay~iti	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	3	27	14	{lomay~ita	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	3	49	28	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	3	91	4	wamaAtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	3	102	9	tamuwtun~a	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	3	119	21	muwtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	3	143	4	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	3	144	11	m~aAta	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	3	145	5	tamuwta	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	3	156	21	maAtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	3	156	32	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	3	157	7	mut~umo	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	3	158	2	m~ut~umo	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	3	168	13	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	3	169	8	>amowa`tF[A	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	3	185	4	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	4	15	17	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	4	18	10	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	4	18	17	yamuwtuwna	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	4	78	4	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	4	100	22	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	4	159	9	mawotihi.	mawot
+Death, all tokens of root mwt	Corpus v0.4	5	3	3	{lomayotapu	mayotap
+Death, all tokens of root mwt	Corpus v0.4	5	106	9	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	5	106	27	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	5	110	45	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	6	36	5	wa{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	6	61	12	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	6	93	29	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	6	95	9	{lomay~iti	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	6	95	11	{lomay~iti	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	6	111	7	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	6	122	3	mayotFA	m~ayot
+Death, all tokens of root mwt	Corpus v0.4	6	139	14	m~ayotapF	mayotap
+Death, all tokens of root mwt	Corpus v0.4	6	145	15	mayotapF	mayotap
+Death, all tokens of root mwt	Corpus v0.4	6	162	6	wamamaAtiY	mamaAt
+Death, all tokens of root mwt	Corpus v0.4	7	25	5	tamuwtuwna	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	7	57	16	m~ay~itK	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	7	57	27	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	7	158	19	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	8	6	9	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	9	84	6	m~aAta	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	9	84	16	wamaAtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	9	116	8	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	9	125	10	wamaAtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	10	31	15	{lomay~iti	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	10	31	17	{lomay~ita	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	10	56	3	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	11	7	23	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	13	31	14	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	14	17	6	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	14	17	12	bimay~itK	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	15	23	4	wanumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	16	21	1	>amowa`tN	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	16	38	9	yamuwtu	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	16	65	10	mawotihaA^	mawot
+Death, all tokens of root mwt	Corpus v0.4	16	115	4	{lomayotapa	mayotap
+Death, all tokens of root mwt	Corpus v0.4	17	75	6	{lomamaAti	mamaAt
+Death, all tokens of root mwt	Corpus v0.4	19	15	6	yamuwtu	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	19	23	8	mit~u	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	19	33	6	>amuwtu	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	19	66	5	mit~u	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	20	74	10	yamuwtu	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	21	34	8	m~it~a	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	21	35	4	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	22	6	8	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	22	58	9	maAtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	22	66	5	yumiytukumo	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	23	15	5	lamay~ituwna	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	23	35	4	mit~umo	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	23	37	6	namuwtu	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	23	80	4	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	23	82	3	mitonaA	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	23	99	5	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	25	3	18	mawotFA	mawot
+Death, all tokens of root mwt	Corpus v0.4	25	49	4	m~ayotFA	m~ayot
+Death, all tokens of root mwt	Corpus v0.4	25	58	6	yamuwtu	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	26	81	2	yumiytuniY	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	27	80	4	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	29	57	4	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	29	63	13	mawotihaA	mawot
+Death, all tokens of root mwt	Corpus v0.4	30	19	4	{lomay~iti	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	30	19	6	{lomay~ita	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	30	19	12	mawotihaA	mawot
+Death, all tokens of root mwt	Corpus v0.4	30	24	15	mawotihaA^	mawot
+Death, all tokens of root mwt	Corpus v0.4	30	40	7	yumiytukumo	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	30	50	10	mawotihaA^	mawot
+Death, all tokens of root mwt	Corpus v0.4	30	50	14	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	30	52	4	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	31	34	23	tamuwtu	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	32	11	4	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	33	16	8	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	33	19	15	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	34	14	4	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	34	14	8	mawotihi.^	mawot
+Death, all tokens of root mwt	Corpus v0.4	35	9	10	m~ay~itK	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	35	9	15	mawotihaA	mawot
+Death, all tokens of root mwt	Corpus v0.4	35	22	5	{lo>amowa`tu	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	35	36	9	fayamuwtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	36	12	4	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	36	33	4	{lomayotapu	mayotap
+Death, all tokens of root mwt	Corpus v0.4	37	16	2	mitonaA	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	37	53	2	mitonaA	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	37	58	3	bimay~itiyna	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	37	59	2	mawotatanaA	mawotat
+Death, all tokens of root mwt	Corpus v0.4	39	30	2	may~itN	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	39	30	4	m~ay~ituwna	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	39	42	5	mawotihaA	mawot
+Death, all tokens of root mwt	Corpus v0.4	39	42	8	tamuto	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	39	42	15	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	40	11	3	>amat~anaA	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	40	68	4	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	41	39	17	{lomawotaY`^	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	42	9	11	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	43	11	10	m~ayotFA	m~ayot
+Death, all tokens of root mwt	Corpus v0.4	44	8	6	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	44	35	4	mawotatunaA	mawotat
+Death, all tokens of root mwt	Corpus v0.4	44	56	4	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	44	56	6	{lomawotapa	mawotat
+Death, all tokens of root mwt	Corpus v0.4	45	5	15	mawotihaA	mawot
+Death, all tokens of root mwt	Corpus v0.4	45	21	14	wamamaAtuhumo	mamaAt
+Death, all tokens of root mwt	Corpus v0.4	45	24	7	namuwtu	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	45	26	5	yumiytukumo	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	46	33	16	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	47	20	25	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	47	34	9	maAtuwA@	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	49	12	24	mayotFA	m~ayot
+Death, all tokens of root mwt	Corpus v0.4	50	3	2	mitonaA	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	50	11	6	m~ayotFA	m~ayot
+Death, all tokens of root mwt	Corpus v0.4	50	19	3	{lomawoti	mawot
+Death, all tokens of root mwt	Corpus v0.4	50	43	4	wanumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	53	44	3	>amaAta	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	56	47	4	mitonaA	m~aAta
+Death, all tokens of root mwt	Corpus v0.4	56	60	4	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	57	2	6	wayumiytu	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	57	17	7	mawotihaA	mawot
+Death, all tokens of root mwt	Corpus v0.4	62	6	14	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	62	8	3	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	63	10	10	{lomawotu	mawot
+Death, all tokens of root mwt	Corpus v0.4	67	2	3	{lomawota	mawot
+Death, all tokens of root mwt	Corpus v0.4	75	40	7	{lomawotaY`	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	77	26	2	wa>amowa`tFA	m~ay~it
+Death, all tokens of root mwt	Corpus v0.4	80	21	2	>amaAtahu,	>amaAta
+Death, all tokens of root mwt	Corpus v0.4	87	13	3	yamuwtu	m~aAta
+Simple Plain standalone الحياة	Simple Plain	2	85	37	الحياة	
+Simple Plain standalone الحياة	Simple Plain	2	86	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	2	204	7	الحياة	
+Simple Plain standalone الحياة	Simple Plain	2	212	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	3	14	19	الحياة	
+Simple Plain standalone الحياة	Simple Plain	3	117	6	الحياة	
+Simple Plain standalone الحياة	Simple Plain	3	185	19	الحياة	
+Simple Plain standalone الحياة	Simple Plain	4	74	7	الحياة	
+Simple Plain standalone الحياة	Simple Plain	4	94	21	الحياة	
+Simple Plain standalone الحياة	Simple Plain	4	109	7	الحياة	
+Simple Plain standalone الحياة	Simple Plain	6	32	2	الحياة	
+Simple Plain standalone الحياة	Simple Plain	6	70	8	الحياة	
+Simple Plain standalone الحياة	Simple Plain	6	130	21	الحياة	
+Simple Plain standalone الحياة	Simple Plain	7	32	17	الحياة	
+Simple Plain standalone الحياة	Simple Plain	7	51	7	الحياة	
+Simple Plain standalone الحياة	Simple Plain	7	152	11	الحياة	
+Simple Plain standalone الحياة	Simple Plain	9	38	24	الحياة	
+Simple Plain standalone الحياة	Simple Plain	9	55	12	الحياة	
+Simple Plain standalone الحياة	Simple Plain	10	23	18	الحياة	
+Simple Plain standalone الحياة	Simple Plain	10	24	3	الحياة	
+Simple Plain standalone الحياة	Simple Plain	10	64	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	10	88	11	الحياة	
+Simple Plain standalone الحياة	Simple Plain	10	98	17	الحياة	
+Simple Plain standalone الحياة	Simple Plain	11	15	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	13	26	11	الحياة	
+Simple Plain standalone الحياة	Simple Plain	13	34	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	14	3	3	الحياة	
+Simple Plain standalone الحياة	Simple Plain	14	27	8	الحياة	
+Simple Plain standalone الحياة	Simple Plain	16	107	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	17	75	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	18	28	17	الحياة	
+Simple Plain standalone الحياة	Simple Plain	18	45	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	18	46	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	18	104	5	الحياة	
+Simple Plain standalone الحياة	Simple Plain	20	72	18	الحياة	
+Simple Plain standalone الحياة	Simple Plain	20	97	6	الحياة	
+Simple Plain standalone الحياة	Simple Plain	20	131	11	الحياة	
+Simple Plain standalone الحياة	Simple Plain	23	33	12	الحياة	
+Simple Plain standalone الحياة	Simple Plain	24	33	38	الحياة	
+Simple Plain standalone الحياة	Simple Plain	28	60	6	الحياة	
+Simple Plain standalone الحياة	Simple Plain	28	61	10	الحياة	
+Simple Plain standalone الحياة	Simple Plain	28	79	9	الحياة	
+Simple Plain standalone الحياة	Simple Plain	29	25	11	الحياة	
+Simple Plain standalone الحياة	Simple Plain	29	64	3	الحياة	
+Simple Plain standalone الحياة	Simple Plain	30	7	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	31	33	26	الحياة	
+Simple Plain standalone الحياة	Simple Plain	33	28	9	الحياة	
+Simple Plain standalone الحياة	Simple Plain	35	5	10	الحياة	
+Simple Plain standalone الحياة	Simple Plain	39	26	5	الحياة	
+Simple Plain standalone الحياة	Simple Plain	40	39	5	الحياة	
+Simple Plain standalone الحياة	Simple Plain	40	51	7	الحياة	
+Simple Plain standalone الحياة	Simple Plain	41	16	12	الحياة	
+Simple Plain standalone الحياة	Simple Plain	41	31	4	الحياة	
+Simple Plain standalone الحياة	Simple Plain	42	36	6	الحياة	
+Simple Plain standalone الحياة	Simple Plain	43	32	10	الحياة	
+Simple Plain standalone الحياة	Simple Plain	43	35	7	الحياة	
+Simple Plain standalone الحياة	Simple Plain	45	35	8	الحياة	
+Simple Plain standalone الحياة	Simple Plain	47	36	2	الحياة	
+Simple Plain standalone الحياة	Simple Plain	53	29	10	الحياة	
+Simple Plain standalone الحياة	Simple Plain	57	20	3	الحياة	
+Simple Plain standalone الحياة	Simple Plain	57	20	35	الحياة	
+Simple Plain standalone الحياة	Simple Plain	79	38	2	الحياة	
+Simple Plain standalone الحياة	Simple Plain	87	16	3	الحياة	
+Uthmani standalone الموت	Uthmani	2	19	16	الموت	
+Uthmani standalone الموت	Uthmani	2	94	14	الموت	
+Uthmani standalone الموت	Uthmani	2	133	7	الموت	
+Uthmani standalone الموت	Uthmani	2	180	6	الموت	
+Uthmani standalone الموت	Uthmani	2	243	11	الموت	
+Uthmani standalone الموت	Uthmani	3	143	4	الموت	
+Uthmani standalone الموت	Uthmani	3	168	13	الموت	
+Uthmani standalone الموت	Uthmani	3	185	4	الموت	
+Uthmani standalone الموت	Uthmani	4	15	17	الموت	
+Uthmani standalone الموت	Uthmani	4	18	10	الموت	
+Uthmani standalone الموت	Uthmani	4	78	4	الموت	
+Uthmani standalone الموت	Uthmani	4	100	22	الموت	
+Uthmani standalone الموت	Uthmani	5	106	9	الموت	
+Uthmani standalone الموت	Uthmani	5	106	27	الموت	
+Uthmani standalone الموت	Uthmani	6	61	12	الموت	
+Uthmani standalone الموت	Uthmani	6	93	29	الموت	
+Uthmani standalone الموت	Uthmani	8	6	9	الموت	
+Uthmani standalone الموت	Uthmani	11	7	23	الموت	
+Uthmani standalone الموت	Uthmani	14	17	6	الموت	
+Uthmani standalone الموت	Uthmani	21	35	4	الموت	
+Uthmani standalone الموت	Uthmani	23	99	5	الموت	
+Uthmani standalone الموت	Uthmani	29	57	4	الموت	
+Uthmani standalone الموت	Uthmani	32	11	4	الموت	
+Uthmani standalone الموت	Uthmani	33	16	8	الموت	
+Uthmani standalone الموت	Uthmani	33	19	15	الموت	
+Uthmani standalone الموت	Uthmani	34	14	4	الموت	
+Uthmani standalone الموت	Uthmani	39	42	15	الموت	
+Uthmani standalone الموت	Uthmani	44	56	4	الموت	
+Uthmani standalone الموت	Uthmani	47	20	25	الموت	
+Uthmani standalone الموت	Uthmani	50	19	3	الموت	
+Uthmani standalone الموت	Uthmani	56	60	4	الموت	
+Uthmani standalone الموت	Uthmani	62	6	14	الموت	
+Uthmani standalone الموت	Uthmani	62	8	3	الموت	
+Uthmani standalone الموت	Uthmani	63	10	10	الموت	
+Uthmani standalone الموت	Uthmani	67	2	3	الموت	
+Simple Plain standalone الموت	Simple Plain	2	19	16	الموت	
+Simple Plain standalone الموت	Simple Plain	2	94	14	الموت	
+Simple Plain standalone الموت	Simple Plain	2	133	7	الموت	
+Simple Plain standalone الموت	Simple Plain	2	180	6	الموت	
+Simple Plain standalone الموت	Simple Plain	2	243	11	الموت	
+Simple Plain standalone الموت	Simple Plain	3	143	4	الموت	
+Simple Plain standalone الموت	Simple Plain	3	168	13	الموت	
+Simple Plain standalone الموت	Simple Plain	3	185	4	الموت	
+Simple Plain standalone الموت	Simple Plain	4	15	17	الموت	
+Simple Plain standalone الموت	Simple Plain	4	18	10	الموت	
+Simple Plain standalone الموت	Simple Plain	4	78	4	الموت	
+Simple Plain standalone الموت	Simple Plain	4	100	22	الموت	
+Simple Plain standalone الموت	Simple Plain	5	106	10	الموت	
+Simple Plain standalone الموت	Simple Plain	5	106	28	الموت	
+Simple Plain standalone الموت	Simple Plain	6	61	12	الموت	
+Simple Plain standalone الموت	Simple Plain	6	93	29	الموت	
+Simple Plain standalone الموت	Simple Plain	8	6	10	الموت	
+Simple Plain standalone الموت	Simple Plain	11	7	23	الموت	
+Simple Plain standalone الموت	Simple Plain	14	17	6	الموت	
+Simple Plain standalone الموت	Simple Plain	21	35	4	الموت	
+Simple Plain standalone الموت	Simple Plain	23	99	5	الموت	
+Simple Plain standalone الموت	Simple Plain	29	57	4	الموت	
+Simple Plain standalone الموت	Simple Plain	32	11	4	الموت	
+Simple Plain standalone الموت	Simple Plain	33	16	8	الموت	
+Simple Plain standalone الموت	Simple Plain	33	19	15	الموت	
+Simple Plain standalone الموت	Simple Plain	34	14	4	الموت	
+Simple Plain standalone الموت	Simple Plain	39	42	15	الموت	
+Simple Plain standalone الموت	Simple Plain	44	56	4	الموت	
+Simple Plain standalone الموت	Simple Plain	47	20	25	الموت	
+Simple Plain standalone الموت	Simple Plain	50	19	3	الموت	
+Simple Plain standalone الموت	Simple Plain	56	60	4	الموت	
+Simple Plain standalone الموت	Simple Plain	62	6	15	الموت	
+Simple Plain standalone الموت	Simple Plain	62	8	3	الموت	
+Simple Plain standalone الموت	Simple Plain	63	10	10	الموت	
+Simple Plain standalone الموت	Simple Plain	67	2	3	الموت	

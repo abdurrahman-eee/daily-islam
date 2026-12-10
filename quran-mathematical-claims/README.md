@@ -1,6 +1,6 @@
 # Quran mathematical claims verified with Python
 
-This collection has 68 numbered audits, including a newly developed numerical-pattern test and ten follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
+This collection has 69 numbered audits, including two full-text studies of mathematical patterns and ten follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
 
 Each numbered folder contains a `verify.py`, a claim note with references, and computed results. Word-based audits also retain occurrence tables. In the results, **Matches** means the specified counting rule reproduced the expected value, **Differs** records a discrepancy, and **Comparison** gives a measurement without a proposed target. A computed match establishes the stated numerical observation under that rule. Any inference about intent, chance, or divine origin requires evidence beyond the match.
 
@@ -78,6 +78,7 @@ Each numbered folder contains a `verify.py`, a claim note with references, and c
 | 66 | [Basmala grammar and referents](66-basmala-grammar-and-reference/README.md) | The 19 spelling list excludes بسم. Two explicitly human raḥīm uses account for the difference between 116 and 114. |
 | 67 | [Recitations and verse numbering](67-recitations-and-verse-numbering/README.md) | Five additional transmissions and two Ḥafṣ controls. Native numbering and grammatical readings can change headline results. |
 | 68 | [Two consecutive grammatical reversals](68-reciprocal-clause-pairs/README.md) | Nine reciprocal clause pairs in eight verses. Only 3:27 has two consecutively, reproduced in 11 source snapshots. |
+| 69 | [The longest repeated passage](69-longest-repeated-passage/README.md) | 23:5–8 and 70:29–32 are the unique four-verse repeat and share the longest base-letter match of 28 consecutive words. |
 
 ## Reproduce the audit
 

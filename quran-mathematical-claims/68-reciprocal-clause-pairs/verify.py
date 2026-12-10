@@ -1,8 +1,6 @@
 """Find reciprocal clause pairs by grammar and independently by written word order."""
 
 import csv
-import hashlib
-import json
 import sys
 from collections import Counter, defaultdict
 from dataclasses import dataclass
@@ -12,24 +10,13 @@ from pathlib import Path
 sys.dont_write_bytecode = True
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "00-tools"))
 
-from quran import Annotation, Audit, ROOT, SOURCES, annotations, letters, require, scripture
+from quran import Annotation, Audit, SOURCES, annotations, letters, require
+from readings import reading_inputs
 
 FOLDER = Path(__file__).resolve().parent
 NOMINAL_TAGS = {"N", "PN", "ADJ"}
 CASE_TAGS = {"ACC", "GEN", "NOM"}
 YA_VARIANTS = str.maketrans({"ى": "ي", "ے": "ي", "ی": "ي"})
-EXTRA_TANZIL = (
-    ("Tanzil Uthmani 1.1", "60-word-pairs-grammar-and-meaning/sources/tanzil-uthmani-1.1.txt",
-     "93b92becc79bccf1ee0b1650c883531f1e661e0f71e36ac31554707904cb8241"),
-    ("Tanzil Uthmani Minimal 1.1", "61-orthography-and-letter-counts/sources/quran-uthmani-minimal-1.1.txt",
-     "b58872d2c299d718b49098605749f79d3463bfa8989e8045fb15aff5fd3a645c"),
-)
-QURANPEDIA = (
-    ("QPC Ḥafṣ", "qpc-hafs"), ("Ḥafṣ Nastaliq transcription", "hafs-nastaliq"),
-    ("Warsh", "warsh"), ("Qālūn", "qalun"), ("Shuʿbah", "shubah"),
-    ("Al-Dūrī from Abū ʿAmr", "duri"), ("Al-Sūsī", "susi"),
-)
-QURANPEDIA_METADATA_SHA = "117045528f8ab07e21f702d45437d1b7e8c9ed22ab580574df0b9b7db06c7723"
 
 
 @dataclass(frozen=True)
@@ -43,14 +30,6 @@ class Clause:
     def acc_gen(self):
         return (self.head.tag == "V" and self.object.tag == self.complement.tag == "N"
                 and "ACC" in self.object.features and "GEN" in self.complement.features)
-
-
-@dataclass(frozen=True)
-class ReadingVerse:
-    chapter: int
-    native_verse: int
-    hafs_verses: tuple[int, ...]
-    text: str
 
 
 def conjunction_positions():
@@ -132,44 +111,6 @@ def consecutive_starts(positions):
 
 def refs_string(refs):
     return ", ".join(":".join(map(str, ref)) for ref in sorted(refs))
-
-
-def checked_bytes(path, expected):
-    data = path.read_bytes()
-    require(hashlib.sha256(data).hexdigest() == expected, f"SHA-256 mismatch for {path.name}")
-    return data
-
-
-def reading_inputs():
-    for edition, display in (("Uthmani", "Tanzil Uthmani 1.0.2"), ("Simple Plain", "Tanzil Simple Plain 1.1")):
-        yield display, [ReadingVerse(c, v, (v,), arabic)
-                        for c, verses in scripture(edition).items() for v, arabic in verses.items()]
-    for label, file, sha in EXTRA_TANZIL:
-        rows = []
-        for line in checked_bytes(ROOT / file, sha).decode("utf-8").splitlines():
-            if line[:1].isdigit():
-                c, v, arabic = line.split("|", 2)
-                rows.append(ReadingVerse(int(c), int(v), (int(v),), arabic))
-        require(len(rows) == 6236 and {(x.chapter, x.native_verse) for x in rows} ==
-                {(c, v) for c, verses in scripture("Uthmani").items() for v in verses},
-                f"Verse coverage mismatch for {label}")
-        yield label, rows
-    source_dir = ROOT / "67-recitations-and-verse-numbering" / "sources"
-    metadata = json.loads(checked_bytes(source_dir / "upstream-sources.json", QURANPEDIA_METADATA_SHA))
-    digests = {Path(row["path"]).stem: row["sha256"] for row in metadata
-               if row["path"].startswith("data/quranpedia/")}
-    hafs = scripture("Uthmani")
-    for label, key in QURANPEDIA:
-        data = json.loads(checked_bytes(source_dir / f"{key}.json", digests[key]))
-        require(set(map(int, data)) == set(hafs), f"Chapter coverage mismatch for {label}")
-        rows = []
-        for chapter in sorted(hafs):
-            for verse, row in enumerate(data[str(chapter)], 1):
-                mapping = tuple(row["number_in_hafs"])
-                require(row["chapter"] == chapter and row["verse"] == verse and mapping
-                        and set(mapping) <= hafs[chapter].keys(), f"Invalid coordinates for {label}")
-                rows.append(ReadingVerse(chapter, verse, mapping, row["text"]))
-        yield label, rows
 
 
 def spelling(text):

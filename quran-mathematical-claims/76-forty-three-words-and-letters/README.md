@@ -2,6 +2,8 @@
 
 In all **11 Arabic snapshots**, Al-Ḥijr contains **43** written **ج** letters and Ṣād contains **36**. Their difference, **7**, also equals the number of identical complete verses that these two chapters share. This comparison uses written letters and complete verse text. It holds in the snapshots where the earlier verse-number offset is 42 as well as those where it is 43. [Computed results](results.md) · [Letter locations](jim-occurrences.tsv) · [Earlier verse alignment](../73-ordered-verse-alignments/README.md)
 
+The repeated verses occur in both accounts of Adam's creation and Iblīs's refusal to prostrate. [The story, speakers, and differences explained in Bengali](../77-hijr-sad-story-and-speakers/README.md)
+
 ## The letter ج
 
 The title **الحجر** contains **ج**. The verifier counts that character in the normalized verse bodies and independently in the raw source strings. Among all 114 chapters, only Al-Ḥijr has exactly **43** occurrences of **ج**, in every snapshot checked. The verifier also tests every chapter pair with a shared complete verse. Only pairs **15/38** and **21/27** have an absolute jīm-count difference equal to their number of matching verse pairs. Their counts of matching pairs are seven and one, respectively. [All chapter counts](chapter-jim-counts.tsv)

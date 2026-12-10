@@ -1,6 +1,6 @@
 # Quran mathematical claims verified with Python
 
-This collection has 76 numbered audits, including full-text studies of mathematical patterns and follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
+This collection has 77 numbered audits, including full-text studies of mathematical patterns and follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
 
 Each numbered folder contains a `verify.py`, a claim note with references, and computed results. Word-based audits also retain occurrence tables. In the results, **Matches** means the specified counting rule reproduced the expected value, **Differs** records a discrepancy, and **Comparison** gives a measurement without a proposed target. A computed match establishes the stated numerical observation under that rule. Any inference about intent, chance, or divine origin requires evidence beyond the match.
 
@@ -86,6 +86,7 @@ Each numbered folder contains a `verify.py`, a claim note with references, and c
 | 74 | [Number 43 and matching verses](74-number-43-verse-comparisons/README.md) | Same-number exact matches total 43 under the Kūfan base-letter rule. The Al-Ḥijr–Ṣād offset moves from +43 to +42 under other boundaries. |
 | 75 | [Why Al-Ḥijr and Ṣād differ by 43](75-why-hijr-and-sad-differ-by-43/README.md) | The offset is half of Ṣād’s verse count minus one in all 11 snapshots. The account’s introductory wording also aligns. |
 | 76 | [Letter and word-sequence tests for 43](76-forty-three-words-and-letters/README.md) | Written jīm counts are 43 and 36 in Al-Ḥijr and Ṣād. The two selected accounts together contain 43 written wāw letters. |
+| 77 | [The story and speakers in Al-Ḥijr and Ṣād](77-hijr-sad-story-and-speakers/README.md) | Eight standalone qāla tokens in each account across 11 Arabic snapshots. The Bengali notes compare the events and the sequence of speakers. |
 
 ## Reproduce the audit
 

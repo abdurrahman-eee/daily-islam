@@ -6,8 +6,8 @@ This repository contains Python audits of numerical and grammatical claims about
 
 | Start here | What it contains |
 |---|---|
-| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 79 numbered audits, with a summary and links to each folder |
-| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 3,711 checks with expected values, observed values, outcomes, and report paths |
+| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 80 numbered audits, with a summary and links to each folder |
+| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 3,804 checks with expected values, observed values, outcomes, and report paths |
 | [Grammar and counting guide](quran-mathematical-claims/GRAMMAR.md) | How morphology, spelling, syntax, recitation, and counting conventions affect the results |
 | [বাংলা সারসংক্ষেপ](quran-mathematical-claims/README.bn.md) | A Bengali summary of selected findings |
 | [Original land-and-sea audit](quran-land-sea/README.md) | The original claim, counted occurrences, and source references |
@@ -19,6 +19,7 @@ This repository contains Python audits of numerical and grammatical claims about
 | [হিজর ও সাদে আদম–ইবলিসের ঘটনা](quran-mathematical-claims/77-hijr-sad-story-and-speakers/README.md) | Bengali verse-by-verse comparison and a Python audit of the Arabic speech markers |
 | [The narrative structure of Ash-Shuʿarāʾ](quran-mathematical-claims/78-ash-shuara-narrative-pattern/README.md) | A whole-Quran comparison of repeated, consecutive verse openings between recurring endings |
 | [Four question pairs in Al-Wāqiʿah](quran-mathematical-claims/79-al-waqiah-four-questions/README.md) | A whole-Quran search for the question frame and a check of the four matching verb and participle roots |
+| [Al-Qadr and twenty-seven](quran-mathematical-claims/80-al-qadr-and-twenty-seven/README.md) | Classical sources and a Python check of the 27th word and three nine-letter phrases |
 
 ## Reproduce the results
 

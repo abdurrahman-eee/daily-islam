@@ -3710,3 +3710,96 @@ id	folder	rule	expected	observed	outcome	note	report
 79	79-al-waqiah-four-questions	Corpus v0.4: roots of the finite verb and matching participle	xlq, zrE, nzl, n$A	xlq, zrE, nzl, n$A	Matches	79-al-waqiah-four-questions/README.md	79-al-waqiah-four-questions/results.md
 79	79-al-waqiah-four-questions	Corpus v0.4: finite verb aspect in textual order	IMPF, IMPF, PERF, PERF	IMPF, IMPF, PERF, PERF	Matches	79-al-waqiah-four-questions/README.md	79-al-waqiah-four-questions/results.md
 79	79-al-waqiah-four-questions	Corpus v0.4: verses with Form IV on both sides	69, 72	69, 72	Matches	79-al-waqiah-four-questions/README.md	79-al-waqiah-four-questions/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.0.2: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.0.2: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.0.2: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.0.2: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.0.2: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.0.2: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.0.2: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.0.2: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Simple Plain 1.1: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Simple Plain 1.1: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Simple Plain 1.1: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Simple Plain 1.1: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Simple Plain 1.1: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Simple Plain 1.1: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Simple Plain 1.1: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Simple Plain 1.1: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.1: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.1: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.1: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.1: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.1: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.1: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.1: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani 1.1: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani Minimal 1.1: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani Minimal 1.1: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani Minimal 1.1: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani Minimal 1.1: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani Minimal 1.1: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani Minimal 1.1: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani Minimal 1.1: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Tanzil Uthmani Minimal 1.1: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	QPC Ḥafṣ: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	QPC Ḥafṣ: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	QPC Ḥafṣ: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	QPC Ḥafṣ: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	QPC Ḥafṣ: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	QPC Ḥafṣ: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	QPC Ḥafṣ: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	QPC Ḥafṣ: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Ḥafṣ Nastaliq transcription: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Ḥafṣ Nastaliq transcription: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Ḥafṣ Nastaliq transcription: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Ḥafṣ Nastaliq transcription: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Ḥafṣ Nastaliq transcription: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Ḥafṣ Nastaliq transcription: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Ḥafṣ Nastaliq transcription: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Ḥafṣ Nastaliq transcription: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Warsh: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Warsh: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Warsh: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Warsh: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Warsh: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Warsh: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Warsh: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Warsh: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Qālūn: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Qālūn: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Qālūn: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Qālūn: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Qālūn: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Qālūn: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Qālūn: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Qālūn: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Shuʿbah: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Shuʿbah: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Shuʿbah: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Shuʿbah: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Shuʿbah: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Shuʿbah: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Shuʿbah: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Shuʿbah: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Dūrī from Abū ʿAmr: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Dūrī from Abū ʿAmr: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Dūrī from Abū ʿAmr: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Dūrī from Abū ʿAmr: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Dūrī from Abū ʿAmr: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Dūrī from Abū ʿAmr: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Dūrī from Abū ʿAmr: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Dūrī from Abū ʿAmr: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Sūsī: written words by numbered verse	5, 5, 6, 9, 5	5, 5, 6, 9, 5	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Sūsī: written words without heading	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Sūsī: position of the standalone pronoun	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Sūsī: phrase positions in the whole Quran	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Sūsī: letters in each occurrence of laylat al-qadr	9, 9, 9	9, 9, 9	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Sūsī: letters across all three occurrences	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Sūsī: words if the Basmala heading is counted	34	34	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Al-Sūsī: pronoun position if the Basmala heading is counted	31	31	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Corpus v0.4: distinct written-word positions in Al-Qadr	30	30	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Corpus v0.4: 3FS pronoun hiya ordinal by written word	27	27	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Corpus v0.4: laylat al-qadr positions by lemma	97:1:4, 97:2:4, 97:3:1	97:1:4, 97:2:4, 97:3:1	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Corpus v0.4: word segments including separate prefixes and suffixes	45	45	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md
+80	80-al-qadr-and-twenty-seven	Corpus v0.4: pronoun position when counting segments	41	41	Matches	80-al-qadr-and-twenty-seven/README.md	80-al-qadr-and-twenty-seven/results.md

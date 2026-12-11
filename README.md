@@ -6,8 +6,8 @@ This repository contains Python audits of numerical and grammatical claims about
 
 | Start here | What it contains |
 |---|---|
-| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 82 numbered audits, with a summary and links to each folder |
-| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 4,064 checks with expected values, observed values, outcomes, and report paths |
+| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 83 numbered audits, with a summary and links to each folder |
+| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 4,108 checks with expected values, observed values, outcomes, and report paths |
 | [Grammar and counting guide](quran-mathematical-claims/GRAMMAR.md) | How morphology, spelling, syntax, recitation, and counting conventions affect the results |
 | [বাংলা সারসংক্ষেপ](quran-mathematical-claims/README.bn.md) | A Bengali summary of selected findings |
 | [Original land-and-sea audit](quran-land-sea/README.md) | The original claim, counted occurrences, and source references |
@@ -22,6 +22,7 @@ This repository contains Python audits of numerical and grammatical claims about
 | [Al-Qadr and twenty-seven](quran-mathematical-claims/80-al-qadr-and-twenty-seven/README.md) | Classical sources and a Python check of the 27th word and three nine-letter phrases |
 | [The conditional openings of At-Takwīr and Al-Infiṭār](quran-mathematical-claims/81-takwir-infitar-conditional-structure/README.md) | Thirteen consecutive three-word verses, a shared answer opening, and a whole-Quran grammar comparison |
 | [Page openings and endings](quran-mathematical-claims/82-page-opening-and-ending-verses/README.md) | Page 48's single verse, repeated page-ending verses, and shared phrases at both page edges |
+| [Published Tawafuq page claims](quran-mathematical-claims/83-published-tawafuq-page-claims/README.md) | Nursi's original claims, measurements from the Hüsrev scan, and a full Madani page-ratio check |
 
 ## Reproduce the results
 

@@ -1,0 +1,9 @@
+text	comparison	all_pairs	both_positive	equal	one_half	one_third	matching	fraction_of_positive_percent
+numbered verses	adjacent	603	462	78	61	28	167	36.15%
+numbered verses	adjacent, first page odd	302	233	40	24	16	80	34.33%
+numbered verses	adjacent, first page even	301	229	38	37	12	87	37.99%
+numbered verses	one page between	602	456	73	50	25	148	32.46%
+with headings	adjacent	603	494	76	75	32	183	37.04%
+with headings	adjacent, first page odd	302	248	35	36	20	91	36.69%
+with headings	adjacent, first page even	301	246	41	39	12	92	37.40%
+with headings	one page between	602	488	79	54	28	161	32.99%

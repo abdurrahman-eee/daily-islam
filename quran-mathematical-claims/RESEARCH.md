@@ -10,6 +10,7 @@ GitHub repository search and pinned Git checkouts supplied the online claim inve
 | Reproducible numerical-pattern notebooks and Amin Lessan discussion summary | Earlier checks on initials, chapter parity, the middle word of Al-Ikhlāṣ, As-Sajdah, ṭāʾ, and other small-chapter counts. [Pinned notebooks](https://github.com/aboutraza024/NUMERICAL-MIRACLES-OF-QURAN-VERIFICATION-NOTEBOOKS/tree/79021f39370122610b66ccc23eebfa82edb499b0) · [Pinned discussion summary](https://github.com/pizofreude/math-miracle-quran-01/blob/e92092f941ef2e8b03cd50de505fba4674bf1398/README.md) |
 | M-Usman10’s *Numerical Miracles of Quran* | Three articles and two detailed pages from the public site source, plus two new full-text comparisons motivated by the An-Naḥl and Ṭā Hā examples. [Source inventory](70-numerical-miracles-site-claims/README.md) · [Whole-text checks](71-chapter-multiples-and-letter-centers/README.md) |
 | Al-Qadr in the commentaries of Ibn ʿAṭiyya, Al-Rāzī and Al-Qurṭubī | Published observations about the 27th written word and the three nine-letter phrases. The note links to the original Arabic passages and a modern online retelling. [Claim sources and results](80-al-qadr-and-twenty-seven/README.md) |
+| Said Nursi's Letter 29 and Barla letters, with the Hayrat Hüsrev scan | The published divine-name page ratios, numerical counts and a measured example of red-ink alignment on an original page scan. [Source passages, scan and results](83-published-tawafuq-page-claims/README.md) |
 
 ## Sources added for the grammar follow-up
 

@@ -1,6 +1,6 @@
 # Quran mathematical claims verified with Python
 
-This collection has 81 numbered audits, including full-text studies of mathematical patterns and follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
+This collection has 82 numbered audits, including full-text studies of mathematical patterns and follow-up studies of grammar, spelling, syntax, recitation sources and statistical sensitivity. The original topics include word-frequency claims, chapter and verse patterns, Code 19, and comparisons with calendar or physical quantities. The catalog covers the claims listed below. There is no fixed inventory of all proposed patterns that can be produced by changing spellings, word boundaries, or arithmetic rules.
 
 Each numbered folder contains a `verify.py`, a claim note with references, and computed results. Word-based audits also retain occurrence tables. In the results, **Matches** means the specified counting rule reproduced the expected value, **Differs** records a discrepancy, and **Comparison** gives a measurement without a proposed target. A computed match establishes the stated numerical observation under that rule. Any inference about intent, chance, or divine origin requires evidence beyond the match.
 
@@ -91,6 +91,7 @@ Each numbered folder contains a `verify.py`, a claim note with references, and c
 | 79 | [Four question pairs in Al-Wāqiʿah](79-al-waqiah-four-questions/README.md) | The four adjacent pairs at 56:58–72 share the “you or We” contrast. Each finite verb matches the final active participle by root. |
 | 80 | [Al-Qadr and twenty-seven](80-al-qadr-and-twenty-seven/README.md) | Of 30 written words, the 27th is **هي**. The nine-letter phrase **ليلة القدر** occurs three times. The audit records the classical sources and counting alternatives. |
 | 81 | [Conditional openings in At-Takwīr and Al-Infiṭār](81-takwir-infitar-conditional-structure/README.md) | At-Takwīr opens with the longest run of three-word verses, 13. The next verse and Al-Infiṭār 82:5 are the only occurrences of the shared three-word answer opening. |
+| 82 | [Pages, juz boundaries, and word midpoints](82-pages-and-word-midpoints/README.md) | The middle word or words fall in 18:77 in four layouts, on the page where Juz 16 starts. The 20-page formula finds 27 of 29 Madani juz-containing pages. |
 
 ## Reproduce the audit
 

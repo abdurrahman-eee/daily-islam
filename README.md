@@ -6,8 +6,8 @@ This repository contains Python audits of numerical and grammatical claims about
 
 | Start here | What it contains |
 |---|---|
-| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 81 numbered audits, with a summary and links to each folder |
-| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 3,943 checks with expected values, observed values, outcomes, and report paths |
+| [Numbered audit index](quran-mathematical-claims/README.md#numbered-folders) | All 82 numbered audits, with a summary and links to each folder |
+| [Combined results catalog](quran-mathematical-claims/catalog.tsv) | 4,029 checks with expected values, observed values, outcomes, and report paths |
 | [Grammar and counting guide](quran-mathematical-claims/GRAMMAR.md) | How morphology, spelling, syntax, recitation, and counting conventions affect the results |
 | [বাংলা সারসংক্ষেপ](quran-mathematical-claims/README.bn.md) | A Bengali summary of selected findings |
 | [Original land-and-sea audit](quran-land-sea/README.md) | The original claim, counted occurrences, and source references |
@@ -21,6 +21,7 @@ This repository contains Python audits of numerical and grammatical claims about
 | [Four question pairs in Al-Wāqiʿah](quran-mathematical-claims/79-al-waqiah-four-questions/README.md) | A whole-Quran search for the question frame and a check of the four matching verb and participle roots |
 | [Al-Qadr and twenty-seven](quran-mathematical-claims/80-al-qadr-and-twenty-seven/README.md) | Classical sources and a Python check of the 27th word and three nine-letter phrases |
 | [The conditional openings of At-Takwīr and Al-Infiṭār](quran-mathematical-claims/81-takwir-infitar-conditional-structure/README.md) | Thirteen consecutive three-word verses, a shared answer opening, and a whole-Quran grammar comparison |
+| [Pages, juz boundaries, and word midpoints](quran-mathematical-claims/82-pages-and-word-midpoints/README.md) | Per-page word counts in four layouts and a check of the 20-page juz rule |
 
 ## Reproduce the results
 
